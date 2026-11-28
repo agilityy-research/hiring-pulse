@@ -288,6 +288,21 @@ function), and the movers' names (example pills for the lookup). All from the la
 
 {% include curious-facts.html report_date=latest_date %}
 
+<section class="band" id="what-this-is"><div class="wrap">
+<p class="eyebrow">What this is</p>
+<h2>A daily record of startup hiring, read from the companies' own job boards</h2>
+<p class="sub muted">Not a job site and not a survey. Every morning we read the public careers pages that {{ v_companies | default: site.coverage.companies }} companies publish through {{ site.coverage.vendors }}, and write down one line per company: how many roles are open, which opened and closed since the day before, and what the postings say about function, level, location, work mode and pay.</p>
+<div class="uses">
+<p><b>What is collected.</b> Every open posting, once per company board: title, team, location, remote flag, the salary where the posting prints one, and the days it appeared and disappeared. From those: open roles, roles opened and closed, 30-day growth, days-to-fill, AI/ML and remote share, the mix of functions and seniority.</p>
+<p><b>Who is covered.</b> Startups and scale-ups whose boards run on those six vendors: {{ site.coverage.companies_before }} companies until {{ site.coverage.companies_since | date: "%-d %B %Y" }} and {{ site.coverage.companies }} since. {{ site.coverage.with_industry | capitalize }} of them, the YC-backed, also carry industry, team size and batch.</p>
+<p><b>How much history.</b> Daily collection began on {{ site.coverage.daily_since | date: "%-d %B %Y" }}; a first group has been read since {{ site.coverage.yc_subset_since | date: "%-d %B %Y" }}, so {% if v_history != "" %}{{ v_history }}{% else %}{{ hm.lists.historyCompaniesT }}{% endif %} companies have more than two weeks of history today. Every day adds a day. Quarter-on-quarter trends arrive in 2027; the daily record is what makes them possible.</p>
+<p><b>How it is checked.</b> Every figure on this site names what it is computed from: how many companies, how many roles. The definitions, and the checks that run each morning before anything is published, are on the <a href="{{ '/methodology/' | relative_url }}">methodology page</a>.</p>
+</div>
+<div class="actions"><a class="btn alt" href="{{ '/about/' | relative_url }}">Who we are</a>
+<a class="btn alt" href="{{ '/for-data-teams/' | relative_url }}">The tables and their columns</a>
+<a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a></div>
+</div></section>
+
 <section class="band" id="explore"><div class="wrap">
 <p class="eyebrow">Go deeper</p>
 <h2>Salaries, cities, skills, and every company's daily numbers</h2>
@@ -332,8 +347,9 @@ function), and the movers' names (example pills for the lookup). All from the la
 <p><b>Journalists and researchers</b> quote the Monday numbers under CC BY 4.0; a cut of the history for a story or a paper is usually free: <a href="{{ '/contact/' | relative_url }}">ask us</a>.</p>
 </div>
 <div class="actions"><a class="btn alt" href="{{ '/get-the-data/' | relative_url }}">What you get</a>
-<a class="btn alt" href="{{ '/samples/daily_signals_sample.csv' | relative_url }}" download>Free sample file</a>
-<a class="btn alt" href="{{ '/for-data-teams/' | relative_url }}">For data teams</a></div>
+<a class="btn alt" href="{{ '/samples/daily-signals/' | relative_url }}">Free sample file</a>
+<a class="btn alt" href="{{ '/for-data-teams/' | relative_url }}">For data teams</a>
+<a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a></div>
 </div></section>
 
 <section class="band navy"><div class="wrap">

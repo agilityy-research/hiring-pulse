@@ -15,8 +15,16 @@ companies publish for their own careers pages.
 
 {% if site.beta_signup_action != "" %}During the beta, every company's daily files are free by e-mail until
 {{ site.beta_end | date: "%-d %B %Y" }}: [sign up here]({{ '/get-the-data/' | relative_url }}#beta). {% endif %}For the
-whole history or a regular feed into your own systems, [ask us]({{ '/contact/' | relative_url }}). Daily collection began on {{ site.coverage.daily_since }}, so the history is short
+whole history or a regular feed into your own systems, [ask us]({{ '/contact/' | relative_url }}?topic=data). Daily collection began on {{ site.coverage.daily_since }}, so the history is short
 today and grows by one day every day.
+
+## Access for organisations
+
+<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
+
+What you can have today: the daily files, the history since {{ site.coverage.daily_since }} as files, and cuts by
+company, industry or day, licensed for use inside your organisation ([terms]({{ '/get-the-data/' | relative_url }}#terms-for-the-data)).
+A warehouse feed and an API are not built; tell us if you would want one and how, because that is what decides it.
 
 ## What is in it
 
@@ -44,9 +52,9 @@ Deduplicate `job_events` on vendor, slug, job id and event type.
 
 ## Free sample
 
-- [daily_signals_sample.csv]({{ '/samples/daily_signals_sample.csv' | relative_url }}): 200 companies from
+- [daily_signals_sample.csv]({{ '/samples/daily-signals/' | relative_url }}): 200 companies from
   2026-11-22, the second day of full collection (so trends are still flat; the 30-day fields fill in through December).
-- [job_events_sample.csv]({{ '/samples/job_events_sample.csv' | relative_url }}): the role events of the same day.
+- [job_events_sample.csv]({{ '/samples/job-events/' | relative_url }}): the role events of the same day.
 - The [baseline study of 2026-11-20]({{ '/reports/2026-11-20/' | relative_url }}) is computed from a 14-day history on the
   YC subset; the [weekly reports]({{ '/reports/' | relative_url }}) are the best preview of what the history supports.
 

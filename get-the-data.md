@@ -55,13 +55,18 @@ cancel any time.
 
 The daily history goes back to {{ site.coverage.daily_since }} and grows by one day every day. If you need it as files
 in your own storage, a regular feed into your warehouse, or a cut of particular companies, industries or days,
-[ask us]({{ '/contact/' | relative_url }}) and say what it is for. Journalists and researchers usually get a cut free, with attribution.
+say what it is for and roughly what you need. Journalists and researchers usually get a cut free, with attribution.
 The column list and loading notes are on [for data teams]({{ '/for-data-teams/' | relative_url }}).
+
+<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
+
+A feed into your warehouse and an API do not exist yet. Which teams ask for them, and how they would use them, decides
+whether we build them; the daily files and history cuts are what you can have today.
 
 ## Free samples, no sign-up needed
 
-- [daily_signals_sample.csv]({{ '/samples/daily_signals_sample.csv' | relative_url }}): 200 companies from one day of collection, every column.
-- [job_events_sample.csv]({{ '/samples/job_events_sample.csv' | relative_url }}): the roles opened and closed on the same day.
+- [Daily signals sample]({{ '/samples/daily-signals/' | relative_url }}): 200 companies from one day of collection, every column.
+- [Job events sample]({{ '/samples/job-events/' | relative_url }}): the roles opened and closed on the same day.
 - The [weekly reports]({{ '/reports/' | relative_url }}) themselves are the best preview of what the history supports.
 
 

@@ -1,46 +1,88 @@
 ---
-title: "Contact Agilityy Research"
+title: "Contact Agilityy Research: data access, API interest, research"
 description: >-
-  Data requests, corrections, press and research questions about Hiring Pulse. We answer within two working days.
+  Ask for access to the Hiring Pulse data for your organisation, tell us you would want it as a feed or an API, or discuss a research brief. Corrections and press questions too. We answer within two working days.
 permalink: /contact/
 ---
 # Contact
 
-Data requests (the whole history, a custom cut, a feed into your systems), corrections, press and research questions.
-We answer within two working days. Journalists and researchers usually get a cut of the history free, with attribution.
-{% if site.beta_signup_action != "" %}Beta subscribers can also reply to any of the daily e-mails.{% endif %}
+Access to the data for your organisation, a feed or an API into your systems, a research brief, a correction, a press
+question. We answer within two working days. Journalists and researchers usually get a cut of the history free, with
+attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also reply to any of the daily e-mails.{% endif %}
 
 {% if site.contact_form_action != "" -%}
 <div class="beta card" id="contact-form">
-<p id="contact-sent" class="beta-thanks card"><b>Sent.</b> Thank you; we reply within two working days.</p>
 <form action="{{ site.contact_form_action }}" method="post" id="contact">
+<label><span>Your name</span><input type="text" name="name" maxlength="120" autocomplete="name"></label>
 <label><span>Work e-mail</span><input type="email" name="email" autocomplete="email" required></label>
 <label><span>Organisation</span><input type="text" name="organisation" maxlength="120" autocomplete="organization"></label>
-<label><span>What is it about?</span><select name="topic" required><option value="">Choose one</option><option>A data request: history, a custom cut or a feed</option><option>A correction or a question about a figure</option><option>Press or research</option><option>Something else</option></select></label>
-<label class="wide"><span>Your message</span><textarea name="message" rows="5" maxlength="3000" required placeholder="For a data request: which companies, days or tables, and what for."></textarea></label>
+<label><span>What is it about?</span><select name="topic" id="contact-topic" required>
+<option value="">Choose one</option>
+<option value="data">Data access: the history, a cut, or files for my team</option>
+<option value="api">A feed or an API: the data into our own systems</option>
+<option value="research">Research: a study, a brief, or a recurring report</option>
+<option value="correction">A correction or a question about a figure</option>
+<option value="press">Press</option>
+<option value="other">Something else</option>
+</select></label>
+<label class="wide"><span id="contact-use-label">What would you use it for?</span><textarea name="intended_use" id="contact-use" rows="3" maxlength="2000" required placeholder="One or two lines is plenty."></textarea></label>
+<label class="wide" id="contact-req-wrap"><span>What would you need? <small class="muted">(rough is fine)</small></span><textarea name="requirements" id="contact-req" rows="3" maxlength="2000" placeholder="Which companies, industries or tables; how often; how far back the history should go; how it should arrive."></textarea></label>
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-<input type="hidden" name="_subject" value="Hiring Pulse: contact">
+<input type="hidden" name="_subject" id="contact-subject" value="Hiring Pulse: contact">
+<input type="hidden" name="_next" id="contact-next" value="{{ '/contact/sent/' | absolute_url }}">
 <button type="submit" class="btn">Send</button>
 </form>
-<p class="muted small">Your message and address go to the form service and from there to us; nothing else is collected. <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.</p>
+<p class="muted small">Your answers go to the form service and from there to us; nothing else is collected. <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.</p>
 </div>
 <script>
 (function () {
-  var f = document.getElementById("contact"), ok = document.getElementById("contact-sent"); if (!f || !window.fetch) return;
+  var f = document.getElementById("contact"), sel = document.getElementById("contact-topic"), use = document.getElementById("contact-use"),
+      useLabel = document.getElementById("contact-use-label"), req = document.getElementById("contact-req-wrap"), subj = document.getElementById("contact-subject"),
+      next = document.getElementById("contact-next");
+  if (!f) return;
+  var sent = location.origin + "{{ '/contact/sent/' | relative_url }}";
+  next.value = sent;
+  var SUBJECTS = {data: "Hiring Pulse: data access", api: "Hiring Pulse: feed or API interest", research: "Hiring Pulse: research",
+                  correction: "Hiring Pulse: correction", press: "Hiring Pulse: press", other: "Hiring Pulse: contact"};
+  var USE = {correction: ["What did you see?", "The page, the figure, and what you expected instead."],
+             press: ["What is the story?", "The angle and your deadline."],
+             other: ["Your message", ""]};
+  function apply() {
+    var t = sel.value, u = USE[t] || ["What would you use it for?", "One or two lines is plenty."];
+    useLabel.textContent = u[0]; use.placeholder = u[1];
+    req.hidden = !(t === "data" || t === "api" || t === "research" || t === "");
+    subj.value = SUBJECTS[t] || SUBJECTS.other;
+  }
+  var q = new URLSearchParams(location.search).get("topic");
+  if (q && SUBJECTS[q]) sel.value = q;
+  sel.addEventListener("change", apply); apply();
+  if (!window.fetch) return;
+  var plain = false;
   f.addEventListener("submit", function (ev) {
+    if (plain) return;
     ev.preventDefault(); var b = f.querySelector("button"); b.disabled = true; b.textContent = "Sending…";
     fetch(f.action, {method: "POST", body: new FormData(f), headers: {"Accept": "application/json"}}).then(function (r) {
       if (!r.ok) throw new Error("status " + r.status);
-      f.reset(); ok.style.display = "block"; b.textContent = "Sent"; ok.scrollIntoView({block: "nearest"});
-    }).catch(function () { b.disabled = false; b.textContent = "Send"; f.removeEventListener("submit", arguments.callee); f.submit(); });
+      location.href = sent;
+    }).catch(function () { plain = true; b.disabled = false; b.textContent = "Send"; f.submit(); });
   });
 })();
 </script>
 {%- else -%}
 <p class="card" id="contact-address"><b>Write to us:</b> <span id="contact-mail" data-u="data" data-d="agilityy.com">the address appears here when scripts run</span>.
+Say what it is about (data access, a feed or an API, research, a correction, press), what you would use it for, and roughly what you need.
 <noscript>data [at] agilityy [dot] com</noscript></p>
 <script>(function(){var e=document.getElementById("contact-mail");if(!e)return;var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");var l=document.createElement("a");l.href="mailto:"+a+"?subject=Hiring%20Pulse";l.textContent=a;e.replaceWith(l);})();</script>
 {%- endif %}
+
+## What to expect
+
+- **Data access.** The daily history goes back to {{ site.coverage.daily_since }} and grows by one day every day. Cuts
+  by company, industry or day, or the whole history as files, are arranged by reply; terms are on
+  [get the data]({{ '/get-the-data/' | relative_url }}#terms-for-the-data).
+- **A feed or an API.** Neither exists yet. Telling us you would want one, and how, is what decides whether we build it.
+- **Research.** A study on a question, a brief for a team, or a recurring report built on the data. We say what the
+  history can and cannot support before anything is agreed.
 
 ## Before you write
 
