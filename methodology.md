@@ -92,9 +92,8 @@ open roles, a size very few startups reach. Every edition states how many compan
 introduced on 2026-11-24 after the first full edition listed Domino's, AECOM and two staffing agencies among the largest
 "startup" boards.
 
+{% assign mk = site.data.markets %}{% assign mc = mk.coverage %}
 ## Can you rely on it?
-
-{%- assign mk = site.data.markets -%}{%- assign mc = mk.coverage -%}
 
 The short answer: **the figures are exact for the companies we track, and the companies we track are a defined slice of
 startup hiring, not all of it.** Here is how to read them.
@@ -125,7 +124,7 @@ startup hiring, not all of it.** Here is how to read them.
   gain one point a week. A change over a 16-day window at a few hundred companies is a real change at those companies;
   it is not yet a trend.
 - **What the figures support, and what they do not.** Examples of the form a statement takes, with figures from the
-  edition of 23 November 2026.
+  report of 23 November 2026 and the salary page of 27 November 2026.
 
   | Supported | Not supported |
   |---|---|
