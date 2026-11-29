@@ -7,7 +7,8 @@ permalink: /methodology/
 # Methodology
 
 This page tells you where every number on the site comes from, what each term means, how the collection checks itself,
-and what the numbers cannot tell you. If you want to quote a figure or build on the data, read this first.
+[whether you can rely on it](#can-you-rely-on-it), and what the numbers cannot tell you. If you want to quote a figure or
+build on the data, read this first.
 
 ## Where the numbers come from
 
@@ -90,6 +91,55 @@ is excluded when our company record tags it with a reason, or, until it is tagge
 open roles, a size very few startups reach. Every edition states how many companies were excluded and why. The rule was
 introduced on 2026-11-24 after the first full edition listed Domino's, AECOM and two staffing agencies among the largest
 "startup" boards.
+
+## Can you rely on it?
+
+{%- assign mk = site.data.markets -%}{%- assign mc = mk.coverage -%}
+
+The short answer: **the figures are exact for the companies we track, and the companies we track are a defined slice of
+startup hiring, not all of it.** Here is how to read them.
+
+- **Within a tracked board, the count is complete, not sampled.** We read the whole list of open roles a board
+  publishes, every day, and the checks above measure how much of it we got (about 99% of boards answer on a normal day;
+  the day's figure is in every report). The numbers are therefore facts about those boards, not estimates.
+- **Across the market, coverage is partial, and we say where.** Only companies whose careers page runs on
+  {{ site.coverage.vendors }} are tracked. Those six systems are the common choice of venture-backed technology companies,
+  so that is what the benchmark describes. Companies on Workday, iCIMS, Workable or a custom careers site, and most
+  large employers, are not in it. No statement on this site is a statement about "all startups" or "the labour market";
+  it is a statement about the {{ site.coverage.companies }} companies tracked, and each figure names its base.
+- **The mix is international and US-heavy.** {% if mk.ready and mk.countries.size > 0 %}{{ mk.countries[0].sharePct }}% of
+  the open roles that name a country are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country }},
+  {{ mk.countries[2].country }}, {{ mk.countries[3].country }} and {{ mk.countries[4].country }} follow with
+  {{ mk.countries[1].sharePct }}% to {{ mk.countries[4].sharePct }}% each ({{ mc.countryPct }}% of roles name a country).
+  {% endif %}A figure for "startups" is therefore weighted to the United States and Western Europe. The city and country
+  pages show the base for every row.
+- **Every figure stands on a stated base, and small bases are not shown.** A segment needs 5 companies; a city, 5
+  companies hiring there; a pay figure, 30 roles from 8 companies with no company supplying more than half. Where a page
+  shows a share, it says what it is a share of: {% if mk.ready %}{{ mc.modeKnownPct }}% of open roles state a work mode and
+  {{ mc.payPct }}% print a pay range, {% endif %}so the remote share and the salary figures describe those roles, not all
+  roles. Pay is printed most where the law requires it, so the salary pages lean to those US states.
+- **History is short, and the history-based figures say so.** Daily collection started on
+  {{ site.coverage.daily_since | date: "%-d %B %Y" }} for the full set, earlier for a first group, so growth, days-to-fill
+  and the movers currently cover the companies with at least 14 days of daily reads (each edition gives the count) over
+  the window it names, not yet 30 days or a quarter. Week-on-week comparisons begin with the second Monday edition and
+  gain one point a week. A change over a 16-day window at a few hundred companies is a real change at those companies;
+  it is not yet a trend.
+- **What the figures support, and what they do not.** Examples of the form a statement takes, with figures from the
+  edition of 23 November 2026.
+
+  | Supported | Not supported |
+  |---|---|
+  | "Company X has 171 open roles today, 43 more than 16 days ago." | "Company X is hiring 43 people." (A posting is not a hire; one posting can cover several hires, or none.) |
+  | "Open roles at the 21,598 tracked companies rose 0.9% over 16 days." | "Startup hiring rose 0.9%." |
+  | "Among US postings that print a salary, the median Data & AI role offers $203k." | "Data & AI engineers earn $203k." (Only some postings print pay; a posted range is not an accepted offer.) |
+  | "16.5% of open roles are flagged remote." | "16.5% of startup jobs are remote." (The base is tracked boards; many postings state no mode.) |
+  | "Product roles stayed open a median 85 days before closing." | "Product roles take 85 days to fill." (Closed means withdrawn or filled; we cannot tell which.) |
+
+- **How to check us.** Every figure in a report can be recomputed from the daily files of the same day, which beta
+  subscribers receive and which the [sample]({{ '/samples/daily-signals/' | relative_url }}) shows the columns of. Each
+  run re-counts 25 boards against the vendor's human careers page and re-fetches 10 closures, and the result is in the
+  quality record. Found a figure you cannot reproduce or a company that looks wrong? [Tell us]({{ '/contact/' | relative_url }}?topic=correction);
+  corrections are made in the next edition and noted in it.
 
 ## Cities, work mode, pay and skills
 

@@ -23,6 +23,9 @@ has the details. No advertising, no sponsored findings.
 - **First-party.** Every number comes from the company's own job board, read by us, not from a job aggregator.
 - **Published method.** The [methodology]({{ '/methodology/' | relative_url }}) describes every definition and the daily
   quality checks; every edition stays online in the [archive]({{ '/reports/' | relative_url }}) unchanged.
+- **Stated limits.** The companies tracked are those on six job-board systems, a defined slice of startup hiring, and
+  every figure names its base; [can you rely on it]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
+  figure supports and what it does not.
 - **Fixed definitions.** The function, seniority and AI/ML classification does not change between editions without a note.
 - **No tracking.** The site sets no cookies; a privacy-friendly counter tallies page views and nothing else ([privacy]({{ '/privacy/' | relative_url }})).
 

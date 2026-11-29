@@ -296,10 +296,10 @@ function), and the movers' names (example pills for the lookup). All from the la
 <p><b>What is collected.</b> Every open posting, once per company board: title, team, location, remote flag, the salary where the posting prints one, and the days it appeared and disappeared. From those: open roles, roles opened and closed, 30-day growth, days-to-fill, AI/ML and remote share, the mix of functions and seniority.</p>
 <p><b>Who is covered.</b> Startups and scale-ups whose boards run on those six vendors: {{ site.coverage.companies_before }} companies until {{ site.coverage.companies_since | date: "%-d %B %Y" }} and {{ site.coverage.companies }} since. {{ site.coverage.with_industry | capitalize }} of them, the YC-backed, also carry industry, team size and batch.</p>
 <p><b>How much history.</b> Daily collection began on {{ site.coverage.daily_since | date: "%-d %B %Y" }}; a first group has been read since {{ site.coverage.yc_subset_since | date: "%-d %B %Y" }}, so {% if v_history != "" %}{{ v_history }}{% else %}{{ hm.lists.historyCompaniesT }}{% endif %} companies have more than two weeks of history today. Every day adds a day. Quarter-on-quarter trends arrive in 2027; the daily record is what makes them possible.</p>
-<p><b>How it is checked.</b> Every figure on this site names what it is computed from: how many companies, how many roles. The definitions, and the checks that run each morning before anything is published, are on the <a href="{{ '/methodology/' | relative_url }}">methodology page</a>.</p>
+<p><b>How it is checked.</b> Every figure on this site names what it is computed from: how many companies, how many roles. The definitions, and the checks that run each morning before anything is published, are on the <a href="{{ '/methodology/' | relative_url }}">methodology page</a>, with <a href="{{ '/methodology/' | relative_url }}#can-you-rely-on-it">what a figure here supports and what it does not</a>.</p>
 </div>
-<div class="actions"><a class="btn alt" href="{{ '/about/' | relative_url }}">Who we are</a>
-<a class="btn alt" href="{{ '/for-data-teams/' | relative_url }}">The tables and their columns</a>
+<div class="actions"><a class="btn alt" href="{{ '/start/' | relative_url }}">How to read this site</a>
+<a class="btn alt" href="{{ '/about/' | relative_url }}">Who we are</a>
 <a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a></div>
 </div></section>
 
