@@ -90,7 +90,10 @@ tracked in the daily data but excluded from the benchmark**: the findings, chart
 is excluded when our company record tags it with a reason, or, until it is tagged, when its board lists more than 1,000
 open roles, a size very few startups reach. Every edition states how many companies were excluded and why. The rule was
 introduced on 2026-11-24 after the first full edition listed Domino's, AECOM and two staffing agencies among the largest
-"startup" boards.
+"startup" boards. The same exclusions apply to the movers in the daily e-mail. The tags come from name rules and from a
+list we extend whenever an edition or an e-mail shows a company that does not belong; until a company is tagged, it can
+appear. On 2026-11-29 the e-mail's movers included a city government, two retail chains and two listed companies, all
+since tagged, and public bodies are now excluded at any size.
 
 {% assign mk = site.data.markets %}{% assign mc = mk.coverage %}
 ## Can you rely on it?
