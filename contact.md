@@ -37,7 +37,7 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
 </div>
 <script>
 (function () {
-  var f = document.getElementById("contact"), sel = document.getElementById("contact-topic"), use = document.getElementById("contact-use"),
+  var f = document.querySelector("form#contact"), sel = document.getElementById("contact-topic"), use = document.getElementById("contact-use"),
       useLabel = document.getElementById("contact-use-label"), req = document.getElementById("contact-req-wrap"), subj = document.getElementById("contact-subject"),
       next = document.getElementById("contact-next");
   if (!f) return;
