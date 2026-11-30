@@ -8,7 +8,7 @@ dataset_name: "Hiring Pulse daily_signals sample: 200 companies, one day, 24 col
 ---
 # Free sample: one day of hiring signals for 200 companies
 
-One line per company for 2026-11-22, the second day of full collection, with every column the daily files carry.
+One line per company for 2026-11-22, the first day the full set of {{ site.coverage.companies }} companies was read, with every column the daily files carry.
 The 200 companies are a plain cut of that day's file, not the biggest or the fastest-growing. No sign-up.
 
 <p><a class="btn" href="{{ '/samples/daily_signals_sample.csv' | relative_url }}" download>Download daily_signals_sample.csv</a> <span class="muted small">24 columns, 200 rows, 108 KB</span></p>

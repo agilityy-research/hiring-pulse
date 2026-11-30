@@ -27,6 +27,8 @@ has the details. No advertising, no sponsored findings.
   every figure names its base; [can you rely on it]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
   figure supports and what it does not.
 - **Fixed definitions.** The function, seniority and AI/ML classification does not change between editions without a note.
+- **A person answers.** Every message from the contact page and every reply to a beta e-mail is read by a person, not a
+  ticket system.
 - **No tracking.** The site sets no cookies; a privacy-friendly counter tallies page views and nothing else ([privacy]({{ '/privacy/' | relative_url }})).
 
 ## Contact
@@ -37,4 +39,4 @@ For data requests, corrections, press and research questions, use the
 ## Next
 
 - Read [this week's report]({{ '/reports/latest/' | relative_url }}).
-- Get the daily data: [what you get, and how]({{ '/get-the-data/' | relative_url }}).
+- The daily files: [what you get, and how]({{ '/get-the-data/' | relative_url }}).

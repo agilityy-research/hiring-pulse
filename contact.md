@@ -69,7 +69,7 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
 })();
 </script>
 {%- else -%}
-<p class="card" id="contact-address"><b>Write to us:</b> <span id="contact-mail" data-u="data" data-d="agilityy.com">the address appears here when scripts run</span>.
+<p class="card" id="contact-address"><b>Write to us:</b> <span id="contact-mail" data-u="data" data-d="agilityy.com">turn on scripts to see the address</span>.
 Say what it is about (data access, a feed or an API, research, a correction, press), what you would use it for, and roughly what you need.
 <noscript>data [at] agilityy [dot] com</noscript></p>
 <script>(function(){var e=document.getElementById("contact-mail");if(!e)return;var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");var l=document.createElement("a");l.href="mailto:"+a+"?subject=Hiring%20Pulse";l.textContent=a;e.replaceWith(l);})();</script>
@@ -77,7 +77,7 @@ Say what it is about (data access, a feed or an API, research, a correction, pre
 
 ## What to expect
 
-- **Data access.** The daily history goes back to {{ site.coverage.daily_since }} and grows by one day every day. Cuts
+- **Data access.** The daily history goes back to {{ site.coverage.daily_since | date: "%-d %B %Y" }}. Cuts
   by company, industry or day, or the whole history as files, are arranged by reply; terms are on
   [get the data]({{ '/get-the-data/' | relative_url }}#terms-for-the-data).
 - **A feed or an API.** Neither exists yet. Telling us you would want one, and how, is what decides whether we build it.

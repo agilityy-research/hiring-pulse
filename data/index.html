@@ -15,7 +15,7 @@ bands: true
 <h1>Startup hiring data</h1>
 <p class="hero">Every day we read the job boards of {{ site.coverage.companies }} startups and scale-ups. These pages turn what they publish into figures on who is hiring, where, for what and at what pay.</p>{% if m.dateText %}
 <p class="sub">Roles open on {{ m.dateText }}.</p>{% endif %}
-<div class="actions"><a class="btn" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">Get the daily data{% if site.beta_signup_action != "" %} free{% endif %}</a><a class="btn alt" href="{{ '/reports/latest/' | relative_url }}">This week's report</a></div>
+<div class="actions"><a class="btn" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">Get the daily files{% if site.beta_signup_action != "" %} free{% endif %}</a><a class="btn alt" href="{{ '/reports/latest/' | relative_url }}">This week's report</a></div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -40,7 +40,7 @@ bands: true
 <h2>The daily data behind every page</h2>
 <div class="hub two">
 <a class="card hub-card" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">
-<span class="k">Get the daily data</span>
+<span class="k">The daily files</span>
 <p>Every tracked company, every day: open roles, roles opened and closed, growth, pay and work mode.{% if site.beta_signup_action != "" %} Free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}.{% endif %}</p>
 <span class="more">{% if site.beta_signup_action != "" %}Sign up free{% else %}See what you get{% endif %}</span></a>
 <a class="card hub-card" href="{{ '/for-data-teams/' | relative_url }}">

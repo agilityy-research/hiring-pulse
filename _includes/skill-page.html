@@ -35,7 +35,7 @@
 <p class="kicker">The most-named skills this week, with their share of all job descriptions read.</p>
 <ol class="bars ranked wide">
 {%- for x in s.top limit: 12 %}
-<li><span class="rk">{{ forloop.index }}</span><span class="name">{% if x.name == include.skill %}<b>{{ x.name }}</b>{% else %}<a href="{{ '/data/skills/' | append: x.name | slugify: 'latin' | append: '/' | relative_url }}">{{ x.name }}</a>{% endif %}</span><span class="track"><span class="fill" style="width:{{ x.barPct }}%"></span></span><span class="val">{{ x.sharePct }}%</span></li>
+<li><span class="rk">{{ forloop.index }}</span><span class="name">{% if x.name == include.skill %}<b>{{ x.name }}</b>{% else %}{%- assign xslug = x.name | slugify: 'latin' -%}<a href="{{ '/data/skills/' | append: xslug | append: '/' | relative_url }}">{{ x.name }}</a>{% endif %}</span><span class="track"><span class="fill" style="width:{{ x.barPct }}%"></span></span><span class="val">{{ x.sharePct }}%</span></li>
 {%- endfor %}
 </ol>
 <p class="small"><a href="{{ '/data/skills/' | relative_url }}">All thirty, by function, plus languages and certifications</a></p>

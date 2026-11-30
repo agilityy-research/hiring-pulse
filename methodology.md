@@ -29,23 +29,32 @@ build on the data, read this first.
   the vendor's job id, so a retitled role is still the same role.
 - **Opened and closed.** A role is *opened* the first day it appears and *closed* the first day it is gone. If a board
   returns an empty list after having had roles, we keep the previous day's list and record no closures, so a vendor
-  outage cannot show up as a mass lay-off.
+  outage cannot show up as a mass closure of roles.
 - **Days-to-fill.** How many days a posting stayed up: the age of a role on the day it closes, counted from the
   posting date the job board publishes (Greenhouse may give only a last-updated date), or, where it publishes none, from
   the first day we read the role. The figure is the median over the closed roles. We do not know whether a closed role was filled or withdrawn, so "days-to-fill" is the posting's
-  lifetime, not the hiring time. Roles older than 365 days at closure are left out as evergreen postings.
-- **Growth and the 30-day window.** Growth, roles opened and roles closed compare today with 30 days earlier for the
-  same companies. While the history is shorter than 30 days, the report says which span it measured (for example
-  "16 days earlier").
+  lifetime, not the hiring time. While the history is short the two origins behave differently: an age counted from our
+  first read cannot exceed the days we have read that board, while a published posting date can be up to a year old, so
+  the early medians lean on the boards that publish dates. Roles older than 365 days at closure are left out as evergreen postings.
+- **Growth and the 30-day window.** In the weekly report, growth, roles opened and roles closed compare today with 30
+  days earlier for the same companies. While the history is shorter than 30 days, the report says which span it measured
+  (for example "16 days earlier"). The daily files carry two growth figures: `growthPct`, the change in open roles since
+  the previous day's read as a share of that read, and `trend30dPct`, the change against the earliest read within the
+  last 30 days.
 - **Figures that need history, and figures that do not.** Open roles, functions, AI/ML share, remote share and
   seniority need only today's read, so they cover every company read in the last 3 days. Growth, roles opened and
   closed, days-to-fill and the movers need history, so they cover companies with at least 14 days of daily reads:
   until {{ site.coverage.flows_from }} that is mostly the Y Combinator subset read daily since {{ site.coverage.yc_subset_since }}
   (each edition gives the exact count),
   from then on every company.
-- **Signal.** One word per company per day that sums up the change in its open roles over the window: accelerating,
-  steady, flat or contracting. It is derived from the same growth figures by the same rule for every company, so you can
-  filter on it without reading the numbers.
+- **Signal.** One word per company per day, set by the same rule for every company, so you can filter on it without
+  reading the numbers. In the daily files: *accelerating* when the board opened 3 or more roles since the previous read
+  and its open roles grew by 20% or more; *contracting* when its open roles fell to 70% or less of the previous read and
+  none opened; *flat* when no role opened or closed; *steady* otherwise. In the weekly report, a company counts as
+  accelerating when its open roles rose by a fifth or more over the window with at least 3 roles opened, and as
+  contracting when they fell by a fifth or more; the report gives both shares among the companies with 14 or more days
+  of history. "Adding roles" and "closing roles" in a heading mean any net change; "accelerating" and "contracting"
+  always mean these thresholds.
 - **Since previous edition.** Each Monday edition is compared with the one before it on the same definitions; the
   trend chart gains one point per edition. When the job-title rules or a figure's definition change (last on 27 November
   2026: revised title rules, and days-to-fill taken over closed roles instead of across companies), the figures they
@@ -53,8 +62,9 @@ build on the data, read this first.
 - **Segments.** An industry, company-size bucket or vendor is reported only when it has at least 5 companies. Growth is
   computed on the segment's total open roles; days-to-fill is the median over its closed roles and remote share the median across its companies.
 - **Function, seniority, AI/ML.** Function comes from the job title, or from the posting's department when the title
-  names no function; seniority and AI/ML come from the title. All use a fixed, published list of keywords, the same one
-  the data products use, so numbers compare week to week. "AI/ML roles" means the title names AI, machine learning, LLMs,
+  names no function; seniority and AI/ML come from the title. All use one fixed list of keywords, the same every week and the
+  same in the daily files, so numbers compare week to week; the level words are listed on the salaries page, and the
+  function and AI/ML words are sent on request from the contact page. "AI/ML roles" means the title names AI, machine learning, LLMs,
   generative AI, deep learning, NLP, computer vision, or an applied or research scientist role. A data scientist title
   on its own is not counted, nor is a software engineer who will use AI tools, an employer tagline such as "(AI x
   Greentech)" or an AI-training gig ("AI Trainer").
@@ -76,9 +86,10 @@ next report.
 | Closures confirmed | Every run, 10 roles just marked closed are re-fetched at their job URL; confirmed means gone, redirected or no longer naming the role | alert below 90% confirmed |
 | Freshness | A day without a quality record | alert after 2 days |
 | Suspicious empties | Boards returning zero roles after having some (previous day's list kept) | reviewed when they cluster on one vendor |
+| Partial reads | Boards whose job list stopped at a vendor's page cap, counted every run and named in the edition when they affect a figure | reviewed every run |
 
 A healthy day looks like: about 99% of boards answered, open roles within a few percent of yesterday, careers-page
-agreement on 22 or more of 25 boards, closures confirmed 10 of 10. The first full day, 2026-11-22, measured 99.5% of
+agreement on 23 or more of 25 boards, closures confirmed 10 of 10. The first full day, 2026-11-22, measured 99.5% of
 boards answered, 21 of 21 verifiable boards in agreement and 10 of 10 closures confirmed.
 
 ## Who is in the benchmark, and who is not
@@ -88,7 +99,8 @@ venture-backed technology companies, but a public board does not make a startup.
 recruiting agencies, franchise networks, hospitals, universities and public bodies, and vendors' own test boards are
 tracked in the daily data but excluded from the benchmark**: the findings, charts, headline numbers and tables. A company
 is excluded when our company record tags it with a reason, or, until it is tagged, when its board lists more than 1,000
-open roles, a size very few startups reach. Every edition states how many companies were excluded and why. The rule was
+open roles, a size very few startups reach. Every edition states how many companies were excluded and why; the company count an edition reports (21,598 on 23
+November 2026) is the count after these exclusions, and the excluded companies stay in the daily files. The rule was
 introduced on 2026-11-24 after the first full edition listed Domino's, AECOM and two staffing agencies among the largest
 "startup" boards. The same exclusions apply to the movers in the daily e-mail. The tags come from name rules and from a
 list we extend whenever an edition or an e-mail shows a company that does not belong; until a company is tagged, it can
@@ -110,9 +122,10 @@ startup hiring, not all of it.** Here is how to read them.
   large employers, are not in it. No statement on this site is a statement about "all startups" or "the labour market";
   it is a statement about the {{ site.coverage.companies }} companies tracked, and each figure names its base.
 - **The mix is international and US-heavy.** {% if mk.ready and mk.countries.size > 0 %}{{ mk.countries[0].sharePct }}% of
-  the open roles that name a country are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country }},
+  all {{ mc.rolesT }} open roles are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country }},
   {{ mk.countries[2].country }}, {{ mk.countries[3].country }} and {{ mk.countries[4].country }} follow with
-  {{ mk.countries[1].sharePct }}% to {{ mk.countries[4].sharePct }}% each ({{ mc.countryPct }}% of roles name a country).
+  {{ mk.countries[1].sharePct }}% to {{ mk.countries[4].sharePct }}% each. {{ mc.countryPct }}% of roles name a country,
+  so each country's share of the roles that do is a little higher than these figures.
   {% endif %}A figure for "startups" is therefore weighted to the United States and Western Europe. The city and country
   pages show the base for every row.
 - **Every figure stands on a stated base, and small bases are not shown.** A segment needs 5 companies; a city, 5
@@ -121,7 +134,8 @@ startup hiring, not all of it.** Here is how to read them.
   {{ mc.payPct }}% print a pay range, {% endif %}so the remote share and the salary figures describe those roles, not all
   roles. Pay is printed most where the law requires it, so the salary pages lean to those US states.
 - **History is short, and the history-based figures say so.** Daily collection started on
-  {{ site.coverage.daily_since | date: "%-d %B %Y" }} for the full set, earlier for a first group, so growth, days-to-fill
+  {{ site.coverage.daily_since | date: "%-d %B %Y" }} for {{ site.coverage.companies_before }} companies and on
+  {{ site.coverage.companies_since | date: "%-d %B %Y" }} for the full set, earlier for a first group, so growth, days-to-fill
   and the movers currently cover the companies with at least 14 days of daily reads (each edition gives the count) over
   the window it names, not yet 30 days or a quarter. Week-on-week comparisons begin with the second Monday edition and
   gain one point a week. A change over a 16-day window at a few hundred companies is a real change at those companies;
@@ -132,7 +146,7 @@ startup hiring, not all of it.** Here is how to read them.
   | Supported | Not supported |
   |---|---|
   | "Company X has 171 open roles today, 43 more than 16 days ago." | "Company X is hiring 43 people." (A posting is not a hire; one posting can cover several hires, or none.) |
-  | "Open roles at the 21,598 tracked companies rose 0.9% over 16 days." | "Startup hiring rose 0.9%." |
+  | "Open roles at the 648 companies with 14 or more days of daily history rose 0.9% over 16 days (1,895 opened, 1,800 closed)." | "Startup hiring rose 0.9%." Or: "Open roles at the 21,598 tracked companies rose 0.9%." (The other 20,950 companies had no 16-day history yet.) |
   | "Among US postings that print a salary, the median Data & AI role offers $203k." | "Data & AI engineers earn $203k." (Only some postings print pay; a posted range is not an accepted offer.) |
   | "16.5% of open roles are flagged remote." | "16.5% of startup jobs are remote." (The base is tracked boards; many postings state no mode.) |
   | "Product roles stayed open a median 85 days before closing." | "Product roles take 85 days to fill." (Closed means withdrawn or filled; we cannot tell which.) |
@@ -191,6 +205,19 @@ and [skills in demand]({{ '/data/skills/' | relative_url }}) pages are recompute
 - Daily history on the full set of companies starts on {{ site.coverage.daily_since }} ({{ site.coverage.companies_before }} companies) and
   {{ site.coverage.companies_since }} ({{ site.coverage.companies }}); the YC subset ({{ site.coverage.yc_subset }} companies in the 20 November baseline) was collected
   from {{ site.coverage.yc_subset_since }}. The history-based figures for every company therefore fill in through December 2026.
+
+## Terms used across the site
+
+- **Adding roles, closing roles, cuts.** Any net change in a company's open roles over the window named. A closed role was
+  filled or withdrawn; we cannot tell which, and nothing on this site is a statement about staff numbers.
+- **Accelerating, contracting.** The signal thresholds above: open roles up or down by a fifth or more over the window.
+- **Remote role.** In the report and on the front page, a role whose location or remote flag says remote, counted over all
+  open roles. On the data pages, a role whose posting states remote, counted over the roles that state a work mode.
+- **Fully remote company.** A company with 10 or more open roles of which 99.5% or more are flagged remote. The fully remote
+  list adds an upper limit of 300 open roles, because a fully remote board that size is rarely one startup, so its count
+  is a little lower than the report's.
+- **Mid, in the seniority table.** A title with no seniority word in it. It spans every level and is not "mid-level".
+- **Days-to-fill.** The days a posting stayed up before it came down, as defined above; not the time to hire.
 
 ## Quoting the reports
 

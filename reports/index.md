@@ -8,7 +8,7 @@ permalink: /reports/
 
 A new edition every Monday, before the US workday starts, built from that morning's read of {{ site.coverage.companies }} company job
 boards. Each edition gives you the week's key findings and charts first, then the headline numbers with their change since
-the previous edition, then the full tables by function, industry, company size and job-board vendor. Every edition is free
+the previous edition, then the full tables by function and industry, and the company lists. Every edition is free
 to read and to quote under CC BY 4.0.
 
 The newest edition is always at [reports/latest]({{ '/reports/latest/' | relative_url }}). To get each new one as it

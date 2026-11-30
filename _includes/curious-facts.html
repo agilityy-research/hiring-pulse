@@ -114,7 +114,7 @@
 {%- if intern and intern.shareOfAllPct > 0 and ft -%}
 {%- assign i_in = 100.0 | divided_by: intern.shareOfAllPct | round -%}
 <div class="card fact"><b class="n">1 in {{ i_in }}</b>
-<p><b>One startup opening in {{ i_in }} is an internship.</b> Of the roles that state a contract type, {{ ft.sharePct }}% are full-time and {{ intern.sharePct }}% are internships.</p>
+<p><b>One startup opening in {{ i_in }} is an internship</b>, counted over all open roles. Among the roles whose posting states a contract type, {{ ft.sharePct }}% are full-time and {{ intern.sharePct }}% internships.</p>
 <a class="more" href="{{ '/data/cities/#work-mode' | relative_url }}">Contract types</a></div>
 {%- endif -%}
 

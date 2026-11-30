@@ -17,8 +17,8 @@ that record.
 
 ## Free during the beta: every company, every day, by e-mail
 
-Until {{ site.beta_end | date: "%-d %B %Y" }}, the whole daily record is free. Sign up with a work e-mail and two short
-answers, confirm the address from the e-mail we send, and every morning before the US workday starts you get:
+Until {{ site.beta_end | date: "%-d %B %Y" }}, the whole daily record is free. Sign up with a work e-mail, your role and one line on
+what you would use it for, confirm the address from the e-mail we send, and every morning before the US workday starts you get:
 
 - **Who moved.** The companies that added and cut the most roles since the day before, with their open-role counts.
 - **Two spreadsheets for the day**, opening in Excel or Google Sheets. *Companies*: one line per tracked company with its
@@ -29,8 +29,8 @@ answers, confirm the address from the e-mail we send, and every morning before t
 - **The six days before**, linked in the same e-mail. Every link works for 7 days, so a missed morning costs nothing.
 
 Each e-mail ends with one question. Replies reach a person, and they decide what the paid version looks like. After the
-beta the daily files will be $99 a month; we will write two weeks before the end date, and nothing is charged unless
-you choose to subscribe then.
+beta the daily files become a paid subscription; we will write two weeks before the end date with the terms, and nothing
+is charged unless you choose to subscribe then.
 
 {% include beta-signup.html %}
 
@@ -58,7 +58,7 @@ in your own storage, a regular feed into your warehouse, or a cut of particular 
 say what it is for and roughly what you need. Journalists and researchers usually get a cut free, with attribution.
 The column list and loading notes are on [for data teams]({{ '/for-data-teams/' | relative_url }}).
 
-<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Request data access</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
+<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
 
 A feed into your warehouse and an API do not exist yet. Which teams ask for them, and how they would use them, decides
 whether we build them; the daily files and history cuts are what you can have today.
