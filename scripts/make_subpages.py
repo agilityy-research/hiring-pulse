@@ -45,16 +45,16 @@ def main() -> None:
                     continue
                 city = row["city"]
                 write(ROOT / "data" / "salaries" / f"{slug(fn)}-{slug(city)}.html", {
-                    "title": f"{fn} salaries in {city}, startup pay",
-                    "description": f"The median salary US startups advertise for {fn} roles in {city}, against other US cities and other functions, with the postings behind each figure and pay by level.",
+                    "title": f"{fn} salaries in {city}",
+                    "description": f"What US startups advertise for {fn} roles in {city}: the median against other cities and functions, the postings behind each figure, and pay by level.",
                     "permalink": f"/data/salaries/{slug(fn)}-{slug(city)}/", "layout": "default", "bands": "true",
                     "fn": fn, "city": city},
                     "{% include salary-pair.html fn=page.fn city=page.city %}", written)
     for c in m.get("cities", []):
         city = c["label"]
         write(ROOT / "data" / "cities" / f"{slug(city)}.html", {
-            "title": f"Startup hiring in {city}: roles, pay, remote",
-            "description": f"Startups and scale-ups hiring in {city} this week: open roles and companies, the functions they hire for, the remote, hybrid and on-site split, and pay. Counted daily from their job boards.",
+            "title": f"Startup hiring in {city}",
+            "description": f"Startups hiring in {city} this week: open roles and companies, functions, the remote, hybrid and on-site split, and pay, counted daily from their job boards.",
             "permalink": f"/data/cities/{slug(city)}/", "layout": "default", "bands": "true",
             "city": city},
             "{% include city-page.html city=page.city %}", written)
