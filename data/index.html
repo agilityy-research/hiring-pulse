@@ -27,7 +27,7 @@ bands: true
 <span class="more">By function, level and city</span></a>
 <a class="card hub-card" href="{{ '/data/cities/' | relative_url }}">
 <span class="k">Hiring by city</span>
-{%- if m.cities.size > 0 %}<b class="n">{{ m.cities[0].rolesT }}</b><p>Open startup roles in {{ m.cities[0].label }}, the largest market, at {{ m.cities[0].companiesT }} companies. {{ m.cities[0].modes.remote }}% of its roles that state a work mode are fully remote, against {{ m.workMode.overall.remote }}% of all roles that state one.</p>{% else %}<p>Where startups hire, and how.</p>{% endif %}
+{%- if m.cities.size > 0 %}<b class="n">{{ m.cities[0].rolesT }}</b><p>Open startup roles in {{ m.cities[0].label }}, the largest market, at {{ m.cities[0].companiesT }} companies. {{ m.cities[0].modes.remote }}% of its roles that state a work mode are remote, against {{ m.workMode.overall.remote }}% of all roles that state one.</p>{% else %}<p>Where startups hire, and how.</p>{% endif %}
 <span class="more">Top cities, roles and work mode</span></a>
 <a class="card hub-card" href="{{ '/data/skills/' | relative_url }}">
 <span class="k">Skills in demand</span>

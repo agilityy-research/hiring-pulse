@@ -18,14 +18,14 @@ The 200 companies are a plain cut of that day's file, not the biggest or the fas
 | Column | What it holds |
 |---|---|
 | `snapshotAt`, `company`, `provider`, `slug`, `careersUrl` | when the board was read, and which board |
-| `signal` | accelerating, steady, flat or contracting, from the 30-day trend |
+| `signal` | accelerating, steady, flat or contracting, set from the change since the previous day's read; the rule is in the [methodology]({{ '/methodology/' | relative_url }}) |
 | `openRoles`, `previousOpenRoles`, `newRoles`, `closedRoles`, `netChange`, `growthPct` | the day's count and the change since the day before |
 | `trend30dPct`, `rolesOpened30d`, `rolesClosed30d`, `medianDaysToFill` | the 30-day view; in this sample still flat, as collection had run for two days |
 | `remoteSharePct`, `aiRoles`, `aiRoleSharePct` | share of open roles flagged remote; roles with AI/ML in the title |
 | `snapshotsRecorded` | how many days this company has been read |
 | `functions`, `seniorityMix`, `topDepartments`, `topLocations` | JSON arrays of `{name, count}` |
 
-The same columns, defined one by one with their loading notes, are on [for data teams]({{ '/for-data-teams/' | relative_url }}).
+The three tables and their loading notes are on the [For data teams]({{ '/for-data-teams/' | relative_url }}) page.
 The companion table, the roles opened and closed on the same day, is the [job events sample]({{ '/samples/job-events/' | relative_url }}).
 
 ## The full data

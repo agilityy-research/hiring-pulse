@@ -21,7 +21,7 @@ dataset_name: "Startup hiring by city and work mode"
 <div class="stats" aria-label="City figures">
 <div class="stat"><b>{{ cov.citiesWithFiveCompaniesT }}</b><span>cities where 5 or more of the companies are hiring</span></div>
 <div class="stat"><b>{{ c1.rolesT }}</b><span>open roles in {{ c1.label }}, the largest startup job market</span></div>
-{%- if us %}<div class="stat"><b>{{ us.sharePct }}%+</b><span>of open roles are in the United States (at least: some roles name no country)</span></div>{% endif %}
+{%- if us %}<div class="stat"><b>{{ us.sharePct }}%</b><span>of open roles are in the United States; {{ 100.0 | minus: cov.countryPct | round: 1 }}% name no country, so the true share is a little higher</span></div>{% endif %}
 <div class="stat"><b>{{ m.workMode.overall.remote }}%</b><span>of roles that state a work mode are fully remote ({{ m.workMode.overall.knownPct }}% state one)</span></div>
 </div>
 </div></section>
@@ -124,7 +124,7 @@ dataset_name: "Startup hiring by city and work mode"
 <div class="facts">
 <div class="card"><h3>One role, one city</h3><p>A role counts once, in the first city its posting names. A posting listing five offices counts in the first.</p></div>
 <div class="card"><h3>Names cleaned</h3><p>Spellings of one city are merged (NYC and New York City, München and Munich). A city with no country takes the country most of its roles name.</p></div>
-<div class="card"><h3>Startups only</h3><p>Employers with more than 1,000 open roles, staffing agencies, franchises and test boards are left out, as in the weekly report.</p></div>
+<div class="card"><h3>Startups only</h3><p>Large employers, staffing and recruiting agencies, franchise networks, hospitals, universities and public bodies, and vendors' test boards are left out, as in the weekly report, once they are tagged; a board that does not belong can appear until then.</p></div>
 <div class="card"><h3>Updated weekly</h3><p>Recomputed from the latest daily read of every board; the date at the top is that read. <a href="{{ '/methodology/' | relative_url }}">Methodology</a>.</p></div>
 </div>
 <details><summary>Coverage by job-board vendor</summary>

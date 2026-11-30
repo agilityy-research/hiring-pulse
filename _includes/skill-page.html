@@ -10,7 +10,7 @@
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h1>{{ include.skill }} in startup job descriptions</h1>
 {%- if k and s.ready %}
-<p class="hero">{{ k.sharePct }}% of startup job descriptions name {{ include.skill }}: {{ k.rolesT }} of the {{ s.taggedT }} open roles whose description has been read, the number {{ rank }} skill of the thirty most named.</p>
+<p class="hero">{{ k.sharePct }}% of startup job descriptions name {{ include.skill }}: {{ k.rolesT }} of the {{ s.taggedT }} open roles whose description has been read, ranked {{ rank }} of the thirty most-named skills.</p>
 <p class="sub">Skills are read from the text of each posting on the company's own job board, with the same word list every week. <a href="{{ '/data/skills/' | relative_url }}">How skills are counted</a>.</p>
 {%- else %}
 <p class="hero">{{ include.skill }} is not among the thirty most-named skills this week.</p>
@@ -27,11 +27,11 @@
 <li><span class="name">{{ f.function }}<small>{{ f.taggedRolesT }} descriptions read</small></span><span class="track"><span class="fill" style="width:{{ hit.sharePct | times: 2 | at_most: 100 }}%"></span></span><span class="val">{{ hit.sharePct }}%<small>{{ hit.rolesT }} roles</small></span></li>
 {%- endif %}{% endfor %}
 </ol>
-{%- unless any %}<p class="muted">{{ include.skill }} is spread across functions without being among any one function's most-named skills.</p>{% endunless %}
+{%- unless any %}<p class="muted">{{ include.skill }} is not among the most-named skills of any single function this week, so no breakdown by function is shown. The daily files carry every role's skills, so one can be computed from them.</p>{% endunless %}
 </div></section>
 
 <section class="band tint"><div class="wrap">
-<h2>Alongside {{ include.skill }}</h2>
+<h2>The most-named skills this week</h2>
 <p class="kicker">The most-named skills this week, with their share of all job descriptions read.</p>
 <ol class="bars ranked wide">
 {%- for x in s.top limit: 12 %}

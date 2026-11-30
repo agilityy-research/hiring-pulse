@@ -9,8 +9,8 @@ dataset_name: "Hiring Pulse full history: daily_signals, job_events, companies"
 # For data teams: the tables, their schema and a sample
 
 The weekly report is one view of the daily data: every company, every day, every role opened or closed. That is what
-you build on: hiring-momentum signals for sales and investing, time-to-fill and department-demand benchmarks for talent
-teams, labour-market research on early-stage companies. No personal data is collected; the sources are the job boards
+you build on: hiring-momentum signals for sales and investing teams; days-to-fill (how long a posting stays up) and
+function-demand benchmarks for talent teams; labour-market research on early-stage companies. No personal data is collected; the sources are the job boards
 companies publish for their own careers pages.
 
 {% if site.beta_signup_action != "" %}During the beta, every company's daily files are free by e-mail until
@@ -21,23 +21,23 @@ whole history or a regular feed into your own systems, [ask us]({{ '/contact/' |
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
 
-What you can have today: the daily files, the history since {{ site.coverage.daily_since }} as files, and cuts by
+What you can have today: the daily files, the history since {{ site.coverage.daily_since | date: "%-d %B %Y" }} as files, and cuts by
 company, industry or day, licensed for use inside your organisation ([terms]({{ '/get-the-data/' | relative_url }}#terms-for-the-data)).
 A warehouse feed and an API are not built; tell us if you would want one and how, because that is what decides it.
 
 ## What is in it
 
-Three tables, appended daily, with the history from the first day of collection.
+Three tables. `daily_signals` and `job_events` are appended every day from the first day of collection and are the two files in the daily e-mail; `companies` is refreshed monthly and comes with a history delivery.
 
 | Table | One row per | Rows per day | Columns |
 |---|---|---|---|
 | `companies` | company | one per company, refreshed monthly | key, name, job-board vendor and slug, careers URL, website; for the YC-backed companies ({{ site.coverage.with_industry }}) also industry, sub-industry, team size, batch |
 | `daily_signals` | company × day | one per tracked company, {{ site.coverage.companies }} a day | snapshot time, open roles, previous open roles, new and closed roles, net change, growth %, 30-day trend, roles opened and closed in 30 days, median days-to-fill, remote share, AI/ML roles and share, functions, seniority mix, top departments, top locations, snapshots recorded, one-word signal |
-| `job_events` | role opened or closed | about 2,000 a day, under half a percent of open roles | event type, company, vendor, slug, job id, title, department, location, remote flag, URL, first seen, closed at, days open; plus one baseline row per role that was already open when a board entered the history |
+| `job_events` | role opened or closed | one per role opened or closed that day; the count grows as more boards gain history | event type, company, vendor, slug, job id, title, department, location, remote flag, URL, first seen, closed at, days open; plus one baseline row per role that was already open when a board entered the history |
 
 Coverage: {{ site.coverage.companies }} companies with a public {{ site.coverage.vendors }} board, daily since
-{{ site.coverage.companies_since }} ({{ site.coverage.companies_before }} companies from {{ site.coverage.daily_since }}); a
-{{ site.coverage.yc_subset }}-company Y Combinator subset (of the {{ site.coverage.with_industry }} YC companies that carry industry data) was collected daily from {{ site.coverage.yc_subset_since }}. The
+{{ site.coverage.companies_since | date: "%-d %B %Y" }} ({{ site.coverage.companies_before }} companies from {{ site.coverage.daily_since | date: "%-d %B %Y" }}); a
+{{ site.coverage.yc_subset }}-company Y Combinator subset (of the {{ site.coverage.with_industry }} YC companies that carry industry data) was collected daily from {{ site.coverage.yc_subset_since | date: "%-d %B %Y" }}. The
 30-day fields (growth, trend, roles opened and closed in 30 days, days-to-fill) fill in through December 2026 as the
 history passes 14 and 30 days. The weekly benchmark rows (the tables behind the report: per industry, size bucket,
 vendor and function) can be added to a custom delivery.
@@ -61,9 +61,8 @@ Deduplicate `job_events` on vendor, slug, job id and event type.
 ## Getting it into a warehouse
 
 {% if site.beta_signup_action != "" %}During the beta the daily files arrive by e-mail as download links; a scheduled
-job can fetch them each morning. {% endif %}A delivered history (files in your storage bucket, or a warehouse share) is
-set up on request, because the daily history is only weeks old: [ask us]({{ '/contact/' | relative_url }})
-and say what for. Academic and journalistic use: usually a free cut with attribution.
+job can fetch them each morning. {% endif %}A delivered history (files in your storage bucket) is set up on request: [ask us]({{ '/contact/' | relative_url }})
+and say what it is for. Academic and journalistic use: usually a free cut with attribution.
 
 ## Quality
 
@@ -78,4 +77,4 @@ numbers are on the [methodology]({{ '/methodology/' | relative_url }}) page. Wha
 {% endif %}<a class="btn{% if site.beta_signup_action != "" %} alt{% endif %}" href="{{ '/contact/' | relative_url }}">Ask for a history delivery</a></p>
 
 Use the [contact page]({{ '/contact/' | relative_url }}) with your organisation, what the data is for, the tables you need and how you
-would like them delivered. We reply within two business days.
+would like them delivered. We reply within two working days.

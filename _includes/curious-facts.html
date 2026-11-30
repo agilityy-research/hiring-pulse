@@ -64,7 +64,7 @@
 {%- endfor -%}
 {%- if fmax and fmin and fmax.function != fmin.function -%}
 <div class="card fact"><b class="n">{{ fmax.modes.remote }}%</b>
-<p><b>{{ fmax.function }} is the most remote startup job function.</b> {{ fmax.modes.remote }}% of its roles that state a work mode are fully remote, against {{ fmin.modes.remote }}% in {{ fmin.function }}.</p>
+<p><b>{{ fmax.function }} is the most remote startup job function.</b> {{ fmax.modes.remote }}% of its roles that state a work mode are remote, against {{ fmin.modes.remote }}% in {{ fmin.function }}.</p>
 <a class="more" href="{{ '/data/cities/#work-mode' | relative_url }}">Work mode by function</a></div>
 {%- endif -%}
 
@@ -123,7 +123,7 @@
 <section class="band" id="facts"><div class="wrap">
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h2>Numbers worth sharing</h2>
-<p class="sub muted">From the daily read of {{ m.dateText }}: {{ m.coverage.rolesT }} open roles at {{ m.coverage.companiesT }} startups and scale-ups{% if include.report_date %}, so the totals differ from the Monday edition above{% endif %}. Each sentence names what it counts. Free to quote with a link to this site.</p>
+<p class="sub muted">From the daily read of {{ m.dateText }}: {{ m.coverage.rolesT }} open roles at {{ m.coverage.companiesT }} startups and scale-ups{% if include.report_date %}, so the totals differ from the Monday edition above: a board that did not answer in the last three days is left out until it does, and the title rules can be revised between an edition and a later read (the methodology dates each revision){% endif %}. Each sentence names what it counts. Free to quote with a link to this site.</p>
 <div class="curious">
 {{ cards }}
 </div>

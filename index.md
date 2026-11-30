@@ -108,9 +108,9 @@ function), and the movers' names (example pills for the lookup). All from the la
 {%- if v_open != "" %}
 <div class="stats" aria-label="Headline numbers">
 <div class="stat"><b>{{ v_open }}</b><span>open roles this week</span>{% if d_open != "" and d_open != "—" %}<span class="delta">{{ d_open }} vs previous edition</span>{% endif %}</div>
-{%- if v_contract != "" and v_accel != "" %}<div class="stat"><b>{{ v_contract }} <small>vs</small> {{ v_accel }}</b><span>of {% if v_history != "" %}the {{ v_history }} {% endif %}companies with 14+ days of history are contracting vs accelerating: open roles down or up by a fifth or more</span></div>{% elsif v_companies != "" %}<div class="stat"><b>{{ v_companies }}</b><span>companies tracked</span></div>{% endif %}
+{%- if v_contract != "" and v_accel != "" %}<div class="stat"><b>{{ v_contract }} <small>vs</small> {{ v_accel }}</b><span>of {% if v_history != "" %}the {{ v_history }} {% endif %}companies with 14+ days of history are contracting vs accelerating: open roles down, or up, by a fifth or more in {{ win_days | default: 16 }} days (thresholds in the methodology)</span></div>{% elsif v_companies != "" %}<div class="stat"><b>{{ v_companies }}</b><span>companies tracked</span></div>{% endif %}
 {%- if v_fill != "" and v_fill != "—" %}<div class="stat"><b>{{ v_fill }}</b><span>median days a posting stayed up before it closed</span>{% if d_fill != "" and d_fill != "—" %}<span class="delta">{{ d_fill }}</span>{% endif %}</div>{% endif %}
-{%- if ai_agents %}<div class="stat"><b>{{ ai_agents.sharePct }}%</b><span>of job descriptions name AI agents (daily read of {{ mk.dateText }})</span></div>{% elsif v_remote != "" and v_remote != "—" %}<div class="stat"><b>{{ v_remote }}</b><span>of open roles flagged remote</span></div>{% endif %}
+{%- if ai_agents %}<div class="stat"><b>{{ ai_agents.sharePct }}%</b><span>of the {{ mk.skills.taggedT }} job descriptions read name AI agents (daily read of {{ mk.dateText }})</span></div>{% elsif v_remote != "" and v_remote != "—" %}<div class="stat"><b>{{ v_remote }}</b><span>of open roles flagged remote</span></div>{% endif %}
 </div>
 {%- endif %}
 <div class="actions"><a class="btn" href="{{ '/reports/latest/' | relative_url }}">Read this week's report</a>
@@ -133,19 +133,19 @@ function), and the movers' names (example pills for the lookup). All from the la
 <div class="cgrid">
 
 <div class="card ccard" id="chart-movers">
-<p class="label">Growing against shrinking</p>
+<p class="label">Accelerating against contracting</p>
 {%- assign ratio_txt = "" -%}
 {%- if v_contract != "" and v_accel != "" -%}
 {%- assign c_n = v_contract | remove: "%" | plus: 0.0 -%}{%- assign a_n = v_accel | remove: "%" | plus: 0.0 -%}
 {%- if a_n > 0 and c_n > 0 -%}
 {%- assign ratio = c_n | divided_by: a_n -%}
-{%- if ratio >= 2.2 -%}{%- assign ratio_txt = "More than twice as many startups are cutting (" | append: v_contract | append: ") as growing (" | append: v_accel | append: ")" -%}
-{%- elsif ratio >= 1.95 -%}{%- assign ratio_txt = "Twice as many startups are cutting (" | append: v_contract | append: ") as growing (" | append: v_accel | append: ")" -%}
-{%- elsif ratio >= 1.6 -%}{%- assign ratio_txt = "Nearly twice as many startups are cutting (" | append: v_contract | append: ") as growing (" | append: v_accel | append: ")" -%}
-{%- elsif ratio >= 1.0 -%}{%- assign ratio_txt = "More startups are cutting (" | append: v_contract | append: ") than growing (" | append: v_accel | append: ")" -%}
-{%- else -%}{%- assign ratio_txt = "More startups are growing (" | append: v_accel | append: ") than cutting (" | append: v_contract | append: ")" -%}{%- endif -%}
+{%- if ratio >= 2.2 -%}{%- assign ratio_txt = "More than twice as many startups are contracting (" | append: v_contract | append: ") as accelerating (" | append: v_accel | append: ")" -%}
+{%- elsif ratio >= 1.95 -%}{%- assign ratio_txt = "Twice as many startups are contracting (" | append: v_contract | append: ") as accelerating (" | append: v_accel | append: ")" -%}
+{%- elsif ratio >= 1.6 -%}{%- assign ratio_txt = "Nearly twice as many startups are contracting (" | append: v_contract | append: ") as accelerating (" | append: v_accel | append: ")" -%}
+{%- elsif ratio >= 1.0 -%}{%- assign ratio_txt = "More startups are contracting (" | append: v_contract | append: ") than accelerating (" | append: v_accel | append: ")" -%}
+{%- else -%}{%- assign ratio_txt = "More startups are accelerating (" | append: v_accel | append: ") than contracting (" | append: v_contract | append: ")" -%}{%- endif -%}
 {%- endif -%}{%- endif -%}
-<p class="take">{% if ratio_txt != "" %}{{ ratio_txt }}{% if v_history != "" %}, among the {{ v_history }} with 14+ days of history{% endif %}.{% else %}{{ heads[2] | default: "Which companies added and cut the most roles" }}{% endif %}</p>
+<p class="take">{% if ratio_txt != "" %}{{ ratio_txt }}{% if v_history != "" %}, among the {{ v_history }} with 14+ days of history{% endif %}. Contracting: open roles down by a fifth or more over the window; accelerating: up by a fifth or more with at least 3 roles opened.{% else %}{{ heads[2] | default: "Which companies added and cut the most roles" }}{% endif %}</p>
 <p class="sub2">One dot per company with 14+ days of daily history: open roles across, on a log scale; change in open roles{% if win_days != "" %} over {{ win_days }} days{% endif %} up and down. Click a dot for the company, or filter.</p>
 <p class="chips" id="scatter-filters" hidden><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="grow" aria-pressed="false">Growing 20%+</button><button type="button" data-f="ai" aria-pressed="false">AI-heavy, 25%+ AI/ML titles, 10+ roles</button><button type="button" data-f="remote" aria-pressed="false">Fully remote, 10+ roles</button></p>
 {%- assign mv_rel = "/reports/charts/" | append: latest_date | append: "-movers.svg" -%}
@@ -205,8 +205,8 @@ function), and the movers' names (example pills for the lookup). All from the la
 <p class="label">Remote, company by company</p>
 {%- assign rs = nil -%}{%- if hm and hm.remoteSplit and hm.remoteSplit.total > 0 -%}{%- assign rs = hm.remoteSplit -%}{%- endif -%}
 {%- assign none_b = nil -%}{%- if rs -%}{%- assign none_b = rs.buckets | where: "key", "none" | first -%}{%- endif -%}
-<p class="take">{% if v_remote != "" and none_b %}{{ v_remote }} of open roles are remote, yet {{ none_b.sharePct | round }}% of startups with {{ rs.minOpenRoles }}+ openings offer none.{% else %}{{ heads[5] | default: "Remote roles are concentrated in a minority of companies" }}{% endif %}</p>
-<p class="sub2">Startups with {{ rs.minOpenRoles | default: 10 }} or more open roles{% if rs %} ({{ rs.totalT | default: rs.total }} this week){% endif %}, by the share of their roles flagged remote. Fully remote means {{ rs.fullyRemotePct | default: 99.5 }}% or more of them, as in the report.</p>
+<p class="take">{% if v_remote != "" and none_b %}{{ v_remote }} of open roles are remote, yet {{ none_b.sharePct }}% of startups with {{ rs.minOpenRoles }}+ openings offer none.{% else %}{{ heads[5] | default: "Remote roles are concentrated in a minority of companies" }}{% endif %}</p>
+<p class="sub2">Startups with {{ rs.minOpenRoles | default: 10 }} or more open roles{% if rs %} ({{ rs.totalT | default: rs.total }} this week){% endif %}, by the share of their roles flagged remote. Fully remote means {{ rs.fullyRemotePct | default: 99.5 }}% or more of them, as in the report. Remote here means the location or remote flag says so, over all open roles, as in the report; the cities page uses the stated work mode and a smaller base.</p>
 <ol class="bars split" id="remote-split">{% if rs %}{% for b in rs.buckets %}<li><span class="name">{{ b.label }}</span><span class="track"><span class="fill" style="width:{{ b.sharePct }}%"></span></span><span class="val">{{ b.countT | default: b.count }}<small>{{ b.sharePct }}% of {{ rs.totalT | default: rs.total }}</small></span></li>{% endfor %}{% endif %}</ol>
 <p class="small"><a href="{{ '/data/cities/#work-mode' | relative_url }}">Remote, hybrid and on-site by city and function</a></p>
 </div>
@@ -221,7 +221,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 <div class="card ccard" id="chart-cities">
 <p class="label">City trade-offs</p>
 <p class="take">{{ c0.label }} leads on volume ({{ c0.rolesT }} open roles){% if pmax %}, {{ pmax.name }} on advertised pay ({{ pmax.medianText }} median){% endif %}{% if hmax %}{% if pmax %} and{% else %},{% endif %} {{ hmax.label }} on hybrid ({{ hmax.modes.hybrid }}%){% endif %}, among the ten largest cities.</p>
-<p class="sub2">The ten largest cities: open roles, the remote / hybrid / on-site split of roles that state a work mode, and the median salary among postings that publish one, in that country's currency.</p>
+<p class="sub2">The ten largest cities: open roles, the remote / hybrid / on-site split of roles that state a work mode, and the median salary among postings that publish one, in that country's currency. Roles open on {{ mk.dateText }}.</p>
 <ol class="bars city">
 <li class="hd"><span></span><span>Open roles</span><span></span><span class="mixh">Work mode</span><span>Median pay</span></li>
 {%- for c in mk.cities limit: 10 -%}
@@ -233,7 +233,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 {%- endfor %}
 </ol>
 <p class="legend"><i class="r"></i>Remote <i class="h"></i>Hybrid <i class="o"></i>On-site</p>
-<p class="small"><a href="{{ '/data/cities/' | relative_url }}">All {{ mk.cities.size }} cities</a> · <a href="{{ '/data/salaries/#cities' | relative_url }}">Pay by city and function</a></p>
+<p class="small"><a href="{{ '/data/cities/' | relative_url }}">The {{ mk.cities.size }} largest cities</a> · <a href="{{ '/data/salaries/#cities' | relative_url }}">Pay by city and function</a></p>
 </div>
 {%- endif %}
 </div>
@@ -266,9 +266,9 @@ function), and the movers' names (example pills for the lookup). All from the la
 {%- endif %}
 {%- if hm.aiLeaders and hm.aiLeaders.rows.size > 0 %}
 <div class="card ccard" id="chart-ai">
-<p class="label">AI-native boards</p>
+<p class="label">AI-heavy boards</p>
 <p class="take">{{ heads[4] | default: "Where AI/ML roles are most of the hiring" }}</p>
-<p class="sub2">Boards with {{ hm.aiLeaders.minOpenRoles }} or more open roles and the highest share of AI/ML titles{% if v_ai != "" %}, against {{ v_ai }} of all open roles{% endif %}.</p>
+<p class="sub2">Boards with {{ hm.aiLeaders.minOpenRoles }} or more open roles and the highest share of AI/ML titles{% if v_ai != "" %}, against {{ v_ai }} of all open roles{% endif %}. A board that is not a startup can appear until it is tagged.</p>
 <ol class="bars leaders">
 {%- for r in hm.aiLeaders.rows limit: 5 %}
 <li><span class="name">{{ r.company }}<small>{{ r.openRolesT | default: r.openRoles }} open{% if r.industry != "" %} · {{ r.industry }}{% endif %}</small></span><span class="track"><span class="fill" style="width:{{ r.aiSharePct }}%"></span></span><span class="val">{{ r.aiSharePct }}%<small>AI/ML</small></span></li>
@@ -291,11 +291,11 @@ function), and the movers' names (example pills for the lookup). All from the la
 <section class="band" id="what-this-is"><div class="wrap">
 <p class="eyebrow">What this is</p>
 <h2>A daily record of startup hiring, read from the companies' own job boards</h2>
-<p class="sub muted">Not a job site and not a survey. Every morning we read the public careers pages that {{ v_companies | default: site.coverage.companies }} companies publish through {{ site.coverage.vendors }}, and write down one line per company: how many roles are open, which opened and closed since the day before, and what the postings say about function, level, location, work mode and pay.</p>
+<p class="sub muted">Not a job site and not a survey. Every morning we read the public careers pages that {{ site.coverage.companies }} companies publish through {{ site.coverage.vendors }}, and write down one line per company: how many roles are open, which opened and closed since the day before, and what the postings say about function, level, location, work mode and pay.</p>
 <div class="uses">
 <p><b>What is collected.</b> Every open posting, once per company board: title, team, location, remote flag, the salary where the posting prints one, and the days it appeared and disappeared. From those: open roles, roles opened and closed, 30-day growth, days-to-fill, AI/ML and remote share, the mix of functions and seniority.</p>
-<p><b>Who is covered.</b> Startups and scale-ups whose boards run on those six vendors: {{ site.coverage.companies_before }} companies until {{ site.coverage.companies_since | date: "%-d %B %Y" }} and {{ site.coverage.companies }} since. {{ site.coverage.with_industry | capitalize }} of them, the YC-backed, also carry industry, team size and batch.</p>
-<p><b>How much history.</b> Daily collection of the full set began on {{ site.coverage.companies_since | date: "%-d %B %Y" }} ({{ site.coverage.companies_before }} companies from {{ site.coverage.daily_since | date: "%-d %B %Y" }}); a first group has been read since {{ site.coverage.yc_subset_since | date: "%-d %B %Y" }}, so {% if v_history != "" %}{{ v_history }}{% else %}{{ hm.lists.historyCompaniesT }}{% endif %} companies have more than two weeks of history today. Every day adds a day. Quarter-on-quarter trends arrive in 2027; the daily record is what makes them possible.</p>
+<p><b>Who is covered.</b> Startups and scale-ups whose boards run on those six vendors: {{ site.coverage.companies_before }} companies on {{ site.coverage.daily_since | date: "%-d %B %Y" }} and {{ site.coverage.companies }} from {{ site.coverage.companies_since | date: "%-d %B %Y" }}. {{ site.coverage.with_industry | capitalize }} of them, the YC-backed, also carry industry, team size and batch.</p>
+<p><b>How much history.</b> Daily history starts on {{ site.coverage.daily_since | date: "%-d %B %Y" }} ({{ site.coverage.companies_before }} companies) and {{ site.coverage.companies_since | date: "%-d %B %Y" }} (the full {{ site.coverage.companies }}). A first group of {{ site.coverage.yc_subset }} Y Combinator companies has been read since {{ site.coverage.yc_subset_since | date: "%-d %B %Y" }}, so {% if v_history != "" %}{{ v_history }}{% else %}{{ hm.lists.historyCompaniesT }}{% endif %} companies had 14 or more days of history at the edition of {{ latest_date | date: "%-d %B %Y" }}. Every day adds a day. Quarter-on-quarter trends arrive in 2027; the daily record is what makes them possible.</p>
 <p><b>How it is checked.</b> Every figure on this site names what it is computed from: how many companies, how many roles. The definitions, and the checks that run each morning before anything is published, are on the <a href="{{ '/methodology/' | relative_url }}">methodology page</a>, with <a href="{{ '/methodology/' | relative_url }}#can-you-rely-on-it">what a figure here supports and what it does not</a>.</p>
 </div>
 <div class="actions"><a class="btn alt" href="{{ '/start/' | relative_url }}">How to read this site</a>
@@ -320,8 +320,8 @@ function), and the movers' names (example pills for the lookup). All from the la
 {%- if mk_ready and mk.skills.ready and mk.skills.top.size > 0 %}{%- assign sql = mk.skills.top | where: "name", "SQL" | first -%}<b class="n">{{ mk.skills.top[0].sharePct }}%</b><p>of job descriptions name {{ mk.skills.top[0].name }}, the most requested skill.{% if ai_agents and sql %} AI agents are already at {{ ai_agents.sharePct }}%{% if ai_agents.sharePct >= sql.sharePct %}, level with SQL{% else %}, against SQL's {{ sql.sharePct }}%{% endif %}.{% endif %}</p>{% elsif mk_ready %}<b class="n">{{ mk.skills.coveragePct }}%</b><p>of job descriptions read so far. The ranking appears once nine in ten have been read.</p>{% else %}<p>The tools, languages and certifications job descriptions ask for.</p>{% endif %}
 <span class="more">Tools, languages and certifications</span></a>
 <a class="card hub-card" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">
-<span class="k">The daily data</span>
-<b class="n">{{ v_companies | default: site.coverage.companies }}</b><p>companies, one line each, every day: open roles, roles opened and closed, growing or cutting.{% if site.beta_signup_action != "" %} Free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}.{% endif %}</p>
+<span class="k">The daily files</span>
+<b class="n">{{ site.coverage.companies }}</b><p>companies, one line each, every day: open roles, roles opened and closed, growing or cutting. Every tracked board, including those the benchmark leaves out.{% if site.beta_signup_action != "" %} Free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}.{% endif %}</p>
 <span class="more">{% if site.beta_signup_action != "" %}Get the daily files free{% else %}What you get{% endif %}</span></a>
 </div>
 </div></section>
@@ -330,7 +330,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 <p class="eyebrow">The data behind the report</p>
 {%- if site.beta_signup_action != "" %}
 <h2>The report is free. During the beta, so is the daily data.</h2>
-<p class="sub muted">Behind every number on this page is one line per company per day. Until {{ site.beta_end | date: "%-d %B %Y" }}, every company's files arrive free by e-mail each morning, with the companies that added and closed the most roles. Free for the whole public beta; we will write before it ends.</p>
+<p class="sub muted">Behind every number on this page is one line per company per day. Until {{ site.beta_end | date: "%-d %B %Y" }}, the end of the beta, every company's files arrive free by e-mail each morning, with the companies that added and closed the most roles since the day before.</p>
 {%- elsif site.stripe_payment_link != "" %}
 <h2>The report is free. The daily data is $99 a month.</h2>
 <p class="sub muted">Behind every number on this page is one line per company per day: open roles, roles opened and closed, and whether it is growing or cutting. Hiring Pulse Daily sends you all of it every morning: every company, the latest day plus the 30 before, cancel any time.</p>
@@ -340,7 +340,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 <p class="sub muted">Behind every number on this page is one line per company per day: open roles, roles opened and closed, and whether it is growing or cutting. Tell us which companies and days you need and what for, and we will send a cut.</p>
 {%- endif %}
 <div class="uses">
-<p><b>Founders and operators</b> check whether their own pace is normal: look up your company at the top of this page for its open roles and change beside a competitor's, and read how long roles stay open by function in the Monday report.</p>
+<p><b>Founders and operators</b> check whether their own pace is normal. Look up your company at the top of this page for its open roles and change beside a competitor's, then read how long roles stay open by function in the Monday report. The daily files add your own company's line every morning: roles opened and closed since the day before, beside the same line for any competitor on a tracked board.</p>
 <p><b>Sales and revenue teams</b> see which companies are adding roles fastest, named every morning: a team that is hiring has budget.</p>
 <p><b>Talent teams</b> benchmark how long postings stay up by function and industry, and watch competitors open or close teams.</p>
 <p><b>Investors and analysts</b> read portfolio and sector hiring from each company's own board, week after week.</p>

@@ -10,7 +10,7 @@ dataset_name: "Hiring Pulse job_events sample: roles opened and closed on one da
 
 One line per role that opened or closed on 2026-11-22 among the 200 companies of the
 [daily signals sample]({{ '/samples/daily-signals/' | relative_url }}). It is short on purpose: on a single day, a
-sample of 200 companies produces a handful of events, and the full file runs to about 2,000 a day across every tracked company.
+sample of 200 companies produces a handful of events, and the full file has one row per role opened or closed across every tracked company and grows as boards gain history.
 
 <p><a class="btn" href="{{ '/samples/job_events_sample.csv' | relative_url }}" download>Download job_events_sample.csv</a> <span class="muted small">13 columns, 6 rows, 4 KB</span></p>
 

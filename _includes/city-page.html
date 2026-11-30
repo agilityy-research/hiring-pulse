@@ -16,7 +16,7 @@
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h1>Startup hiring in {{ include.city }}</h1>
 {%- if c %}
-<p class="hero">{{ c.rolesT }} open roles at {{ c.companiesT }} startups and scale-ups name {{ include.city }}: {{ share }}% of all open roles that name a city, the {% if c.rank == 1 %}largest{% else %}number {{ c.rank }}{% endif %} startup hiring city we track.</p>
+<p class="hero">{{ c.rolesT }} open roles at {{ c.companiesT }} startups and scale-ups name {{ include.city }}: {{ share }}% of all open roles that name a city, {% if c.rank == 1 %}the largest startup hiring city we track{% else %}ranked {{ c.rank }} by open roles among the cities we track{% endif %}.</p>
 <p class="sub">Counted from each company's own job board, read every day; a role is placed in a city when its posting names one ({{ cov.cityPct }}% do). <a href="{{ '/methodology/' | relative_url }}">How we count</a>.</p>
 <div class="stats" aria-label="Headline numbers">
 <div class="stat"><b>{{ c.rolesT }}</b><span>open roles in {{ include.city }}</span></div>
@@ -62,7 +62,7 @@
 <li><span class="rk">{{ o.rank }}</span><span class="name">{% if o.label == include.city %}<b>{{ o.label }}</b>{% else %}{%- assign oslug = o.label | slugify: 'latin' -%}<a href="{{ '/data/cities/' | append: oslug | append: '/' | relative_url }}">{{ o.label }}</a>{% endif %}<small>{{ o.country }}</small></span><span class="track"><span class="fill" style="width:{{ o.barPct }}%"></span></span><span class="val">{{ o.rolesT }}</span></li>
 {%- endfor %}
 </ol>
-<p class="small"><a href="{{ '/data/cities/' | relative_url }}">All {{ m.cities.size }} cities</a></p>
+<p class="small"><a href="{{ '/data/cities/' | relative_url }}">The {{ m.cities.size }} largest cities</a></p>
 </div></section>
 {%- endif %}
 

@@ -35,14 +35,14 @@
 {%- if city_all %}<tr><td>All functions in {{ include.city }}</td><td class="c">{{ city_all.medianText }}</td><td class="c">{{ city_all.medianMinText }}–{{ city_all.medianMaxText }}</td><td class="c">{{ city_all.topP90Text }}+</td><td class="c">{{ city_all.nT }}</td></tr>{% endif %}
 {%- if t.all %}<tr><td>All US startup roles</td><td class="c">{{ t.all.medianText }}</td><td class="c">{{ t.all.medianMinText }}–{{ t.all.medianMaxText }}</td><td class="c">{{ t.all.topP90Text }}+</td><td class="c">{{ t.all.nT }}</td></tr>{% endif %}
 </tbody></table>
-<p class="note">The typical range runs from the median posted minimum to the median posted maximum; the high end is the range top that one role in ten reaches or exceeds. The city cell shows the median only: its sample is smaller, and a range would read more precisely than it is.</p>
+<p class="note">The typical range runs from the median posted minimum to the median posted maximum; the high end is the range top that one role in ten reaches or exceeds. The city row shows the median only.</p>
 </div></section>
 {%- endif %}
 
 {%- if lv and lv.rows.size > 1 %}
 <section class="band tint" id="levels"><div class="wrap">
 <h2>{{ include.fn }} pay by level, US-wide</h2>
-<p class="kicker">All US cities together: the {{ include.city }} sample is too small to split by level. Levels are read from the job title; a title that names no level is its own row.</p>
+<p class="kicker">All US cities together; levels are split US-wide only. Levels are read from the job title; a title that names no level is its own row.</p>
 {% include pay-table.html rows=lv.rows ticks=t.ticks head="Level" unit="a year" labels=level_labels %}
 </div></section>
 {%- endif %}
@@ -72,6 +72,6 @@
 
 <section class="band tint"><div class="wrap">
 <h2>Every posting, every day</h2>
-<p class="sub muted">These medians come from the daily read of {{ m.coverage.companiesT }} startup and scale-up job boards, refreshed with each Monday edition. The daily files behind them hold every company's open roles and what it opened and closed{% if site.beta_signup_action != "" %}: free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}{% endif %}.</p>
+<p class="sub muted">These medians come from the daily read of {{ m.dateText }} of {{ m.coverage.companiesT }} startup and scale-up job boards, recomputed each week. The daily files behind them hold every company's open roles and what it opened and closed{% if site.beta_signup_action != "" %}: free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}{% endif %}.</p>
 <div class="actions"><a class="btn" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">Get the daily files{% if site.beta_signup_action != "" %} free{% endif %}</a><a class="btn alt" href="{{ '/methodology/' | relative_url }}">How pay is measured</a></div>
 </div></section>
