@@ -4,11 +4,11 @@ description: >-
   Every weekly Hiring Pulse edition, one per Monday: startup hiring benchmarks from 21,000+ job boards with key findings, charts, movers, days-to-fill, AI share.
 permalink: /reports/
 ---
-# All weekly reports
+# Every edition
 
 A new edition every Monday, before the US workday starts, built from that morning's read of {{ site.coverage.companies }} company job
 boards. Each edition gives you the week's key findings and charts first, then the headline numbers with their change since
-the previous edition, then the full tables by function, industry, company size and job-board vendor. Every edition is free
+the previous edition, then the full tables by function and industry, and the company lists. Every edition is free
 to read and to quote under CC BY 4.0.
 
 The newest edition is always at [reports/latest]({{ '/reports/latest/' | relative_url }}). To get each new one as it
@@ -31,7 +31,7 @@ appears, subscribe with the [Atom feed]({{ '/feed.xml' | relative_url }}) in you
 <a href="{{ '/reports/latest/' | relative_url }}">preview edition</a> shows the current numbers in the same format.</p>
 {%- endif %}
 
-**Reading the early editions.** Daily collection of the full set of companies began on {{ site.coverage.daily_since | date: "%-d %B %Y" }}, so the
+**Reading the early editions.** Daily collection began on {{ site.coverage.daily_since | date: "%-d %B %Y" }} for {{ site.coverage.companies_before }} companies and on {{ site.coverage.companies_since | date: "%-d %B %Y" }} for the full set, so the
 figures that need history (growth, roles opened and closed, days-to-fill and the movers) are computed, until
 {{ site.coverage.flows_from | date: "%-d %B %Y" }}, only from the companies that already have 14 days of daily history. The figures that need
 only today's read (open roles, functions, AI/ML share, remote share, seniority, the largest boards) cover every company

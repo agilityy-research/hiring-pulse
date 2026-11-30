@@ -14,8 +14,8 @@ can see which pages are read. There is no advertising code and no social-media w
 - **Company search.** The search box on the front page runs entirely in your browser; it downloads one public data file
   from this site and sends nothing anywhere.
 {%- if site.beta_signup_action != "" %}
-- **The free beta e-mail.** The signup form sends your e-mail address, your role and your one-line answer to the service
-  that delivers the daily files, and we use them only to send you the files, to understand who uses the data and why,
+- **The free beta e-mail.** The sign-up form sends your e-mail address, your role and your one-line answer to the service
+  that delivers the daily files. We use them only to send you the files, to understand who uses the data and why,
   and to write to you about the end of the beta. The service records whether an e-mail was opened and which links were
   clicked; we look at that only to see which files are used. Every e-mail has a one-click unsubscribe link, after which
   nothing more is sent; to have your details deleted, reply to any e-mail and say so. The file links expire after 7 days.
@@ -27,5 +27,5 @@ can see which pages are read. There is no advertising code and no social-media w
   personal data about candidates. If a posting contains personal data and you want it removed from our files, use the
   [contact page]({{ '/contact/' | relative_url }}).
 
-Agilityy Research, publisher of Hiring Pulse. Last updated 2026-11-28. The names of the services we use are available
+Agilityy Research, publisher of Hiring Pulse. Last updated 30 November 2026. The names of the services we use are available
 on request through the [contact page]({{ '/contact/' | relative_url }}).

@@ -1,7 +1,7 @@
 ---
 title: "Hiring by city: where startups hire, by role and work mode"
 description: >-
-  Where startups and scale-ups are hiring this week: open roles by city, the cities each function hires in, new roles,
+  Where startups and scale-ups are hiring this week: open roles by city, the cities each function hires in,
   remote, hybrid and on-site shares, and the countries behind them. Counted from 21,000+ public job boards, updated weekly.
 permalink: /data/cities/
 layout: default
@@ -21,8 +21,8 @@ dataset_name: "Startup hiring by city and work mode"
 <div class="stats" aria-label="City figures">
 <div class="stat"><b>{{ cov.citiesWithFiveCompaniesT }}</b><span>cities where 5 or more of the companies are hiring</span></div>
 <div class="stat"><b>{{ c1.rolesT }}</b><span>open roles in {{ c1.label }}, the largest startup job market</span></div>
-{%- if us %}<div class="stat"><b>{{ us.sharePct }}%+</b><span>of open roles are in the United States (at least: some roles name no country)</span></div>{% endif %}
-<div class="stat"><b>{{ m.workMode.overall.remote }}%</b><span>of roles that state a work mode are fully remote ({{ m.workMode.overall.knownPct }}% state one)</span></div>
+{%- if us %}<div class="stat"><b>{{ us.sharePct }}%</b><span>of open roles are in the United States; {{ 100.0 | minus: cov.countryPct | round: 1 }}% name no country, so the true share is a little higher</span></div>{% endif %}
+<div class="stat"><b>{{ m.workMode.overall.remote }}%</b><span>of roles that state a work mode are remote ({{ m.workMode.overall.knownPct }}% state one)</span></div>
 </div>
 </div></section>
 
@@ -88,7 +88,7 @@ dataset_name: "Startup hiring by city and work mode"
 <section class="band{% if cov.newReady and m.newCities.size > 2 %} tint{% endif %}"><div class="wrap">
 <h2>The countries behind the roles, and how they work</h2>
 {%- assign pay_lead = nil -%}{%- for c in m.countries -%}{%- if pay_lead == nil or c.payPct > pay_lead.payPct -%}{%- assign pay_lead = c -%}{%- endif -%}{%- endfor %}
-<p class="kicker">Open roles by country, the work-mode split of the roles that state one, and the share of roles that advertise pay. {% if pay_lead.country == "United States" %}The United States leads on pay, where several states require a range in the posting; the share also depends on the job board{% else %}The share with pay depends on the law (several US states require a range in the posting) and on the job board{% endif %}, since SmartRecruiters and Personio boards carry no pay we can read (coverage by vendor below).</p>
+<p class="kicker">Open roles by the country the posting states, the work-mode split of the roles that state one, and the share of roles that advertise pay. A role whose posting names a city but no country is counted in its city above and not here: Personio boards state a country for {{ cov.vendors | where: "vendor", "personio" | map: "countryPct" | first }}% of their roles (vendor table below), so the countries where Personio is common are undercounted in this table, and a city page can show a different share of roles stating a work mode than its country row. {% if pay_lead.country == "United States" %}The United States leads on pay, where several states require a range in the posting; the share also depends on the job board{% else %}The share with pay depends on the law (several US states require a range in the posting) and on the job board{% endif %}, since SmartRecruiters and Personio boards carry no pay we can read (coverage by vendor below).</p>
 <div class="legend" aria-hidden="true"><span><i class="r"></i>Remote</span><span><i class="h"></i>Hybrid</span><span><i class="o"></i>On-site</span></div>
 <table>
 <thead><tr><th>Country</th><th>Open roles</th><th>Share</th><th>Remote / hybrid / on-site</th><th>Roles stating a mode</th><th>Roles with pay</th></tr></thead>
@@ -124,7 +124,7 @@ dataset_name: "Startup hiring by city and work mode"
 <div class="facts">
 <div class="card"><h3>One role, one city</h3><p>A role counts once, in the first city its posting names. A posting listing five offices counts in the first.</p></div>
 <div class="card"><h3>Names cleaned</h3><p>Spellings of one city are merged (NYC and New York City, München and Munich). A city with no country takes the country most of its roles name.</p></div>
-<div class="card"><h3>Startups only</h3><p>Employers with more than 1,000 open roles, staffing agencies, franchises and test boards are left out, as in the weekly report.</p></div>
+<div class="card"><h3>Startups only</h3><p>Large employers, staffing and recruiting agencies, franchise networks, hospitals, universities and public bodies, and vendors' test boards are left out, as in the weekly report, once they are tagged; a board that does not belong can appear until then.</p></div>
 <div class="card"><h3>Updated weekly</h3><p>Recomputed from the latest daily read of every board; the date at the top is that read. <a href="{{ '/methodology/' | relative_url }}">Methodology</a>.</p></div>
 </div>
 <details><summary>Coverage by job-board vendor</summary>

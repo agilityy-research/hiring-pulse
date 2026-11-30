@@ -8,8 +8,8 @@ permalink: /about/
 
 **Hiring Pulse** is a weekly benchmark of startup hiring, published every Monday by **Agilityy Research**,
 an independent data publisher. Every day we read the public job boards of {{ site.coverage.companies }} companies
-({{ site.coverage.vendors }}), record every role that opens or closes, and turn that into numbers you can compare week
-after week: open roles by function and industry, who is growing and who is cutting, how long roles stay open, the AI/ML
+({{ site.coverage.vendors }}) and record every role that opens or closes. From that we publish numbers you can compare
+week after week: open roles by function and industry, who is growing and who is cutting, how long roles stay open, the AI/ML
 share, the remote share.
 
 ## How it is paid for
@@ -22,11 +22,13 @@ has the details. No advertising, no sponsored findings.
 
 - **First-party.** Every number comes from the company's own job board, read by us, not from a job aggregator.
 - **Published method.** The [methodology]({{ '/methodology/' | relative_url }}) describes every definition and the daily
-  quality checks; every edition stays online in the [archive]({{ '/reports/' | relative_url }}) unchanged.
+  quality checks; every edition stays online in the [archive]({{ '/reports/' | relative_url }}); if one is changed after publication, a dated note on it says what changed and why.
 - **Stated limits.** The companies tracked are those on six job-board systems, a defined slice of startup hiring, and
-  every figure names its base; [can you rely on it]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
+  every figure names its base; the methodology's ["Can you rely on it?"]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
   figure supports and what it does not.
 - **Fixed definitions.** The function, seniority and AI/ML classification does not change between editions without a note.
+- **A person answers.** Every message from the contact page and every reply to a beta e-mail is read by a person, not a
+  ticket system.
 - **No tracking.** The site sets no cookies; a privacy-friendly counter tallies page views and nothing else ([privacy]({{ '/privacy/' | relative_url }})).
 
 ## Contact
@@ -37,4 +39,4 @@ For data requests, corrections, press and research questions, use the
 ## Next
 
 - Read [this week's report]({{ '/reports/latest/' | relative_url }}).
-- Get the daily data: [what you get, and how]({{ '/get-the-data/' | relative_url }}).
+- The daily files: [what you get, and how]({{ '/get-the-data/' | relative_url }}).
