@@ -38,11 +38,11 @@ beta_email_field: "email_address"
 beta_role_field: "fields[role]"
 beta_use_field: "fields[use_case]"
 beta_end: "2027-01-31"
-# Contact form. The site never prints an e-mail address. Paste a form endpoint that accepts a plain HTML POST and
-# delivers to the mailbox (Formspree: https://formspree.io/f/<id>; free plan, 50 submissions a month, spam filtering
-# included) and /contact/ renders the form. Empty: /contact/ shows the address assembled by script, which harvesters
-# that read the HTML do not see.
-contact_form_action: ""
+# Contact form. The site never prints an e-mail address. The endpoint accepts a plain HTML POST with Formspree-style
+# field names (email, _subject, _next, _gotcha) and delivers to the mailbox; today it is our own Cloudflare Worker
+# (contact-form, shared by every Agilityy site; source in the private repo, cloudflare/contact-form). Empty: /contact/
+# shows the address assembled by script, which harvesters that read the HTML do not see.
+contact_form_action: "https://contact-form.leonid-25c.workers.dev/"
 # Hiring Pulse Daily: the flat plan ($99 a month, Stripe). Leave empty and the plan is not shown anywhere. Paste the
 # Stripe Payment Link URL here once the delivery Worker is deployed (private repo, RUNBOOK "Switching on Hiring Pulse Daily").
 stripe_payment_link: ""
