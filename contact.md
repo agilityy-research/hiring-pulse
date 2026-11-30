@@ -1,12 +1,12 @@
 ---
 title: "Contact Agilityy Research: data access, API interest, research"
 description: >-
-  Ask for access to the Hiring Pulse data for your organisation, tell us you would want it as a feed or an API, or discuss a research brief. Corrections and press questions too. We answer within two working days.
+  Ask for access to the Hiring Pulse data for your organization, tell us you would want it as a feed or an API, or discuss a research brief. Corrections and press questions too. We answer within two working days.
 permalink: /contact/
 ---
 # Contact
 
-Write to us about access to the data for your organisation, a feed or an API into your systems, a research brief, a
+Write to us about access to the data for your organization, a feed or an API into your systems, a research brief, a
 correction or a press question. We answer within two working days. Journalists and researchers usually get a cut of the history free, with
 attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also reply to any of the daily e-mails.{% endif %}
 
@@ -15,7 +15,7 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
 <form action="{{ site.contact_form_action }}" method="post" id="contact">
 <label><span>Your name</span><input type="text" name="name" maxlength="120" autocomplete="name"></label>
 <label><span>Work e-mail</span><input type="email" name="email" autocomplete="email" required></label>
-<label><span>Organisation</span><input type="text" name="organisation" maxlength="120" autocomplete="organization"></label>
+<label><span>Organization</span><input type="text" name="organization" maxlength="120" autocomplete="organization"></label>
 <label><span>What is it about?</span><select name="topic" id="contact-topic" required>
 <option value="">Choose one</option>
 <option value="data">Data access: the history, a cut, or files for my team</option>

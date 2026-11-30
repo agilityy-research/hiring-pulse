@@ -68,7 +68,7 @@ One setting the workflow's own token is not allowed to change: "Enforce HTTPS" (
 the site is already served over HTTPS either way). When the certificate is issued the workflow tries, and if GitHub
 refuses it fails once and e-mails the owner: either tick **Settings → Pages → Enforce HTTPS** (one click) or add a
 repository secret `PAGES_TOKEN` (a fine-grained token for this repository with the permission *Pages: read and
-write*) and the next scheduled run does it. Optional hardening: verify the domain for the organisation (Organisation
+write*) and the next scheduled run does it. Optional hardening: verify the domain for the organization (Organization
 settings → Pages → Verified domains: a TXT record GitHub names) so nobody else can claim `hiring.agilityy.com` on
 GitHub Pages.
 
@@ -87,7 +87,7 @@ GitHub Pages.
 - **Verification.** Fetch rate, day-over-day stability, careers-page agreement and closure confirmation are measured
   every day; thresholds are on the [methodology](methodology.md) page.
 
-## Licence and citation
+## License and citation
 
 Reports in this repository are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Quote freely with attribution: *"Agilityy Research, Hiring Pulse, week of YYYY-MM-DD"* and a link to this repository.

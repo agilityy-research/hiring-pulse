@@ -73,16 +73,16 @@ whether we build them; the daily files and history cuts are what you can have to
 
 ## Terms for the data
 
-- **Custom deliveries** (history cuts, files, a warehouse share) are licensed for internal use by the buying organisation. Raw rows may not be
+- **Custom deliveries** (history cuts, files, a warehouse share) are licensed for internal use by the buying organization. Raw rows may not be
   redistributed or resold; aggregates and derived metrics may be published with attribution to Agilityy Research.
 {%- if site.beta_signup_action != "" %}
 - **Free beta files** (by e-mail, until {{ site.beta_end | date: "%-d %B %Y" }}) are licensed on the same terms, for internal use by the
-  subscriber's organisation. Provided as is, read from public job boards once a day, with no guarantee that every
+  subscriber's organization. Provided as is, read from public job boards once a day, with no guarantee that every
   board answered on a given day. Unsubscribe at any time from any e-mail.
 {%- endif %}
 - **Support**: replies within two working days; a private channel on request.
 {%- if site.stripe_payment_link != "" %}
-- **Hiring Pulse Daily subscribers**: the files are licensed for internal use by the subscribing organisation; raw rows
+- **Hiring Pulse Daily subscribers**: the files are licensed for internal use by the subscribing organization; raw rows
   may not be redistributed or resold, aggregates and derived metrics may be published with attribution. Cancel any time
   in the customer portal; access runs to the end of the paid month. The data is provided as is, read from public job
   boards once a day, with no guarantee that every board answered on a given day; the daily quality checks are on the

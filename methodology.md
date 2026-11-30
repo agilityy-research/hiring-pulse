@@ -125,7 +125,7 @@ startup hiring, not all of it.** Here is how to read them.
 - **Across the market, coverage is partial, and we say where.** Only companies whose careers page runs on
   {{ site.coverage.vendors }} are tracked. Those six systems are the common choice of venture-backed technology companies,
   so that is what the benchmark describes. Companies on Workday, iCIMS, Workable or a custom careers site, and most
-  large employers, are not in it. No statement on this site is a statement about "all startups" or "the labour market";
+  large employers, are not in it. No statement on this site is a statement about "all startups" or "the labor market";
   it is a statement about the {{ site.coverage.companies }} companies tracked, and each figure names its base.
 - **The mix is international and US-heavy.** {% if mk.ready and mk.countries.size > 0 %}{{ mk.countries[0].sharePct }}% of
   the {{ mc.rolesT }} open roles in the daily read of {{ mk.dateText }} are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country }},
@@ -199,7 +199,7 @@ and [skills in demand]({{ '/data/skills/' | relative_url }}) pages are recompute
   a yearly figure below $10,000 or above $2 million, or a top more than five times the bottom. Figures are rounded half
   up ($162,500 shows as $163k).
 - **Skills.** Each description is matched against one fixed vocabulary of about 480 terms (languages, frameworks, cloud and
-  data platforms, business tools, methods, certifications, licences and spoken languages); short or ambiguous names match
+  data platforms, business tools, methods, certifications, licenses and spoken languages); short or ambiguous names match
   only in their exact form. The skills page is published once nine in ten descriptions have been read with the vocabulary.
 
 ## What the numbers cannot tell you

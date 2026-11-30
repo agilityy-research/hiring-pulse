@@ -10,17 +10,17 @@ dataset_name: "Hiring Pulse full history: daily_signals, job_events, companies"
 
 Underneath the weekly report is the daily data: one line per company per day, and one per role opened or closed.
 Sales and investing teams use it to see which companies are adding roles; talent teams for how long postings stay up and
-which functions are hiring; researchers for the labour market at early-stage companies. No personal data is collected;
+which functions are hiring; researchers for the labor market at early-stage companies. No personal data is collected;
 the sources are the job boards companies publish for their own careers pages.
 
 {% if site.beta_signup_action != "" %}During the beta, every company's daily files are free by e-mail until
 {{ site.beta_end | date: "%-d %B %Y" }}: [sign up here]({{ '/get-the-data/' | relative_url }}#beta). {% endif %}For the
 whole history or a regular feed into your own systems, [ask us]({{ '/contact/' | relative_url }}?topic=data). Daily collection began on {{ site.coverage.daily_since | date: "%-d %B %Y" }}, so the history is short today.
 
-## Access for organisations
+## Access for organizations
 
 What you can have today: the daily files, the history since {{ site.coverage.daily_since | date: "%-d %B %Y" }} as files, and cuts by
-company, industry or day, licensed for use inside your organisation ([terms]({{ '/get-the-data/' | relative_url }}#terms-for-the-data)).
+company, industry or day, licensed for use inside your organization ([terms]({{ '/get-the-data/' | relative_url }}#terms-for-the-data)).
 A warehouse feed and an API are not built; tell us if you would want one and how, because that is what decides it.
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
@@ -76,5 +76,5 @@ numbers are on the [methodology]({{ '/methodology/' | relative_url }}) page. Wha
 <p>{% if site.beta_signup_action != "" %}<a class="btn" href="{{ '/get-the-data/' | relative_url }}#beta">Get the daily files free</a>
 {% endif %}<a class="btn{% if site.beta_signup_action != "" %} alt{% endif %}" href="{{ '/contact/' | relative_url }}">Ask for a history delivery</a></p>
 
-Use the [contact page]({{ '/contact/' | relative_url }}) with your organisation, what the data is for, the tables you need and how you
+Use the [contact page]({{ '/contact/' | relative_url }}) with your organization, what the data is for, the tables you need and how you
 would like them delivered. We reply within two working days.

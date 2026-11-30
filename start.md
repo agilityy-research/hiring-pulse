@@ -37,7 +37,7 @@ read a figure here so that it means what you think it means.
 - **Build on the data.** [For data teams]({{ '/for-data-teams/' | relative_url }}) has the three tables, their columns and a
   free sample; the daily files are free by e-mail during the beta.
 
-## How the site is organised
+## How the site is organized
 
 | Section | What it is | How often |
 |---|---|---|
