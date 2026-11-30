@@ -1,51 +1,51 @@
 # Hiring Pulse — 2026-11-30
 
-Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,241 companies, read every day. Figures as of 30 November 2026. 372 tracked companies are excluded from the benchmark (191 staffing and recruiting agencies; 85 large employers; 42 hospitals, universities and public bodies; 37 vendor test boards; 13 franchise networks; and 4 other exclusions); they stay in the daily feed. The rule is in the methodology.
+Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,109 companies, read every day. Figures as of 30 November 2026. 369 tracked companies are excluded from the benchmark (189 staffing and recruiting agencies; 85 large employers; 42 hospitals, universities and public bodies; 36 vendor test boards; 13 franchise networks; and 4 other exclusions); they stay in the daily feed. The rule is in the methodology.
 
 ## Key findings
 
-- **Open roles fell 36.0% since 23 Nov, to 445,291 across the 21,241 companies tracked this week.** Engineering is the largest function with 86,301 openings (19.4%), then Sales (11.5%) and Operations (10.8%).
-  - *For analysts: the size of startup hiring demand by function, re-measured from 21,241 first-party boards every day.*
+- **Open roles fell 5.0% since 23 Nov, to 442,423 across the 21,109 companies tracked this week.** Engineering is the largest function with 86,018 openings (19.4%), then Sales (11.5%) and Operations (10.8%).
+  - *For analysts: the size of startup hiring demand by function, re-measured from 21,109 first-party boards every day.*
 - **More companies are cutting hard than growing fast: 15.9% of those with 14+ days of history cut their open roles by a fifth or more, 9.0% grew them by a fifth or more.** Across the 641 companies with 14+ days of daily history, open roles are +0.6% against 23 days earlier (2,477 opened, 2,409 closed). By industry, Education is growing fastest (+20.7%) and Government is shrinking most (−5.8%).
   - *For sales teams: the daily feed names the companies whose open roles rose by a fifth or more, with the roles they added, so you can reach growing teams early.*
 - **Aleph Lab added 50 open roles in 23 days, more than any other company; Inversion Space cut the most (−36).** Also expanding: Fivetran (+41, 200 open), Legora (+17, 333 open); also cutting: Deepgram (−29, 40 open), Bird (−27, 1 open).
   - *For revenue teams: the companies adding roles fastest are growing headcount now; the daily feed names them and the roles they added.*
 - **A startup role stays open a median of 58 days before it is filled or withdrawn; Product roles take 83 days, Clinical 31.** The median over 2,335 postings that closed in the last 23 days at 374 companies, counted from the posting date the job board gives (or the day we first read the role).
   - *For talent teams: a time-to-fill benchmark by function, industry and company size, against companies like yours.*
-- **AI/ML roles are 2.9% of all openings (13,114 roles), but at Aptura and Distyl AI they are over 70% of the board.** Heaviest AI/ML hirers among boards with 10+ roles: Aptura (78.0% of its openings), Distyl AI (75.0% of its openings).
+- **AI/ML roles are 3.0% of all openings (13,065 roles), but at Aptura and Distyl AI they are over 70% of the board.** Heaviest AI/ML hirers among boards with 10+ roles: Aptura (78.0% of its openings), Distyl AI (75.0% of its openings).
   - *For investors: the AI share of each company's board, day by day, separates AI-native teams from AI-washed decks.*
-- **16.7% of open roles are remote, and the typical company offers none.** 520 of the 8,095 companies with 10 or more openings are fully remote. +2.4 pt since the previous edition.
+- **16.7% of open roles are remote, and the typical company offers none.** 520 of the 8,052 companies with 10 or more openings are fully remote. +0.2 pt since the previous edition.
   - *For employer-brand and compensation teams: remote is the exception, which makes it a differentiator in the posting.*
 
-The growth, days-to-fill and movers figures cover the 641 companies with 14+ days of daily history; the other 20,600 tracked companies join them as their history accumulates, most from the edition of 7 December 2026. Next edition: Monday 7 December 2026, 07:00 UTC, when 20,600 more companies reach 14 days of history and join the growth, days-to-fill and movers tables.
+The growth, days-to-fill and movers figures cover the 641 companies with 14+ days of daily history; the other 20,468 tracked companies join them as their history accumulates, most from the edition of 7 December 2026. Next edition: Monday 7 December 2026, 07:00 UTC, when 20,468 more companies reach 14 days of history and join the growth, days-to-fill and movers tables.
 
 ## This week in charts
 
-![Open roles by function. Engineering 86.3k (19.4%); Sales 51.4k (11.5%); Operations 48.1k (10.8%); Clinical 24.5k (5.5%); Customer 21.9k (4.9%); Marketing 18.6k (4.2%); Data & AI 16.3k (3.7%); Finance 12.5k (2.8%); People 9.4k (2.1%); Product 9k (2.0%); Legal 6.3k (1.4%); Design 6.2k (1.4%).](https://hiring.agilityy.com/reports/charts/2026-11-30-functions.svg)
+![Open roles by function. Engineering 86k (19.4%); Sales 51k (11.5%); Operations 48k (10.8%); Clinical 24.5k (5.5%); Customer 21.8k (4.9%); Marketing 18.5k (4.2%); Data & AI 16.3k (3.7%); Finance 12.4k (2.8%); People 9.3k (2.1%); Product 9k (2.0%); Legal 6.2k (1.4%); Design 6.1k (1.4%).](https://hiring.agilityy.com/reports/charts/2026-11-30-functions.svg)
 
-*Engineering alone is 86k of the 445k open roles.*
+*Engineering alone is 86k of the 442k open roles.*
 
 ![Largest movers: net change in open roles over 23 days. Aleph Lab +50 (178 open); Fivetran +41 (200 open); Legora +17 (333 open); Orchestra +17 (58 open); Jeeves +17 (90 open); Distro +16 (254 open); Inversion Space −36 (53 open); Deepgram −29 (40 open); Bird −27 (1 open); Vanta −23 (61 open); Astranis −22 (163 open); Clara −19 (136 open).](https://hiring.agilityy.com/reports/charts/2026-11-30-movers.svg)
 
 *Aleph Lab added the most roles in 23 days; Inversion Space cut the most.*
 
-![Top hiring cities: open roles. New York 17.5k (2,550 companies); San Francisco 14k (1,781 companies); London 10.1k (1,614 companies); Berlin 6.5k (1,112 companies); Munich 4.7k (901 companies); Paris 4.7k (558 companies); Austin 4.3k (760 companies); Bengaluru 4.3k (558 companies); Los Angeles 4k (781 companies); Amsterdam 4k (606 companies).](https://hiring.agilityy.com/reports/charts/2026-11-30-cities.svg)
+![Top hiring cities: open roles. New York 17.5k (2,544 companies); San Francisco 14k (1,780 companies); London 10.1k (1,607 companies); Berlin 6.4k (1,103 companies); Munich 4.7k (894 companies); Paris 4.6k (552 companies); Austin 4.3k (758 companies); Bengaluru 4.2k (557 companies); Los Angeles 4k (780 companies); Amsterdam 3.9k (589 companies).](https://hiring.agilityy.com/reports/charts/2026-11-30-cities.svg)
 
-*New York has the most open startup roles, 17,517 at 2,550 companies; San Francisco is next with 14,032.*
+*New York has the most open startup roles, 17,452 at 2,544 companies; San Francisco is next with 14,025.*
 
-![Open roles across all tracked boards, week by week. 23 Nov 696k; 30 Nov 445k.](https://hiring.agilityy.com/reports/charts/2026-11-30-trend.svg)
+![Open roles across all tracked boards, week by week. 23 Nov 466k; 30 Nov 442k.](https://hiring.agilityy.com/reports/charts/2026-11-30-trend.svg)
 
-*Open roles down 36.0% since the edition of 23 Nov.*
+*Open roles down 5.0% since the edition of 23 Nov.*
 
 ## Headline numbers
 
 | Metric | This edition | Previous edition | Change |
 |---|---|---|---|
-| Companies tracked | 21,241 | 21,882 | −641 (−2.9%) |
-| Open roles | 445,291 | 696,254 | −250,963 (−36.0%) |
-| AI/ML roles | 13,114 | — | — |
-| AI/ML share of open roles | 2.9% | — | — |
-| Remote roles, share of open roles | 16.7% | 14.3% | +2.4 pt |
+| Companies tracked | 21,109 | 21,598 | −489 (−2.3%) |
+| Open roles | 442,423 | 465,614 | −23,191 (−5.0%) |
+| AI/ML roles | 13,065 | — | — |
+| AI/ML share of open roles | 3.0% | — | — |
+| Remote roles, share of open roles | 16.7% | 16.5% | +0.2 pt |
 | Median company's remote share | 0.0% | 0.0% | ±0 |
 | Companies with 14+ days of history | 641 | 648 | −7 (−1.1%) |
 | Open roles vs 23 days earlier | +0.6% | +0.9% | −0.3 pt |
@@ -57,70 +57,70 @@ The job-title rules and the days-to-fill measure were revised on 27 November 202
 
 Days-to-fill is the median posting lifetime of 2,335 roles that closed in the last 23 days at 374 companies; 74 postings older than a year at closure are excluded as evergreen.
 
-Level named in the job title, share of open roles: Entry 7.5%, Senior 13.5%, Staff/Principal 2.7%, Manager 9.2%, Director 2.7%, Executive 1.7%; no level in the title 62.5%.
+Level named in the job title, share of open roles: Entry 7.6%, Senior 13.5%, Staff/Principal 2.8%, Manager 9.3%, Director 2.7%, Executive 1.7%; no level in the title 62.4%.
 
 ## Open roles by function
 
 | Function | Open roles | Share | Since previous edition | Days-to-fill* |
 |---|---|---|---|---|
-| Engineering | 86,301 | 19.4% | — | 74 |
-| Sales | 51,430 | 11.5% | — | 60 |
-| Operations | 48,064 | 10.8% | — | 52 |
-| Clinical | 24,493 | 5.5% | — | 31 |
-| Customer | 21,896 | 4.9% | — | 59.5 |
-| Marketing | 18,624 | 4.2% | — | 56 |
-| Data & AI | 16,322 | 3.7% | — | 66 |
-| Finance | 12,480 | 2.8% | — | 54 |
-| People | 9,351 | 2.1% | — | 39.5 |
-| Product | 8,981 | 2.0% | — | 83 |
-| Legal | 6,280 | 1.4% | — | 49 |
-| Design | 6,181 | 1.4% | — | 60 |
-| Other | 134,888 | 30.3% | — | 50 |
+| Engineering | 86,018 | 19.4% | — | 74 |
+| Sales | 50,977 | 11.5% | — | 60 |
+| Operations | 47,951 | 10.8% | — | 52 |
+| Clinical | 24,454 | 5.5% | — | 31 |
+| Customer | 21,812 | 4.9% | — | 59.5 |
+| Marketing | 18,472 | 4.2% | — | 56 |
+| Data & AI | 16,266 | 3.7% | — | 66 |
+| Finance | 12,416 | 2.8% | — | 54 |
+| People | 9,274 | 2.1% | — | 39.5 |
+| Product | 8,963 | 2.0% | — | 83 |
+| Legal | 6,235 | 1.4% | — | 49 |
+| Design | 6,145 | 1.4% | — | 60 |
+| Other | 133,440 | 30.2% | — | 50 |
 
 \* Median days-to-fill among the 641 companies with 14+ days of history; functions with fewer than 3 closures show —.
 
 ## Top hiring cities
 
-403,415 of the 445,291 open roles (90.6%) name a city; a role counts once, in the first city its posting names. New = first seen in the last 7 days, at companies tracked for longer than that. Every function's top cities and the work-mode split: [hiring.agilityy.com/data/cities/](https://hiring.agilityy.com/data/cities/).
+400,577 of the 442,423 open roles (90.5%) name a city; a role counts once, in the first city its posting names. New = first seen in the last 7 days, at companies tracked for longer than that. Every function's top cities and the work-mode split: [hiring.agilityy.com/data/cities/](https://hiring.agilityy.com/data/cities/).
 
 | # | City | Country | Open roles | Companies hiring | New in 7 days | Remote / hybrid / on-site* |
 |---|---|---|---|---|---|---|
-| 1 | New York | United States | 17,517 | 2,550 | 804 | 15.2% / 31.6% / 53.2% |
-| 2 | San Francisco | United States | 14,032 | 1,781 | 526 | 12.9% / 32.8% / 54.3% |
-| 3 | London | United Kingdom | 10,145 | 1,614 | 903 | 12.5% / 50.7% / 36.9% |
-| 4 | Berlin | Germany | 6,481 | 1,112 | 634 | 18.9% / 28.9% / 52.2% |
-| 5 | Munich | Germany | 4,693 | 901 | 311 | 10.3% / 31.1% / 58.6% |
-| 6 | Paris | France | 4,656 | 558 | 526 | 9.4% / 40.2% / 50.4% |
-| 7 | Austin | United States | 4,334 | 760 | 226 | 19.7% / 18.9% / 61.4% |
-| 8 | Bengaluru | India | 4,268 | 558 | 289 | 12.0% / 22.6% / 65.5% |
-| 9 | Los Angeles | United States | 4,042 | 781 | 152 | 15.6% / 18.5% / 65.9% |
-| 10 | Amsterdam | Netherlands | 4,001 | 606 | 300 | 7.4% / 33.7% / 58.8% |
-| 11 | Chicago | United States | 3,902 | 862 | 167 | 19.5% / 16.5% / 64.0% |
-| 12 | Toronto | Canada | 3,296 | 564 | 317 | 17.6% / 38.0% / 44.3% |
-| 13 | Washington | United States | 2,985 | 730 | 118 | 16.5% / 22.3% / 61.3% |
-| 14 | Boston | United States | 2,900 | 713 | 132 | 25.5% / 25.9% / 48.7% |
-| 15 | Hamburg | Germany | 2,820 | 571 | 209 | 8.1% / 31.6% / 60.2% |
+| 1 | New York | United States | 17,452 | 2,544 | 803 | 15.0% / 31.6% / 53.4% |
+| 2 | San Francisco | United States | 14,025 | 1,780 | 523 | 12.9% / 32.8% / 54.3% |
+| 3 | London | United Kingdom | 10,095 | 1,607 | 872 | 12.5% / 50.8% / 36.6% |
+| 4 | Berlin | Germany | 6,425 | 1,103 | 597 | 18.7% / 29.0% / 52.2% |
+| 5 | Munich | Germany | 4,677 | 894 | 300 | 10.4% / 31.2% / 58.4% |
+| 6 | Paris | France | 4,624 | 552 | 518 | 9.3% / 40.4% / 50.3% |
+| 7 | Austin | United States | 4,319 | 758 | 220 | 19.4% / 18.8% / 61.7% |
+| 8 | Bengaluru | India | 4,242 | 557 | 277 | 11.9% / 22.8% / 65.3% |
+| 9 | Los Angeles | United States | 4,035 | 780 | 152 | 15.6% / 18.6% / 65.8% |
+| 10 | Amsterdam | Netherlands | 3,920 | 589 | 285 | 7.4% / 33.4% / 59.2% |
+| 11 | Chicago | United States | 3,893 | 861 | 166 | 19.6% / 16.4% / 64.0% |
+| 12 | Toronto | Canada | 3,284 | 562 | 315 | 17.7% / 38.1% / 44.2% |
+| 13 | Washington | United States | 2,977 | 729 | 118 | 16.5% / 22.3% / 61.2% |
+| 14 | Boston | United States | 2,888 | 711 | 132 | 25.6% / 25.9% / 48.5% |
+| 15 | Hamburg | Germany | 2,817 | 569 | 197 | 8.2% / 31.6% / 60.2% |
 
-\* Among the roles whose posting states a work mode (64.3% of all open roles).
+\* Among the roles whose posting states a work mode (64.1% of all open roles).
 
 ## Salaries in job postings, by function (US roles)
 
-121,832 open roles (27.4%) publish a pay range, most of them US postings. Across 64,464 US salary ranges at 5,365 companies the median role offers $163k a year, the typical range is $139k–$185k and one role in ten tops out at $300k or more. The median counts each role at the middle of its range; the typical range is the median bottom and median top of the ranges. Postings rarely say whether a range is base salary or, as in many sales roles, on-target earnings; the two are not separated. Identical postings count once, and a row needs 30 roles from 8 companies. By level within each function, and by city: [hiring.agilityy.com/data/salaries/](https://hiring.agilityy.com/data/salaries/).
+121,222 open roles (27.4%) publish a pay range, most of them US postings. Across 64,422 US salary ranges at 5,358 companies the median role offers $163k a year, the typical range is $140k–$185k and one role in ten tops out at $300k or more. The median counts each role at the middle of its range; the typical range is the median bottom and median top of the ranges. Postings rarely say whether a range is base salary or, as in many sales roles, on-target earnings; the two are not separated. Identical postings count once, and a row needs 30 roles from 8 companies. By level within each function, and by city: [hiring.agilityy.com/data/salaries/](https://hiring.agilityy.com/data/salaries/).
 
 | Function | Median | Typical range | Top 10% reach | Roles | Companies |
 |---|---|---|---|---|---|
-| Engineering | $183k | $150k–$210k | $320k+ | 19,926 | 2,786 |
-| Sales | $152k | $130k–$175k | $320k+ | 9,059 | 2,388 |
-| Operations | $130k | $110k–$150k | $248k+ | 5,805 | 1,992 |
-| Data & AI | $205k | $170k–$235k | $352k+ | 3,840 | 1,337 |
-| Marketing | $157k | $136k–$179k | $270k+ | 3,286 | 1,518 |
-| Clinical | $125k | $110k–$140k | $341k+ | 3,266 | 526 |
+| Engineering | $183k | $150k–$210k | $320k+ | 19,924 | 2,784 |
+| Sales | $152k | $130k–$175k | $320k+ | 9,043 | 2,384 |
+| Operations | $130k | $110k–$150k | $248k+ | 5,803 | 1,990 |
+| Data & AI | $205k | $170k–$235k | $352k+ | 3,837 | 1,336 |
+| Marketing | $157k | $136k–$179k | $270k+ | 3,285 | 1,517 |
+| Clinical | $125k | $110k–$140k | $341k+ | 3,265 | 525 |
 | Product | $198k | $170k–$225k | $316k+ | 2,789 | 1,150 |
-| Customer | $130k | $110k–$150k | $242k+ | 2,396 | 1,074 |
-| Finance | $143k | $122k–$160k | $265k+ | 2,247 | 1,052 |
+| Customer | $130k | $110k–$150k | $242k+ | 2,395 | 1,073 |
+| Finance | $143k | $122k–$160k | $265k+ | 2,245 | 1,050 |
 | People | $143k | $120k–$162k | $250k+ | 1,610 | 861 |
-| Legal | $185k | $159k–$208k | $330k+ | 1,435 | 687 |
-| Design | $170k | $147k–$195k | $290k+ | 1,239 | 719 |
+| Legal | $185k | $159k–$208k | $330k+ | 1,433 | 686 |
+| Design | $170k | $147k–$195k | $290k+ | 1,238 | 718 |
 
 ## Industries by hiring growth over 23 days
 
@@ -284,21 +284,21 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 1 | Databricks | — | 887 | 82 (9.2%) | 9.0% | Engineering, Sales, Data & AI |
 | 2 | OpenAI | — | 877 | 151 (17.2%) | 72.1% | Engineering, Data & AI, Sales |
 | 3 | TransPerfect | — | 801 | 19 (2.4%) | 26.5% | Sales, Other, Engineering |
-| 4 | TransPerfect | — | 801 | 19 (2.4%) | 26.5% | Sales, Other, Engineering |
-| 5 | Equinox | — | 788 | 0 (0.0%) | 0.3% | Other, Clinical, Operations |
-| 6 | Infojini Inc | — | 773 | 0 (0.0%) | 0.4% | Engineering, Other, Operations |
-| 7 | Stripe | Fintech | 769 | 41 (5.3%) | 14.6% | Sales, Engineering, Product |
-| 8 | REXEL | — | 751 | 0 (0.0%) | 1.3% | Sales, Operations, Other |
-| 9 | Gopuff | — | 748 | 0 (0.0%) | 0.0% | Operations, Other, Sales |
-| 10 | Colisée France | — | 747 | 0 (0.0%) | 0.5% | Other, Clinical, Operations |
-| 11 | QIMA | — | 747 | 4 (0.5%) | 7.4% | Other, Operations, Sales |
-| 12 | Speechify | — | 738 | 246 (33.3%) | 68.2% | Engineering, Data & AI, Other |
-| 13 | Sterk in Matches B.V. | — | 733 | 0 (0.0%) | 3.8% | Other, Engineering, Finance |
-| 14 | SOCOTEC | — | 732 | 3 (0.4%) | 2.2% | Other, Engineering, Operations |
-| 15 | VDK Groep B.V. | — | 731 | 0 (0.0%) | 19.2% | Other, Engineering, Marketing |
+| 4 | Equinox | — | 788 | 0 (0.0%) | 0.3% | Other, Clinical, Operations |
+| 5 | Infojini Inc | — | 773 | 0 (0.0%) | 0.4% | Engineering, Other, Operations |
+| 6 | Stripe | Fintech | 769 | 41 (5.3%) | 14.6% | Sales, Engineering, Product |
+| 7 | REXEL | — | 751 | 0 (0.0%) | 1.3% | Sales, Operations, Other |
+| 8 | Gopuff | — | 748 | 0 (0.0%) | 0.0% | Operations, Other, Sales |
+| 9 | Colisée France | — | 747 | 0 (0.0%) | 0.5% | Other, Clinical, Operations |
+| 10 | QIMA | — | 747 | 4 (0.5%) | 7.4% | Other, Operations, Sales |
+| 11 | Speechify | — | 738 | 246 (33.3%) | 68.2% | Engineering, Data & AI, Other |
+| 12 | Sterk in Matches B.V. | — | 733 | 0 (0.0%) | 3.8% | Other, Engineering, Finance |
+| 13 | SOCOTEC | — | 732 | 3 (0.4%) | 2.2% | Other, Engineering, Operations |
+| 14 | VDK Groep B.V. | — | 731 | 0 (0.0%) | 19.2% | Other, Engineering, Marketing |
+| 15 | Bestank Manufacturing Corporation | — | 724 | 0 (0.0%) | 0.0% | Engineering, Customer, Operations |
 
 ## About the numbers
 
-Source: daily reads of the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,241 companies. Every figure is first-party: a role is counted once, from the company's own board, and a closure is observed the day the posting disappears, not inferred. Job titles are mapped to functions, seniority and the AI/ML flag with one fixed taxonomy, so editions are comparable week to week. Method, definitions and the daily accuracy checks: [hiring.agilityy.com/methodology](https://hiring.agilityy.com/methodology/). Every edition: [hiring.agilityy.com](https://hiring.agilityy.com). Free to quote under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link.
+Source: daily reads of the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,109 companies. Every figure is first-party: a role is counted once, from the company's own board, and a closure is observed the day the posting disappears, not inferred. Job titles are mapped to functions, seniority and the AI/ML flag with one fixed taxonomy, so editions are comparable week to week. Method, definitions and the daily accuracy checks: [hiring.agilityy.com/methodology](https://hiring.agilityy.com/methodology/). Every edition: [hiring.agilityy.com](https://hiring.agilityy.com). Free to quote under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link.
 
 **Get the data.** The numbers behind this report, for every tracked company, as files each morning: [hiring.agilityy.com/get-the-data/](https://hiring.agilityy.com/get-the-data/). The whole history for your own systems, with the column list and a free sample: [hiring.agilityy.com/for-data-teams/](https://hiring.agilityy.com/for-data-teams/).
