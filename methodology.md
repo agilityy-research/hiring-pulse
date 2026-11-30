@@ -35,7 +35,7 @@ build on the data, read this first.
 - **Days-to-fill.** How many days a posting stayed up: the age of a role on the day it closes, counted from the
   posting date the job board publishes (Greenhouse may give only a last-updated date), or, where it publishes none, from
   the first day we read the role. The figure is the median over the closed roles. We do not know whether a closed role was filled or withdrawn, so "days-to-fill" is the posting's
-  lifetime, not the hiring time. While the history is short the two origins behave differently. An age counted from our
+  lifetime, not the hiring time. While the history is short, the two origins behave differently. An age counted from our
   first read cannot exceed the days we have read that board; a published posting date can be up to a year old. The early
   medians therefore lean on the boards that publish dates. Roles older than 365 days at closure are left out as evergreen postings.
 - **Growth and the 30-day window.** In the weekly report, growth, roles opened and roles closed compare today with 30
@@ -59,7 +59,7 @@ build on the data, read this first.
   always mean these thresholds. Because accelerating also needs 3 roles opened and contracting does not, a small board
   reaches contracting more easily than accelerating; read the two shares with that in mind.
 - **Since previous edition.** Each Monday edition is compared with the one before it on the same definitions; the
-  trend chart gains one point per edition. When the job-title rules or a figure's definition change (last on 27 November
+  trend chart gains one point per edition. When the job-title rules or a figure's definition changes (last on 27 November
   2026: revised title rules, and days-to-fill taken over closed roles instead of across companies), the figures they
   affect are not compared with the edition before, and the report says so. When the set of companies changes size, the report says so next to the number.
 - **Segments.** An industry, company-size bucket or vendor is reported only when it has at least 5 companies. Growth is
@@ -128,8 +128,8 @@ startup hiring, not all of it.** Here is how to read them.
   large employers, are not in it. No statement on this site is a statement about "all startups" or "the labor market";
   it is a statement about the {{ site.coverage.companies }} companies tracked, and each figure names its base.
 - **The mix is international and US-heavy.** {% if mk.ready and mk.countries.size > 0 %}{{ mk.countries[0].sharePct }}% of
-  the {{ mc.rolesT }} open roles in the daily read of {{ mk.dateText }} are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country }},
-  {{ mk.countries[2].country }}, {{ mk.countries[3].country }} and {{ mk.countries[4].country }} follow with
+  the {{ mc.rolesT }} open roles in the daily read of {{ mk.dateText }} are in the {{ mk.countries[0].country }}; {{ mk.countries[1].country | replace: "Netherlands", "the Netherlands" | replace: "United Kingdom", "the United Kingdom" | replace: "United States", "the United States" }},
+  {{ mk.countries[2].country | replace: "Netherlands", "the Netherlands" | replace: "United Kingdom", "the United Kingdom" | replace: "United States", "the United States" }}, {{ mk.countries[3].country | replace: "Netherlands", "the Netherlands" | replace: "United Kingdom", "the United Kingdom" | replace: "United States", "the United States" }} and {{ mk.countries[4].country | replace: "Netherlands", "the Netherlands" | replace: "United Kingdom", "the United Kingdom" | replace: "United States", "the United States" }} follow with
   {{ mk.countries[1].sharePct }}% to {{ mk.countries[4].sharePct }}% each. {{ mc.countryPct }}% of roles name a country,
   so each country's share of the roles that do is a little higher than these figures.
   {% endif %}A figure for "startups" is therefore weighted to the United States and Western Europe. The city and country

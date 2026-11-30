@@ -62,7 +62,7 @@ def main() -> None:
         for k in m["skills"]["top"]:
             name = k["name"]
             write(ROOT / "data" / "skills" / f"{slug(name)}.html", {
-                "title": f"{name} in startup job descriptions: how many roles ask for it",
+                "title": f"{name} in startup job descriptions: how many roles ask for this skill",
                 "description": f"The share of startup job descriptions that name {name}, from a daily read of 21,000+ company job boards. Updated weekly.",
                 "permalink": f"/data/skills/{slug(name)}/", "layout": "default", "bands": "true",
                 "jsonld": "dataset", "dataset_name": f"{name} in startup job descriptions", "skill": name},

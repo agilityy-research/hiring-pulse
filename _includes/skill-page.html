@@ -10,7 +10,7 @@
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h1>{{ include.skill }} in startup job descriptions</h1>
 {%- if k and s.ready %}
-<p class="hero">{{ k.sharePct }}% of startup job descriptions name {{ include.skill }}: {{ k.rolesT }} of the {{ s.taggedT }} open roles whose description has been read, ranked {{ rank }} of the 30 most-named skills.</p>
+<p class="hero">{{ k.sharePct }}% of startup job descriptions name {{ include.skill }}: {{ k.rolesT }} of the {{ s.taggedT }} open roles whose description has been read, ranked {% include ordinal.html n=rank %} of the 30 most-named skills.</p>
 <p class="sub">Skills are read from the text of each posting on the company's own job board, with the same word list every week. <a href="{{ '/data/skills/' | relative_url }}">How skills are counted</a>.</p>
 {%- else %}
 <p class="hero">{{ include.skill }} is not among the thirty most-named skills this week.</p>
@@ -20,7 +20,7 @@
 {%- if k and s.ready %}
 <section class="band"><div class="wrap">
 <h2>Which functions ask for {{ include.skill }}</h2>
-<p class="kicker">The share of each function's job descriptions that name it, where it is among that function's most-named skills.</p>
+<p class="kicker">The share of each function's job descriptions that name this skill, where it is among that function's most-named skills.</p>
 {%- assign any = false -%}
 <ol class="bars wide">
 {%- for f in s.byFunction %}{% assign hit = f.skills | where: "name", include.skill | first %}{% if hit %}{% assign any = true %}

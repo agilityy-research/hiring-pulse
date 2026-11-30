@@ -16,7 +16,7 @@
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h1>Startup hiring in {{ include.city }}</h1>
 {%- if c %}
-<p class="hero">{{ c.rolesT }} open roles at {{ c.companiesT }} startups and scale-ups name {{ include.city }}: {{ share }}% of all open roles that name a city, {% if c.rank == 1 %}the largest startup hiring city we track{% else %}ranked {{ c.rank }} by open roles among the cities we track{% endif %}.</p>
+<p class="hero">{{ c.rolesT }} open roles at {{ c.companiesT }} startups and scale-ups name {{ include.city }}: {{ share }}% of all open roles that name a city, {% if c.rank == 1 %}the largest startup hiring city we track{% else %}ranked {% include ordinal.html n=c.rank %} by open roles among the cities we track{% endif %}.</p>
 <p class="sub">Counted from each company's own job board, read every day; a role is placed in a city when its posting names one ({{ cov.cityPct }}% do). <a href="{{ '/methodology/' | relative_url }}">How we count</a>.</p>
 <div class="stats" aria-label="Headline numbers">
 <div class="stat"><b>{{ c.rolesT }}</b><span>open roles in {{ include.city }}</span></div>
@@ -69,6 +69,6 @@
 
 <section class="band tint"><div class="wrap">
 <h2>Every company, every day</h2>
-<p class="sub muted">The daily files behind this page hold every tracked company's open roles, with each role's location, and what it opened and closed{% if site.beta_signup_action != "" %}: free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}{% endif %}.</p>
+<p class="sub muted">The daily files behind this page hold every tracked company's open roles, with each role's location, and what each company opened and closed{% if site.beta_signup_action != "" %}: free by e-mail until {{ site.beta_end | date: "%-d %B %Y" }}{% endif %}.</p>
 <div class="actions"><a class="btn" href="{{ '/get-the-data/' | relative_url }}{% if site.beta_signup_action != "" %}#beta{% endif %}">Get the daily files{% if site.beta_signup_action != "" %} free{% endif %}</a><a class="btn alt" href="{{ '/reports/latest/' | relative_url }}">This week's report</a></div>
 </div></section>

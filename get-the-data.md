@@ -61,7 +61,7 @@ The column list and loading notes are on [For data teams]({{ '/for-data-teams/' 
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
 
-A feed into your warehouse and an API do not exist yet. Which teams ask for them, and how they would use them, decides
+A feed into your warehouse and an API do not exist yet. Which teams ask for them, and how they would use them, decide
 whether we build them; the daily files and history cuts are what you can have today.
 
 ## Free samples, no sign-up needed

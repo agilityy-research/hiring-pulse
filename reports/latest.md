@@ -1,12 +1,12 @@
 # Hiring Pulse — 2026-11-23
 
-Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,598 companies, read every day. Figures as of 23 November 2026. 284 tracked companies are excluded from the benchmark (173 staffing and recruiting agencies, 63 large employers, 29 vendor test boards, 9 hospitals, universities and public bodies, 8 franchise networks, 1 board above the startup size limit and 1 other exclusion); they stay in the daily feed. The rule is in the methodology.
+Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,598 companies, read every day. Figures as of 23 November 2026. 284 tracked companies are excluded from the benchmark (173 staffing and recruiting agencies; 63 large employers; 29 vendor test boards; 9 hospitals, universities and public bodies; 8 franchise networks; 1 board above the startup size limit; and 1 other exclusion); they stay in the daily feed. The rule is in the methodology.
 
 ## Key findings
 
 - **Open roles stand at 465,614 across the 21,598 companies tracked this week.** Engineering is the largest function with 92,485 openings (19.9%), then Sales (10.9%) and Operations (10.9%).
   - *For analysts: the size of startup hiring demand by function, re-measured from 21,598 first-party boards every day.*
-- **More companies are cutting than growing: 13.4% of those with 14+ days of history are contracting, 7.3% accelerating.** Across the 648 companies with 14+ days of daily history, open roles are +0.9% against 16 days earlier (1,895 opened, 1,800 closed). By industry, Education is growing fastest (+19.5%) and Industrials slowest (−2.5%).
+- **More companies are cutting than growing: 13.4% of those with 14+ days of history are contracting, 7.3% accelerating.** Across the 648 companies with 14+ days of daily history, open roles are +0.9% against 16 days earlier (1,895 opened, 1,800 closed). By industry, Education is growing fastest (+19.5%) and Industrials is shrinking most (−2.5%).
   - *For sales teams: the accelerating companies are opening budgets now; the daily feed names them, with the roles they added.*
 - **Aleph Lab added 43 open roles in 16 days, more than any other company; Inversion Space cut the most (−34).** Also expanding: Fivetran (+37, 196 open), Legora (+28, 344 open); also cutting: Astranis (−17, 168 open), Deepgram (−17, 52 open).
   - *For revenue teams: a company that grows its open roles by a third is about to buy tools, payroll and office space. The earliest public budget signal.*
@@ -17,7 +17,7 @@ Startup hiring this week, measured from the public job boards (Greenhouse, Lever
 - **16.5% of open roles are remote, and the typical company offers none.** 531 of the 8,218 companies with 10 or more openings are fully remote.
   - *For employer-brand and compensation teams: remote is the exception, which makes it a differentiator in the posting.*
 
-The growth, days-to-fill and movers figures cover the 648 companies with 14+ days of daily history; the other 20,950 tracked companies join them as their history accumulates, most from the edition of 2026-12-07. Next edition: Monday 2026-11-30, 07:00 UTC.
+The growth, days-to-fill and movers figures cover the 648 companies with 14+ days of daily history; the other 20,950 tracked companies join them as their history accumulates, most from the edition of 7 December 2026. Next edition: Monday 30 November 2026, 07:00 UTC.
 
 ## This week in charts
 
@@ -166,7 +166,7 @@ Companies with 14+ days of history and a known industry; a segment needs 5 compa
 | 14 | RevenueCat | B2B | 10 | −9 | −47.4% | 0 (0.0%) | 100.0% | 79 | Product, Sales, Marketing |
 | 15 | Bankjoy | Fintech | 7 | −6 | −46.2% | 0 (0.0%) | 100.0% | 71.5 | Engineering, Product, Sales |
 
-## Fastest to fill roles
+## Shortest time from posting to closure
 
 | # | Company | Industry | Open roles | Net change | Growth | AI/ML roles | Remote | Days-to-fill | Top functions |
 |---|---|---|---|---|---|---|---|---|---|
@@ -246,7 +246,7 @@ Companies with 14+ days of history and a known industry; a segment needs 5 compa
 | 14 | Boyd Gaming | — | 778 | 0 (0.0%) | 0.1% | Other, Engineering, Operations |
 | 15 | Stripe | Fintech | 777 | 40 (5.1%) | 14.7% | Sales, Engineering, Product |
 
-*Note, added 2026-11-24: this edition was re-rendered with the benchmark exclusion rule (large employers, staffing agencies, franchise networks, institutions and test boards stay in the feed but out of these tables; the rule is in the methodology). Nine SmartRecruiters boards had been read up to a 5,000-posting cap on this day; all nine are among the excluded boards, so the figures above are unaffected.*
+*Note, added 24 November 2026: this edition was re-rendered with the benchmark exclusion rule (large employers, staffing agencies, franchise networks, institutions and test boards stay in the feed but out of these tables; the rule is in the methodology). Nine SmartRecruiters boards had been read up to a 5,000-posting cap on this day; all nine are among the excluded boards, so the figures above are unaffected.*
 
 ## About the numbers
 
