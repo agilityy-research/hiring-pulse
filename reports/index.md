@@ -6,7 +6,7 @@ permalink: /reports/
 ---
 # Every edition
 
-A new edition every Monday, before the US workday starts, built from that morning's read of {{ site.coverage.companies }} company job
+A new edition every Monday morning, US time, built from that morning's read of {{ site.coverage.companies }} company job
 boards. Each edition gives you the week's key findings and charts first, then the headline numbers with their change since
 the previous edition, then the full tables by function and industry, and the company lists. Every edition is free
 to read and to quote under CC BY 4.0.

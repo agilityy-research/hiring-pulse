@@ -353,7 +353,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 
 <section class="band navy"><div class="wrap">
 <p class="eyebrow">Every Monday</p>
-<h2>A new edition before the US workday starts</h2>
+<h2>A new edition each Monday morning, US time</h2>
 <p class="sub muted">Free to read and to quote under CC BY 4.0: cite as "Agilityy Research, Hiring Pulse, {{ latest_date | date: "%-d %B %Y" }}" with a link to this site.</p>
 <p class="sub muted">Every definition and threshold is on <a href="{{ '/methodology/' | relative_url }}">the methodology page</a>.</p>
 {%- if site.newsletter_action != "" %}
