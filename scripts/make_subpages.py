@@ -46,7 +46,7 @@ def main() -> None:
                 city = row["city"]
                 write(ROOT / "data" / "salaries" / f"{slug(fn)}-{slug(city)}.html", {
                     "title": f"{fn} salaries in {city}",
-                    "description": f"What US startups advertise for {fn} roles in {city}: the median against other cities and functions, the postings behind each figure, and pay by level.",
+                    "description": f"What startups advertise for {fn} roles in {city}: the median against other cities and functions, the postings behind it, and pay by level.",
                     "permalink": f"/data/salaries/{slug(fn)}-{slug(city)}/", "layout": "default", "bands": "true",
                     "fn": fn, "city": city},
                     "{% include salary-pair.html fn=page.fn city=page.city %}", written)
@@ -54,7 +54,7 @@ def main() -> None:
         city = c["label"]
         write(ROOT / "data" / "cities" / f"{slug(city)}.html", {
             "title": f"Startup hiring in {city}",
-            "description": f"Startups hiring in {city} this week: open roles and companies, functions, the remote, hybrid and on-site split, and pay, counted daily from their job boards.",
+            "description": f"Startups hiring in {city} this week: open roles and companies, functions, the remote, hybrid and on-site split, and pay, from their own job boards.",
             "permalink": f"/data/cities/{slug(city)}/", "layout": "default", "bands": "true",
             "city": city},
             "{% include city-page.html city=page.city %}", written)
