@@ -76,6 +76,10 @@ defaults:
       path: "reports"
     values:
       sitemap: true
+  - scope:
+      path: "reports/latest.md"   # canonical is the dated edition; a sitemap lists canonical URLs only
+    values:
+      sitemap: false
 
 exclude:
   - README.md
