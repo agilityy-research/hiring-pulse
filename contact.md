@@ -31,6 +31,7 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
 <input type="hidden" name="_subject" id="contact-subject" value="Hiring Pulse: contact">
 <input type="hidden" name="_next" id="contact-next" value="{{ '/contact/sent/' | absolute_url }}">
 <button type="submit" class="btn">Send</button>
+<p class="muted small" id="contact-note" role="alert" hidden></p>
 </form>
 <p class="muted small">Your answers go to the form service and from there to us; nothing else is collected. <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.</p>
 </div>
@@ -57,13 +58,17 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
   if (q && SUBJECTS[q]) sel.value = q;
   sel.addEventListener("change", apply); apply();
   if (!window.fetch) return;
-  var plain = false;
+  var plain = false, note = document.getElementById("contact-note");
   f.addEventListener("submit", function (ev) {
     if (plain) return;
-    ev.preventDefault(); var b = f.querySelector("button"); b.disabled = true; b.textContent = "Sending…";
+    ev.preventDefault(); var b = f.querySelector("button"); b.disabled = true; b.textContent = "Sending…"; note.hidden = true;
     fetch(f.action, {method: "POST", body: new FormData(f), headers: {"Accept": "application/json"}}).then(function (r) {
-      if (!r.ok) throw new Error("status " + r.status);
-      location.href = sent;
+      return r.json().catch(function () { return null; }).then(function (j) {
+        if (r.ok && !(j && j.ok === false)) { location.href = sent; return; }
+        // The endpoint answered with a reason (a limit, a missing field): show it here and keep the form as it is.
+        note.textContent = (j && j.error) || "The message could not be sent. Please try again in a minute.";
+        note.hidden = false; b.disabled = false; b.textContent = "Send";
+      });
     }).catch(function () { plain = true; b.disabled = false; b.textContent = "Send"; f.submit(); });
   });
 })();
