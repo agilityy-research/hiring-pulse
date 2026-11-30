@@ -32,10 +32,10 @@
 {%- if c %}
 <section class="band"><div class="wrap">
 <div class="dgrid">
-<div class="panel"><h3>What {{ include.city }} startups hire for</h3><p class="muted">Largest functions by open roles</p>
+<div class="panel"><h2 class="ph">What {{ include.city }} startups hire for</h2><p class="muted">Largest functions by open roles</p>
 <ol class="bars">{% assign f0 = c.topFunctions[0] %}{% for f in c.topFunctions %}<li><span class="name">{{ f.name }}</span><span class="track"><span class="fill" style="width:{{ f.roles | times: 100.0 | divided_by: f0.roles }}%"></span></span><span class="val">{{ f.rolesT }}<small>{{ f.sharePct }}%</small></span></li>{% endfor %}</ol>
 <p class="small"><a href="{{ '/data/cities/#functions' | relative_url }}">Every function's top cities</a></p></div>
-<div class="panel"><h3>How roles are offered</h3><p class="muted">Among the {{ c.modes.knownPct }}% of {{ include.city }} roles that state a work mode</p>
+<div class="panel"><h2 class="ph">How roles are offered</h2><p class="muted">Among the {{ c.modes.knownPct }}% of {{ include.city }} roles that state a work mode</p>
 <ol class="bars"><li><span class="name">Remote</span><span class="track"><span class="fill" style="width:{{ c.modes.remote }}%"></span></span><span class="val">{{ c.modes.remote }}%</span></li><li><span class="name">Hybrid</span><span class="track"><span class="fill" style="width:{{ c.modes.hybrid }}%;background:var(--c-hybrid)"></span></span><span class="val">{{ c.modes.hybrid }}%</span></li><li><span class="name">On-site</span><span class="track"><span class="fill" style="width:{{ c.modes.onsite }}%;background:var(--c-onsite)"></span></span><span class="val">{{ c.modes.onsite }}%</span></li></ol>
 {%- assign wm = m.workMode.overall %}<p class="small">Across all cities: {{ wm.remote }}% remote, {{ wm.hybrid }}% hybrid, {{ wm.onsite }}% on-site.</p></div>
 </div>

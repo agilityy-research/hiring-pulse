@@ -403,7 +403,7 @@ function), and the movers' names (example pills for the lookup). All from the la
     else {
       var cls = net > 0 ? "up" : (net < 0 ? "down" : ""), sign = net > 0 ? "+" : "";
       var word = sig === "A" ? "accelerating" : (sig === "C" ? "contracting" : "steady");
-      line = '<span class="' + cls + '">' + sign + fmt(net) + " roles in " + d + " days" + (growth === null || growth === undefined ? "" : " (" + (growth > 0 ? "+" : "") + growth + "%)") + "</span> · " + word;
+      line = '<span class="' + cls + '">' + sign + fmt(net) + " roles in " + d + " days" + (growth === null || growth === undefined ? "" : " (" + (growth > 0 ? "+" : "") + growth + "%)") + "</span><span>" + word + "</span>";
     }
     var extra = [ai != null ? ai + "% AI/ML" : null, remote != null ? remote + "% remote" : null].filter(Boolean).join(" · ");
     var track = betaOn ? '<a class="track" href="#beta" data-company="' + esc(name) + '">' + esc(name) + " is in the daily files: get them free by e-mail \u2192</a>" : "";

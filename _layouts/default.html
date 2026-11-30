@@ -29,10 +29,10 @@
   {%- assign first_finding = "" -%}
   {%- if page.content contains 'id="key-findings"' -%}
     {%- assign lis = page.content | split: 'id="key-findings"' | last | split: "<li>" -%}
-    {%- if lis.size > 1 -%}{%- assign first_li = lis[1] | split: "</li>" | first -%}{%- if first_li contains "</strong>" -%}{%- assign first_finding = first_li | split: "</strong>" | first | strip_html | strip -%}{%- else -%}{%- assign first_finding = first_li | strip_html | strip -%}{%- endif -%}{%- endif -%}
+    {%- if lis.size > 1 -%}{%- assign first_li = lis[1] | split: "<ul>" | first | split: "</li>" | first -%}{%- assign first_finding = first_li | strip_html | strip_newlines | strip | replace: "  ", " " -%}{%- endif -%}
   {%- elsif page.content contains "## Key findings" -%}
     {%- assign body = page.content | split: "## Key findings" | last | split: "## " | first | split: nl -%}
-    {%- for ln in body -%}{%- if first_finding == "" and ln contains "- **" -%}{%- assign first_finding = ln | remove_first: "- **" | split: "**" | first | strip -%}{%- elsif first_finding == "" and ln contains "- " and ln.size > 20 -%}{%- assign first_finding = ln | remove_first: "- " | remove: "**" | strip -%}{%- endif -%}{%- endfor -%}
+    {%- for ln in body -%}{%- if first_finding == "" and ln contains "- " and ln.size > 20 -%}{%- assign first_finding = ln | strip | remove_first: "- " | remove: "**" | strip -%}{%- endif -%}{%- endfor -%}
   {%- endif -%}
   {%- if is_baseline -%}
     {%- assign page_title = "Baseline study " | append: report_date | append: ": 14 days of hiring at 639 YC companies" -%}
@@ -142,11 +142,12 @@ nav.site .dd-m a{display:block;padding:.55rem .7rem;border:0;border-radius:8px}
 nav.site .dd-m a:hover{background:var(--accent-bg)}
 .dd-m a b{display:block;font-weight:600;color:var(--fg)}
 .dd-m a span{display:block;font-size:.84rem;color:var(--muted);font-weight:400}
-details.menu nav .mh{margin:.8rem 0 .1rem;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+details.menu nav .mh{margin:.8rem 0 .1rem;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
 details.menu{display:none;margin-left:auto}
 details.menu summary{list-style:none;cursor:pointer;font-weight:600;padding:.4rem .8rem;border:1px solid var(--line);border-radius:8px}
 details.menu summary::-webkit-details-marker{display:none}
-details.menu nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:0;padding:.4rem 1.1rem 1rem;box-shadow:var(--shadow)}
+details.menu nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:0;padding:.4rem 1.1rem 1rem;box-shadow:var(--shadow);max-height:calc(100vh - 3.6rem);max-height:calc(100dvh - 3.6rem);overflow-y:auto;-webkit-overflow-scrolling:touch}
+details.menu nav a.cta{margin:.9rem 0 0;border:0;background:var(--accent);color:#fff;text-align:center;border-radius:10px;padding:.7rem 1rem;font-weight:650}
 details.menu nav a{padding:.65rem 0;border-bottom:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:500}
 @media (max-width:860px){nav.site{display:none}details.menu{display:block}}
 /* layout */
@@ -180,7 +181,7 @@ p.hero{font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.3;font-weight:600;mar
 .stat{background:#fff;color:var(--fg);border-radius:12px;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.1rem;box-shadow:var(--shadow)}
 @media (prefers-color-scheme:dark){.stat{background:var(--card);border:1px solid var(--line)}}
 .stat b{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.1;font-weight:800;letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:.84rem;line-height:1.3}
+.stat span{color:var(--muted);font-size:.88rem;line-height:1.3}
 .stat .delta{color:var(--accent-2);font-weight:650}
 @media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.stats .stat:first-child{grid-column:1 / -1}}
@@ -232,7 +233,7 @@ main.report #key-findings + ul > li > ul > li{list-style:none;font-size:.93rem;c
 @media (max-width:1000px){.dgrid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.dgrid,.dgrid.three{grid-template-columns:minmax(0,1fr)}}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;box-shadow:var(--shadow);min-width:0}
-.panel h3{margin:0 0 .15rem;font-size:1.02rem}
+.panel h3,.panel h2.ph{margin:0 0 .15rem;font-size:1.02rem;font-weight:650;letter-spacing:0}
 .panel .muted{font-size:.86rem;margin:0 0 .4rem}
 .bars{list-style:none;padding:0;margin:.5rem 0 0;counter-reset:bar}
 .bars li{display:grid;grid-template-columns:minmax(5.5rem,9.5rem) minmax(0,1fr) auto;gap:.1rem .7rem;align-items:center;padding:.3rem 0;font-size:.94rem;border-bottom:1px solid var(--line)}
@@ -289,7 +290,7 @@ main.report #key-findings + ul > li > ul > li{list-style:none;font-size:.93rem;c
 @container (max-width:34rem){.paytab .axis span:not(.k){visibility:hidden}}
 @supports not (container-type:inline-size){@media (max-width:1200px){.paytab .axis span:not(.k){visibility:hidden}}}
 .paywrap{overflow-x:auto}
-@media (max-width:640px){.paytab .barcol{display:none}.paytab th.nm{width:34%;white-space:normal}.paytab{font-size:.84rem}.paytab th,.paytab td{padding:.4rem .25rem}.paytab thead th{white-space:normal;font-size:.72rem;line-height:1.2}.paytab tbody th.nm small{font-size:.7rem}.tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;scrollbar-width:thin}.tabs button{flex:0 0 auto}}
+@media (max-width:640px){.paytab .barcol{display:none}.paytab th.nm{width:34%;white-space:normal}.paytab{font-size:.84rem}.paytab th,.paytab td{padding:.4rem .25rem}.paytab thead th{white-space:normal;font-size:.78rem;line-height:1.2}.paytab tbody th.nm small{font-size:.74rem}.tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;scrollbar-width:thin}.tabs button{flex:0 0 auto}}
 .bars.pay li{grid-template-columns:minmax(6rem,10rem) minmax(0,1fr) 5.2rem}
 .cityrow{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem;gap:.6rem;align-items:center}
 @media (max-width:480px){.bars li,.bars.ranked li{grid-template-columns:minmax(5rem,7.5rem) minmax(0,1fr) auto}.bars.ranked .rk{display:none}.bars.pay li{grid-template-columns:minmax(5rem,7.5rem) minmax(0,1fr) 4.6rem}}
@@ -390,7 +391,7 @@ ol.steps li{margin:.35rem 0}
 footer.site{border-top:1px solid var(--line);background:var(--tint);color:var(--muted);font-size:.92rem}
 footer.site .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:1.5rem;padding:2.2rem 1.1rem}
 @media (max-width:760px){footer.site .wrap{grid-template-columns:1fr 1fr}}
-footer.site h4{margin:0 0 .5rem;color:var(--fg);font-size:.9rem}
+footer.site .fh{margin:0 0 .5rem;color:var(--fg);font-size:.9rem;font-weight:700}
 footer.site a{color:inherit;text-decoration:none;display:block;padding:.15rem 0}
 footer.site a:hover{color:var(--accent)}
 footer.site .legal{grid-column:1 / -1;border-top:1px solid var(--line);padding-top:1rem;font-size:.85rem}
@@ -418,6 +419,7 @@ svg.sc .g{stroke:var(--line);stroke-width:1}svg.sc .g.z{stroke:var(--muted);stro
 svg.sc .t{fill:var(--fg)}svg.sc .m{fill:var(--muted)}svg.sc .s{font-size:12px}svg.sc .c{font-size:11px}svg.sc text{font-family:inherit}
 .legend .p{background:var(--pos)}.legend .n{background:var(--neg)}.legend .sdot{background:var(--muted);opacity:.5}
 .legend .all{flex-basis:100%;white-space:normal}.legend span{white-space:nowrap}
+@media (max-width:640px){.legend span{white-space:normal}}
 /* home v4: compare mode, scatter filters, card tools, mini visuals */
 #vswrap.on{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:56rem}
 #vswrap.on .search{max-width:none;margin-bottom:.4rem}
@@ -461,6 +463,11 @@ h3.sub-h{margin:2rem 0 .8rem;font-size:1.25rem}
 .uses p{margin:.3rem 0;font-size:.95rem;color:var(--muted)}
 .uses p b{color:var(--fg)}
 @media (max-width:760px){.uses{grid-template-columns:minmax(0,1fr)}}
+/* touch screens: small controls grow to 40 px tall; sideways scrollers show a thin bar */
+@media (pointer:coarse){.tools button,.chips button,.pills button,.tabs button{min-height:2.5rem}footer.site a:not(.brand){padding:.45rem 0}details.menu summary{padding:.55rem .9rem}.report-nav a{padding:.3rem 0}}
+table,.scroll,.paywrap,.tabs,pre{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+table::-webkit-scrollbar,.scroll::-webkit-scrollbar,.paywrap::-webkit-scrollbar,.tabs::-webkit-scrollbar{height:6px}
+table::-webkit-scrollbar-thumb,.scroll::-webkit-scrollbar-thumb,.paywrap::-webkit-scrollbar-thumb,.tabs::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
 </style>
 <!-- Cloudflare Web Analytics: cookieless page-view counting, see /privacy/ --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d533c0a40546460e9fd42d933ecff5c6"}'></script>
 </head>
@@ -508,6 +515,8 @@ h3.sub-h{margin:2rem 0 .8rem;font-size:1.25rem}
 <a href="{{ '/start/' | relative_url }}">Start here</a>
 <a href="{{ '/methodology/' | relative_url }}">Methodology</a>
 <a href="{{ '/about/' | relative_url }}">About</a>
+<a href="{{ '/contact/' | relative_url }}">Contact</a>
+{% if site.beta_signup_action != "" %}<a class="cta" href="{{ '/get-the-data/' | relative_url }}#beta">Get the daily files free</a>{% else %}<a class="cta" href="{{ '/get-the-data/' | relative_url }}">Get the data</a>{% endif %}
 </nav></details>
 </div></header>
 {%- assign bands = false -%}{%- if page.url == "/" or page.bands -%}{%- assign bands = true -%}{%- endif -%}
@@ -529,9 +538,9 @@ h3.sub-h{margin:2rem 0 .8rem;font-size:1.25rem}
 <footer class="site"><div class="wrap">
 <div><a class="brand" href="{{ '/' | relative_url }}" style="display:inline-flex;margin-bottom:.5rem"><span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 22l6-7 5 4 9-11"/></svg></span>Hiring Pulse</a>
 <p style="margin:0;max-width:30rem">Weekly startup hiring benchmarks from the public job boards of {{ site.coverage.companies }} companies, read every day by Agilityy Research. The reports are free under <a href="https://creativecommons.org/licenses/by/4.0/" style="display:inline;text-decoration:underline">CC BY 4.0</a>; the daily data behind them is {% if site.beta_signup_action != "" %}free by e-mail during the beta{% else %}available on request{% endif %}.</p></div>
-<div><h4>Reports</h4><a href="{{ '/reports/latest/' | relative_url }}">This week's report</a><a href="{{ '/reports/trends/' | relative_url }}">Trends</a><a href="{{ '/reports/' | relative_url }}">Every edition</a><a href="{{ '/methodology/' | relative_url }}">Methodology</a><a href="{{ '/feed.xml' | relative_url }}">Atom feed</a></div>
-<div><h4>Data</h4><a href="{{ '/data/salaries/' | relative_url }}">Salaries</a><a href="{{ '/data/cities/' | relative_url }}">Hiring by city</a><a href="{{ '/data/skills/' | relative_url }}">Skills in demand</a><a href="{{ '/lists/' | relative_url }}">Startup lists</a><a href="{{ '/get-the-data/' | relative_url }}">The daily files</a><a href="{{ '/for-data-teams/' | relative_url }}">For data teams</a></div>
-<div><h4>Company</h4><a href="{{ '/start/' | relative_url }}">Start here</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>
+<div><p class="fh">Reports</p><a href="{{ '/reports/latest/' | relative_url }}">This week's report</a><a href="{{ '/reports/trends/' | relative_url }}">Trends</a><a href="{{ '/reports/' | relative_url }}">Every edition</a><a href="{{ '/methodology/' | relative_url }}">Methodology</a><a href="{{ '/feed.xml' | relative_url }}">Atom feed</a></div>
+<div><p class="fh">Data</p><a href="{{ '/data/salaries/' | relative_url }}">Salaries</a><a href="{{ '/data/cities/' | relative_url }}">Hiring by city</a><a href="{{ '/data/skills/' | relative_url }}">Skills in demand</a><a href="{{ '/lists/' | relative_url }}">Startup lists</a><a href="{{ '/get-the-data/' | relative_url }}">The daily files</a><a href="{{ '/for-data-teams/' | relative_url }}">For data teams</a></div>
+<div><p class="fh">Company</p><a href="{{ '/start/' | relative_url }}">Start here</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>
 <div class="legal">© {{ site.time | date: "%Y" }} Agilityy Research. No cookies; cookieless page-view counting only: <a href="{{ '/privacy/' | relative_url }}" style="display:inline;text-decoration:underline">privacy</a>.</div>
 </div></footer>
 </body>
