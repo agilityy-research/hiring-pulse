@@ -1,0 +1,3 @@
+{%- comment -%}Ordinal for a whole number: {% include ordinal.html n=10 %} prints 10th.{%- endcomment -%}
+{%- assign n = include.n | plus: 0 -%}{%- assign m100 = n | modulo: 100 -%}{%- assign m10 = n | modulo: 10 -%}
+{{- n -}}{%- if m100 >= 11 and m100 <= 13 -%}th{%- elsif m10 == 1 -%}st{%- elsif m10 == 2 -%}nd{%- elsif m10 == 3 -%}rd{%- else -%}th{%- endif -%}
