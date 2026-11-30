@@ -1,19 +1,19 @@
 # Hiring Pulse — 2026-11-30
 
-Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,109 companies, read every day. Figures as of 30 November 2026. 369 tracked companies are excluded from the benchmark (189 staffing and recruiting agencies; 85 large employers; 42 hospitals, universities and public bodies; 36 vendor test boards; 13 franchise networks; and 4 other exclusions); they stay in the daily feed. The rule is in the methodology.
+Startup hiring this week, measured from the public job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio) of 21,109 companies, read every day. Figures as of 30 November 2026. Boards answered: 99.2% of the 21,892 boards tracked on 30 November. 369 tracked companies are excluded from the benchmark (189 staffing and recruiting agencies; 85 large employers; 42 hospitals, universities and public bodies; 36 vendor test boards; 13 franchise networks; and 4 other exclusions); they stay in the daily files. The rule is in the methodology.
 
 ## Key findings
 
-- **Open roles fell 5.0% since 23 Nov, to 442,423 across the 21,109 companies tracked this week.** Engineering is the largest function with 86,018 openings (19.4%), then Sales (11.5%) and Operations (10.8%).
+- **Open roles fell 0.4% since 23 Nov at the 21,109 companies tracked in both weeks, from 444,272 to 442,410. 489 companies in the previous edition are not in this one.** Engineering is the largest function with 86,017 openings (19.4%), then Sales (11.5%) and Operations (10.8%).
   - *For analysts: the size of startup hiring demand by function, re-measured from 21,109 first-party boards every day.*
 - **More companies are cutting hard than growing fast: 15.9% of those with 14+ days of history cut their open roles by a fifth or more, 9.0% grew them by a fifth or more.** Across the 641 companies with 14+ days of daily history, open roles are +0.6% against 23 days earlier (2,477 opened, 2,409 closed). By industry, Education is growing fastest (+20.7%) and Government is shrinking most (−5.8%).
-  - *For sales teams: the daily feed names the companies whose open roles rose by a fifth or more, with the roles they added, so you can reach growing teams early.*
+  - *For sales teams: the daily files name the companies whose open roles rose by a fifth or more, with the roles they added.*
 - **Aleph Lab added 50 open roles in 23 days, more than any other company; Inversion Space cut the most (−36).** Also expanding: Fivetran (+41, 200 open), Legora (+17, 333 open); also cutting: Deepgram (−29, 40 open), Bird (−27, 1 open).
-  - *For revenue teams: the companies adding roles fastest are growing headcount now; the daily feed names them and the roles they added.*
+  - *For revenue teams: the companies that added the most open roles over 23 days, by name; the daily files list the roles they added.*
 - **A startup role stays open a median of 58 days before it is filled or withdrawn; Product roles take 83 days, Clinical 31.** The median over 2,335 postings that closed in the last 23 days at 374 companies, counted from the posting date the job board gives (or the day we first read the role).
-  - *For talent teams: a time-to-fill benchmark by function, industry and company size, against companies like yours.*
-- **AI/ML roles are 3.0% of all openings (13,065 roles), but at Aptura and Distyl AI they are over 70% of the board.** Heaviest AI/ML hirers among boards with 10+ roles: Aptura (78.0% of its openings), Distyl AI (75.0% of its openings).
-  - *For investors: the AI share of each company's board, day by day, separates AI-native teams from AI-washed decks.*
+  - *For talent teams: how long postings stay up before they close, by function and industry, against your own; a closed posting may be filled or withdrawn.*
+- **AI/ML roles are 3.0% of all openings (13,063 roles), but at Aptura and Distyl AI they are over 70% of the board.** Heaviest AI/ML hirers among boards with 10+ roles: Aptura (78.0% of its openings), Distyl AI (75.0% of its openings).
+  - *For investors: the share of a company's open roles with AI/ML titles, day by day, for each company you follow.*
 - **16.7% of open roles are remote, and the typical company offers none.** 520 of the 8,052 companies with 10 or more openings are fully remote. +0.2 pt since the previous edition.
   - *For employer-brand and compensation teams: remote is the exception, which makes it a differentiator in the posting.*
 
@@ -21,7 +21,7 @@ The growth, days-to-fill and movers figures cover the 641 companies with 14+ day
 
 ## This week in charts
 
-![Open roles by function. Engineering 86k (19.4%); Sales 51k (11.5%); Operations 48k (10.8%); Clinical 24.5k (5.5%); Customer 21.8k (4.9%); Marketing 18.5k (4.2%); Data & AI 16.3k (3.7%); Finance 12.4k (2.8%); People 9.3k (2.1%); Product 9k (2.0%); Legal 6.2k (1.4%); Design 6.1k (1.4%).](https://hiring.agilityy.com/reports/charts/2026-11-30-functions.svg)
+![Open roles by function. Engineering 86k (19.4%); Sales 51k (11.5%); Operations 47.9k (10.8%); Clinical 24.5k (5.5%); Customer 21.8k (4.9%); Marketing 18.5k (4.2%); Data & AI 16.3k (3.7%); Finance 12.4k (2.8%); People 9.3k (2.1%); Product 9k (2.0%); Legal 6.2k (1.4%); Design 6.1k (1.4%).](https://hiring.agilityy.com/reports/charts/2026-11-30-functions.svg)
 
 *Engineering alone is 86k of the 442k open roles.*
 
@@ -29,21 +29,22 @@ The growth, days-to-fill and movers figures cover the 641 companies with 14+ day
 
 *Aleph Lab added the most roles in 23 days; Inversion Space cut the most.*
 
-![Top hiring cities: open roles. New York 17.5k (2,544 companies); San Francisco 14k (1,780 companies); London 10.1k (1,607 companies); Berlin 6.4k (1,103 companies); Munich 4.7k (894 companies); Paris 4.6k (552 companies); Austin 4.3k (758 companies); Bengaluru 4.2k (557 companies); Los Angeles 4k (780 companies); Amsterdam 3.9k (589 companies).](https://hiring.agilityy.com/reports/charts/2026-11-30-cities.svg)
+![Top hiring cities: open roles. New York 17.5k (2,544 companies); San Francisco 14k (1,780 companies); London 10.1k (1,607 companies); Berlin 6.4k (1,104 companies); Munich 4.7k (893 companies); Paris 4.6k (552 companies); Austin 4.3k (758 companies); Bengaluru 4.2k (557 companies); Los Angeles 4k (780 companies); Amsterdam 3.9k (589 companies).](https://hiring.agilityy.com/reports/charts/2026-11-30-cities.svg)
 
 *New York has the most open startup roles, 17,452 at 2,544 companies; San Francisco is next with 14,025.*
 
 ![Open roles across all tracked boards, week by week. 23 Nov 466k; 30 Nov 442k.](https://hiring.agilityy.com/reports/charts/2026-11-30-trend.svg)
 
-*Open roles down 5.0% since the edition of 23 Nov.*
+*The totals also move as companies join or leave the benchmark. At the 21,109 companies tracked in both of the last two editions, open roles fell 0.4% since 23 Nov.*
 
 ## Headline numbers
 
 | Metric | This edition | Previous edition | Change |
 |---|---|---|---|
-| Companies tracked | 21,109 | 21,598 | −489 (−2.3%) |
-| Open roles | 442,423 | 465,614 | −23,191 (−5.0%) |
-| AI/ML roles | 13,065 | — | — |
+| Companies in the benchmark | 21,109 | 21,598 | −489 (−2.3%) |
+| Open roles | 442,410 | 465,614 | −0.4% at the same companies |
+| Open roles at the 21,109 companies in both editions | 442,410 | 444,272 | −1,862 (−0.4%) |
+| AI/ML roles | 13,063 | — | — |
 | AI/ML share of open roles | 3.0% | — | — |
 | Remote roles, share of open roles | 16.7% | 16.5% | +0.2 pt |
 | Median company's remote share | 0.0% | 0.0% | ±0 |
@@ -57,49 +58,49 @@ The job-title rules and the days-to-fill measure were revised on 27 November 202
 
 Days-to-fill is the median posting lifetime of 2,335 roles that closed in the last 23 days at 374 companies; 74 postings older than a year at closure are excluded as evergreen.
 
-Level named in the job title, share of open roles: Entry 7.6%, Senior 13.5%, Staff/Principal 2.8%, Manager 9.3%, Director 2.7%, Executive 1.7%; no level in the title 62.4%.
+Level named in the job title, share of open roles: Entry 7.6%, Senior 13.5%, Staff/Principal 2.8%, Manager 9.3%, Director 2.7%, Executive 1.7%; Title names no level 62.4%.
 
 ## Open roles by function
 
 | Function | Open roles | Share | Since previous edition | Days-to-fill* |
 |---|---|---|---|---|
-| Engineering | 86,018 | 19.4% | — | 74 |
-| Sales | 50,977 | 11.5% | — | 60 |
-| Operations | 47,951 | 10.8% | — | 52 |
+| Engineering | 86,017 | 19.4% | — | 74 |
+| Sales | 50,972 | 11.5% | — | 60 |
+| Operations | 47,949 | 10.8% | — | 52 |
 | Clinical | 24,454 | 5.5% | — | 31 |
-| Customer | 21,812 | 4.9% | — | 59.5 |
-| Marketing | 18,472 | 4.2% | — | 56 |
-| Data & AI | 16,266 | 3.7% | — | 66 |
-| Finance | 12,416 | 2.8% | — | 54 |
+| Customer | 21,808 | 4.9% | — | 59.5 |
+| Marketing | 18,470 | 4.2% | — | 56 |
+| Data & AI | 16,265 | 3.7% | — | 66 |
+| Finance | 12,417 | 2.8% | — | 54 |
 | People | 9,274 | 2.1% | — | 39.5 |
 | Product | 8,963 | 2.0% | — | 83 |
 | Legal | 6,235 | 1.4% | — | 49 |
 | Design | 6,145 | 1.4% | — | 60 |
-| Other | 133,440 | 30.2% | — | 50 |
+| Other | 133,441 | 30.2% | — | 50 |
 
-\* Median days-to-fill among the 641 companies with 14+ days of history; functions with fewer than 3 closures show —.
+\* Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart. Median among the 641 companies with 14+ days of history; functions with fewer than 3 closures show —.
 
 ## Top hiring cities
 
-400,577 of the 442,423 open roles (90.5%) name a city; a role counts once, in the first city its posting names. New = first seen in the last 7 days, at companies tracked for longer than that. Every function's top cities and the work-mode split: [hiring.agilityy.com/data/cities/](https://hiring.agilityy.com/data/cities/).
+400,566 of the 442,410 open roles (90.5%) name a city; a role counts once, in the first city its posting names. New = first seen in the last 7 days, at companies tracked for longer than that. Every function's top cities and the work-mode split: [hiring.agilityy.com/data/cities/](https://hiring.agilityy.com/data/cities/).
 
 | # | City | Country | Open roles | Companies hiring | New in 7 days | Remote / hybrid / on-site* |
 |---|---|---|---|---|---|---|
-| 1 | New York | United States | 17,452 | 2,544 | 803 | 15.0% / 31.6% / 53.4% |
-| 2 | San Francisco | United States | 14,025 | 1,780 | 523 | 12.9% / 32.8% / 54.3% |
-| 3 | London | United Kingdom | 10,095 | 1,607 | 872 | 12.5% / 50.8% / 36.6% |
-| 4 | Berlin | Germany | 6,425 | 1,103 | 597 | 18.7% / 29.0% / 52.2% |
-| 5 | Munich | Germany | 4,677 | 894 | 300 | 10.4% / 31.2% / 58.4% |
-| 6 | Paris | France | 4,624 | 552 | 518 | 9.3% / 40.4% / 50.3% |
-| 7 | Austin | United States | 4,319 | 758 | 220 | 19.4% / 18.8% / 61.7% |
-| 8 | Bengaluru | India | 4,242 | 557 | 277 | 11.9% / 22.8% / 65.3% |
-| 9 | Los Angeles | United States | 4,035 | 780 | 152 | 15.6% / 18.6% / 65.8% |
-| 10 | Amsterdam | Netherlands | 3,920 | 589 | 285 | 7.4% / 33.4% / 59.2% |
-| 11 | Chicago | United States | 3,893 | 861 | 166 | 19.6% / 16.4% / 64.0% |
-| 12 | Toronto | Canada | 3,284 | 562 | 315 | 17.7% / 38.1% / 44.2% |
-| 13 | Washington | United States | 2,977 | 729 | 118 | 16.5% / 22.3% / 61.2% |
-| 14 | Boston | United States | 2,888 | 711 | 132 | 25.6% / 25.9% / 48.5% |
-| 15 | Hamburg | Germany | 2,817 | 569 | 197 | 8.2% / 31.6% / 60.2% |
+| 1 | New York | United States | 17,452 | 2,544 | 617 | 15.0% / 31.6% / 53.4% |
+| 2 | San Francisco | United States | 14,025 | 1,780 | 429 | 12.9% / 32.8% / 54.3% |
+| 3 | London | United Kingdom | 10,095 | 1,607 | 739 | 12.5% / 50.8% / 36.6% |
+| 4 | Berlin | Germany | 6,425 | 1,104 | 524 | 18.7% / 29.0% / 52.2% |
+| 5 | Munich | Germany | 4,670 | 893 | 270 | 10.4% / 31.2% / 58.4% |
+| 6 | Paris | France | 4,624 | 552 | 412 | 9.3% / 40.4% / 50.3% |
+| 7 | Austin | United States | 4,319 | 758 | 180 | 19.4% / 18.8% / 61.7% |
+| 8 | Bengaluru | India | 4,242 | 557 | 238 | 11.9% / 22.8% / 65.3% |
+| 9 | Los Angeles | United States | 4,035 | 780 | 121 | 15.6% / 18.6% / 65.8% |
+| 10 | Amsterdam | Netherlands | 3,920 | 589 | 237 | 7.4% / 33.4% / 59.2% |
+| 11 | Chicago | United States | 3,893 | 861 | 120 | 19.6% / 16.4% / 64.0% |
+| 12 | Toronto | Canada | 3,284 | 562 | 267 | 17.7% / 38.1% / 44.2% |
+| 13 | Washington | United States | 2,977 | 729 | 93 | 16.5% / 22.3% / 61.2% |
+| 14 | Boston | United States | 2,888 | 711 | 108 | 25.6% / 25.9% / 48.5% |
+| 15 | Hamburg | Germany | 2,816 | 569 | 173 | 8.2% / 31.6% / 60.2% |
 
 \* Among the roles whose posting states a work mode (64.1% of all open roles).
 
@@ -137,6 +138,8 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | Industrials | 64 | 1,352 | −2.2% | 251 | 281 | 63 |
 | Government | 7 | 49 | −5.8% | 8 | 11 | 71.5 |
 
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
+
 ## Largest net additions of open roles (23 days)
 
 | # | Company | Industry | Open roles | Net change | Growth | AI/ML roles | Remote | Days-to-fill | Top functions |
@@ -156,6 +159,8 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 13 | Supabase | B2B | 82 | +11 | +15.5% | 5 (6.1%) | 98.8% | 81.5 | Engineering, Customer, Marketing |
 | 14 | Stepful | Education | 46 | +11 | +31.4% | 0 (0.0%) | 67.4% | 23 | Clinical, Operations, Other |
 | 15 | Overview | Industrials | 73 | +10 | +15.9% | 1 (1.4%) | 78.1% | 40 | Engineering, Sales, Other |
+
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
 
 ## Largest net reductions of open roles (23 days)
 
@@ -177,6 +182,8 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 14 | Broccoli AI | B2B | 21 | −7 | −25.0% | 1 (4.8%) | 4.8% | 94 | Engineering, Sales, Marketing |
 | 15 | Onebrief | B2B | 33 | −7 | −17.5% | 0 (0.0%) | 66.7% | 60 | Customer, Engineering, Sales |
 
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
+
 ## Fastest-growing companies (23 days)
 
 | # | Company | Industry | Open roles | Net change | Growth | AI/ML roles | Remote | Days-to-fill | Top functions |
@@ -196,6 +203,8 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 13 | David AI | B2B | 23 | +10 | +76.9% | 1 (4.3%) | 4.3% | 56 | Engineering, Operations, Sales |
 | 14 | Pirros | B2B | 5 | +2 | +66.7% | 0 (0.0%) | 20.0% | 26 | Engineering, Sales, Customer |
 | 15 | Tendo | Consumer | 10 | +4 | +66.7% | 0 (0.0%) | 100.0% | — | Clinical, Product, Data & AI |
+
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
 
 ## Contracting companies (23 days)
 
@@ -217,7 +226,9 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 14 | Firecrawl | B2B | 12 | −16 | −57.1% | 2 (16.7%) | 75.0% | 97 | Engineering, Sales, Legal |
 | 15 | Hyperbound | B2B | 4 | −5 | −55.6% | 1 (25.0%) | 25.0% | 39.5 | Sales, Engineering, Data & AI |
 
-## Fastest to fill roles
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
+
+## Shortest time from posting to closure
 
 | # | Company | Industry | Open roles | Net change | Growth | AI/ML roles | Remote | Days-to-fill | Top functions |
 |---|---|---|---|---|---|---|---|---|---|
@@ -237,7 +248,11 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 14 | Praxis | B2B | 6 | −4 | −40.0% | 0 (0.0%) | 0.0% | 29 | Marketing, Other, Operations |
 | 15 | Pronto | Consumer | 41 | +6 | +17.1% | 1 (2.4%) | 0.0% | 29 | Engineering, Operations, Product |
 
+Days-to-fill: the days a posting stayed up before it came down; closed means filled or withdrawn, which we cannot tell apart.
+
 ## Heaviest AI/ML hiring (share of open roles)
+
+Boards with fewer than 1,000 open roles stay in the benchmark until our company record tags them; a company tagged after this edition leaves the next one and is named in its note.
 
 | # | Company | Industry | Open roles | AI/ML roles | Remote | Top functions |
 |---|---|---|---|---|---|---|
@@ -278,6 +293,8 @@ Companies with 14+ days of history and a known industry (YC's own label or the e
 | 15 | Vetcove | B2B | 28 | 1 (3.6%) | 100.0% | Sales, Engineering, Customer |
 
 ## Largest job boards
+
+Boards with fewer than 1,000 open roles stay in the benchmark until our company record tags them; a company tagged after this edition leaves the next one and is named in its note.
 
 | # | Company | Industry | Open roles | AI/ML roles | Remote | Top functions |
 |---|---|---|---|---|---|---|
