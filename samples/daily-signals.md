@@ -1,6 +1,6 @@
 ---
 title: "Free sample: daily hiring signals for 200 startups (CSV)"
-description: "A free CSV sample of the Hiring Pulse daily_signals table: 200 companies from one day, 24 core columns, open roles, roles opened and closed, growth, remote and AI/ML share."
+description: "A free CSV sample of the Hiring Pulse daily_signals table: 200 companies from one day, 24 core columns, open roles, roles opened and closed, growth, remote."
 permalink: /samples/daily-signals/
 jsonld: dataset
 dataset_name: "Hiring Pulse daily_signals sample: 200 companies, one day, 24 columns"

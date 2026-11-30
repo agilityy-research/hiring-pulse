@@ -1,6 +1,6 @@
 ---
 title: "Privacy"
-description: "What the Hiring Pulse website does and does not collect: no cookies, one cookieless page-view count, no advertising code, and what happens to a message you send."
+description: "What the Hiring Pulse website does and does not collect: no cookies, one cookieless page-view count, no advertising code, and what happens to your message."
 permalink: /privacy/
 ---
 # Privacy

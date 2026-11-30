@@ -1,6 +1,6 @@
 ---
 title: "Free sample: roles opened and closed at startups (CSV)"
-description: "A free sample of the Hiring Pulse job_events table: the roles opened and closed on one day at 200 companies, with title, department, location, remote flag and days open."
+description: "A free sample of the Hiring Pulse job_events table: roles opened and closed on one day at 200 companies, with title, department, location and days open."
 permalink: /samples/job-events/
 jsonld: dataset
 dataset_name: "Hiring Pulse job_events sample: roles opened and closed on one day"
