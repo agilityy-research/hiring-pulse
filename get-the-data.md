@@ -12,12 +12,12 @@ The weekly report is one view of what we collect. Underneath it is a daily recor
 roles it has open, which ones it opened and closed, and whether it is growing or cutting. This page is how you get it.
 
 {% if site.beta_signup_action != "" %}
-<p id="beta-thanks" class="beta-thanks card"><b>Thanks.</b> Check your inbox for the confirmation e-mail and click its link; the next morning's files arrive before the US workday starts. Nothing there? Look in the spam folder, or sign up again below.</p>
+<p id="beta-thanks" class="beta-thanks card"><b>Thanks.</b> Check your inbox for the confirmation e-mail and click its link; the next morning's files arrive in the US morning. Nothing there? Look in the spam folder, or sign up again below.</p>
 
 ## Free during the beta: every company, every day, by e-mail
 
 Until {{ site.beta_end | date: "%-d %B %Y" }}, the whole daily record is free. Sign up with a work e-mail, your role and one line on
-what you would use it for, confirm the address from the e-mail we send, and every morning before the US workday starts you get:
+what you would use it for, confirm the address from the e-mail we send, and each morning, US time, you get:
 
 - **Who moved.** The companies that added and cut the most roles since the day before, with their open-role counts.
 - **Two files for the day**, as CSV (opens in Excel or Google Sheets). *daily_signals*: one line per tracked company,
@@ -45,7 +45,7 @@ cancel any time.
 - Every tracked company, every day: `daily_signals` (one row per company per day) and `job_events` (one row per role
   opened or closed), the latest day plus the previous 30 days, as CSV and JSON, the same columns as the
   [free sample]({{ '/for-data-teams/' | relative_url }}#free-sample).
-- New files every morning, before the US workday starts. One URL per file with your key, for `curl`, Python, a scheduled job or a Google Sheet
+- New files each morning, US time. One URL per file with your key, for `curl`, Python, a scheduled job or a Google Sheet
   (`IMPORTDATA`). The key is shown once after checkout; the welcome page has copy-paste examples.
 - Card, invoices and cancellation in the Stripe customer portal, linked from the welcome page.
 
