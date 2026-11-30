@@ -5,6 +5,7 @@ description: >-
 permalink: /
 jsonld: dataset
 dataset_name: "Hiring Pulse: daily startup hiring data from 21,000+ job boards"
+seo_title: "Startup hiring tracker: roles, pay, cuts"
 ---
 {%- capture nl %}
 {% endcapture -%}

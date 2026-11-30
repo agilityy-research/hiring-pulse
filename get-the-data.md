@@ -1,10 +1,10 @@
 ---
 title: "Get the data: every company's daily hiring numbers"
-description: >-
-  The daily data behind Hiring Pulse: every tracked company's open roles, roles opened and closed, growth, pay and work mode, as files each morning. Free by e-mail during the beta.
+description: "Every tracked company's open roles, roles opened and closed, growth, pay and work mode, as files each morning. The data behind Hiring Pulse, free by e-mail during the beta."
 permalink: /get-the-data/
 jsonld: dataset
 dataset_name: "Hiring Pulse daily hiring signals and job events"
+seo_title: "Get the daily hiring data"
 ---
 # The daily files
 

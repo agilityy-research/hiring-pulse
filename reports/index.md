@@ -3,6 +3,7 @@ title: "All weekly reports: startup hiring benchmarks, one edition per Monday"
 description: >-
   Every weekly Hiring Pulse edition, one per Monday: startup hiring benchmarks from 21,000+ job boards with key findings, charts, movers, days-to-fill, AI share.
 permalink: /reports/
+seo_title: "Weekly startup hiring reports"
 ---
 # Every edition
 

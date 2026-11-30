@@ -5,6 +5,7 @@ description: >-
 permalink: /for-data-teams/
 jsonld: dataset
 dataset_name: "Hiring Pulse full history: daily_signals, job_events, companies"
+seo_title: "Job board data for data teams"
 ---
 # For data teams: the tables, their schema and a sample
 

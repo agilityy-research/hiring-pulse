@@ -1,7 +1,6 @@
 ---
 title: "About Agilityy Research and Hiring Pulse"
-description: >-
-  Who publishes Hiring Pulse, how the startup hiring data is collected, how the work is funded, and how to reach us.
+description: "Who publishes Hiring Pulse, how the startup hiring data is collected from 21,000+ public job boards every day, how the work is funded, and how to reach us."
 permalink: /about/
 ---
 # About

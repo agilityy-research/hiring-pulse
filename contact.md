@@ -1,8 +1,8 @@
 ---
 title: "Contact Agilityy Research: data access, API interest, research"
-description: >-
-  Ask for access to the Hiring Pulse data for your organization, tell us you would want it as a feed or an API, or discuss a research brief. Corrections and press questions too. We answer within two working days.
+description: "Ask Agilityy Research for access to the Hiring Pulse data, a feed or an API, or a research brief. Corrections and press questions too. We answer within two working days."
 permalink: /contact/
+seo_title: "Contact Agilityy Research"
 ---
 # Contact
 

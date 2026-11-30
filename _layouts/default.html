@@ -35,14 +35,14 @@
     {%- for ln in body -%}{%- if first_finding == "" and ln contains "- " and ln.size > 20 -%}{%- assign first_finding = ln | strip | remove_first: "- " | remove: "**" | strip -%}{%- endif -%}{%- endfor -%}
   {%- endif -%}
   {%- if is_baseline -%}
-    {%- assign page_title = "Baseline study " | append: report_date | append: ": 14 days of hiring at 639 YC companies" -%}
+    {%- assign page_title = "Baseline study: 14 days at 639 YC companies" -%}
   {%- else -%}
-    {%- assign page_title = "Startup hiring, week of " | append: report_date | append: ": movers, days-to-fill, AI share" -%}
+    {%- assign page_title = "Startup hiring, week of " | append: report_date -%}
   {%- endif -%}
   {%- if first_finding != "" -%}
     {%- assign page_description = "Hiring Pulse " | append: report_date | append: ": " | append: first_finding | truncate: 158 -%}
   {%- elsif is_baseline -%}
-    {%- assign page_description = "Baseline study: 14 days of startup hiring at " | append: site.coverage.yc_subset | append: " Y Combinator companies read daily: growth, roles opened and closed, days-to-fill, movers, AI/ML and remote share." -%}
+    {%- assign page_description = "Baseline study: 14 days of startup hiring at " | append: site.coverage.yc_subset | append: " Y Combinator companies: growth, roles opened and closed, days-to-fill, movers, AI/ML and remote share." -%}
   {%- else -%}
     {%- assign page_description = "Hiring Pulse " | append: report_date | append: ": weekly startup hiring benchmarks from " | append: site.coverage.companies | append: " public job boards: open roles, biggest movers, days-to-fill, AI/ML share, remote share, by function and industry." -%}
   {%- endif -%}
@@ -53,14 +53,15 @@
 {%- assign canonical_abs = canonical | absolute_url -%}
 {%- assign site_abs = "/" | absolute_url -%}
 {%- assign og_image = "/assets/og-card.png" | absolute_url -%}
-<title>{% if page.url == "/" %}{{ site.tagline }} · {{ site.title }}{% else %}{{ page_title }} · {{ site.title }}{% endif %}</title>
+{%- assign title_tag = page.seo_title | default: title_tag | default: page_title -%}
+<title>{{ title_tag }} · {{ site.title }}</title>
 <meta name="description" content="{{ page_description | strip_newlines | strip | escape }}">
 <link rel="canonical" href="{{ canonical_abs }}">
 {%- if page.noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index,follow,max-image-preview:large">{% endif %}
 <meta property="og:site_name" content="Hiring Pulse by Agilityy Research">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="{% if is_report %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:title" content="{{ title_tag | escape }}">
 <meta property="og:description" content="{{ page_description | strip_newlines | strip | escape }}">
 <meta property="og:url" content="{{ canonical_abs }}">
 <meta property="og:image" content="{{ og_image }}">
@@ -72,7 +73,7 @@
 <meta property="article:section" content="Startup hiring benchmarks">
 {%- endif %}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ page_title | escape }}">
+<meta name="twitter:title" content="{{ title_tag | escape }}">
 <meta name="twitter:description" content="{{ page_description | strip_newlines | strip | escape }}">
 <meta name="twitter:image" content="{{ og_image }}">
 <link rel="alternate" type="application/atom+xml" title="Hiring Pulse weekly reports" href="{{ '/feed.xml' | absolute_url }}">

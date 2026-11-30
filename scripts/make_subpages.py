@@ -45,27 +45,27 @@ def main() -> None:
                     continue
                 city = row["city"]
                 write(ROOT / "data" / "salaries" / f"{slug(fn)}-{slug(city)}.html", {
-                    "title": f"{fn} salaries in {city}: what startups offer in their job postings",
-                    "description": f"The median salary US startups advertise for {fn} roles in {city}, against the function across US cities and the city across functions, with the number of postings behind each figure and {fn} pay by level. Updated weekly.",
+                    "title": f"{fn} salaries in {city}, startup pay",
+                    "description": f"The median salary US startups advertise for {fn} roles in {city}, against other US cities and other functions, with the postings behind each figure and pay by level.",
                     "permalink": f"/data/salaries/{slug(fn)}-{slug(city)}/", "layout": "default", "bands": "true",
-                    "jsonld": "dataset", "dataset_name": f"Startup {fn} salaries in {city}", "fn": fn, "city": city},
+                    "fn": fn, "city": city},
                     "{% include salary-pair.html fn=page.fn city=page.city %}", written)
     for c in m.get("cities", []):
         city = c["label"]
         write(ROOT / "data" / "cities" / f"{slug(city)}.html", {
-            "title": f"Startup hiring in {city}: open roles, work mode and pay",
-            "description": f"Startups and scale-ups hiring in {city} this week: open roles and companies, the functions they hire for, the remote, hybrid and on-site split, and advertised pay. Counted daily from their own job boards.",
+            "title": f"Startup hiring in {city}: roles, pay, remote",
+            "description": f"Startups and scale-ups hiring in {city} this week: open roles and companies, the functions they hire for, the remote, hybrid and on-site split, and pay. Counted daily from their job boards.",
             "permalink": f"/data/cities/{slug(city)}/", "layout": "default", "bands": "true",
-            "jsonld": "dataset", "dataset_name": f"Startup hiring in {city}", "city": city},
+            "city": city},
             "{% include city-page.html city=page.city %}", written)
     if m.get("skills", {}).get("ready"):
         for k in m["skills"]["top"]:
             name = k["name"]
             write(ROOT / "data" / "skills" / f"{slug(name)}.html", {
-                "title": f"{name} in startup job descriptions: how many roles ask for this skill",
-                "description": f"The share of startup job descriptions that name {name}, from a daily read of 21,000+ company job boards. Updated weekly.",
+                "title": f"{name} in startup job descriptions",
+                "description": f"The share of startup job descriptions that name {name}, overall and by function, from a daily read of 21,000+ company job boards. Updated weekly.",
                 "permalink": f"/data/skills/{slug(name)}/", "layout": "default", "bands": "true",
-                "jsonld": "dataset", "dataset_name": f"{name} in startup job descriptions", "skill": name},
+                "skill": name},
                 "{% include skill-page.html skill=page.skill %}", written)
     removed = 0
     for folder in ("salaries", "cities", "skills"):

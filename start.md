@@ -1,7 +1,6 @@
 ---
 title: "Start here: how to read Hiring Pulse"
-description: >-
-  A short guide to Hiring Pulse: what is on the site, where to begin if you have two minutes or an afternoon, which pages answer which question, and how to read a figure here.
+description: "A short guide to Hiring Pulse: what is on the site, where to begin with two minutes or an afternoon, which pages answer which question, and how to read a figure."
 permalink: /start/
 ---
 # Start here
