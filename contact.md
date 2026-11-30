@@ -6,8 +6,8 @@ permalink: /contact/
 ---
 # Contact
 
-Access to the data for your organisation, a feed or an API into your systems, a research brief, a correction, a press
-question. We answer within two working days. Journalists and researchers usually get a cut of the history free, with
+Write to us about access to the data for your organisation, a feed or an API into your systems, a research brief, a
+correction or a press question. We answer within two working days. Journalists and researchers usually get a cut of the history free, with
 attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also reply to any of the daily e-mails.{% endif %}
 
 {% if site.contact_form_action != "" -%}

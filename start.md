@@ -14,8 +14,8 @@ read a figure here so that it means what you think it means.
 1. **Two minutes.** Read the key findings at the top of [this week's report]({{ '/reports/latest/' | relative_url }}):
    a few sentences on who is hiring, who is cutting, how long roles stay open, the AI/ML share and the remote share,
    each with the number of companies or roles behind it.
-2. **One company.** Type its name into the box on the [front page]({{ '/' | relative_url }}). You get its open roles,
-   its change over the window, its AI and remote share, and a second box to compare it with another company.
+2. **One company.** Type its name into the box on the [front page]({{ '/' | relative_url }}). You get its open roles, its AI and
+   remote share and, once it has 14 days of daily history, its change over the window, plus a second box to compare it with another company.
 3. **One question.** Salaries, cities or skills: the three [data pages]({{ '/data/' | relative_url }}) each answer one
    question, recomputed each week from a daily read dated at the top of the page. The four [startup lists]({{ '/lists/' | relative_url }}) rank companies by growth,
    cuts, AI share and remote work.

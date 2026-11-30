@@ -8,10 +8,10 @@ dataset_name: "Hiring Pulse full history: daily_signals, job_events, companies"
 ---
 # For data teams: the tables, their schema and a sample
 
-The weekly report is one view of the daily data: every company, every day, every role opened or closed. That is what
-you build on: hiring-momentum signals for sales and investing teams; days-to-fill (how long a posting stays up) and
-function-demand benchmarks for talent teams; labour-market research on early-stage companies. No personal data is collected; the sources are the job boards
-companies publish for their own careers pages.
+Underneath the weekly report is the daily data: one line per company per day, and one per role opened or closed.
+Sales and investing teams use it to see which companies are adding roles; talent teams for how long postings stay up and
+which functions are hiring; researchers for the labour market at early-stage companies. No personal data is collected;
+the sources are the job boards companies publish for their own careers pages.
 
 {% if site.beta_signup_action != "" %}During the beta, every company's daily files are free by e-mail until
 {{ site.beta_end | date: "%-d %B %Y" }}: [sign up here]({{ '/get-the-data/' | relative_url }}#beta). {% endif %}For the
@@ -19,11 +19,11 @@ whole history or a regular feed into your own systems, [ask us]({{ '/contact/' |
 
 ## Access for organisations
 
-<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
-
 What you can have today: the daily files, the history since {{ site.coverage.daily_since | date: "%-d %B %Y" }} as files, and cuts by
 company, industry or day, licensed for use inside your organisation ([terms]({{ '/get-the-data/' | relative_url }}#terms-for-the-data)).
 A warehouse feed and an API are not built; tell us if you would want one and how, because that is what decides it.
+
+<p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
 
 ## What is in it
 
@@ -48,14 +48,14 @@ The 24 and 13 columns of the samples below come first in the daily files, in the
 the daily files add the location and pay columns after them. Load by column name and a pipeline built on the sample
 reads the full files without changes. Nested fields (`functions`, `seniorityMix`, `topDepartments`, `topLocations`)
 are JSON arrays of `{name, count}` in the CSV and JSON objects in the JSON files; load them as VARIANT or JSON columns.
-Deduplicate `job_events` on vendor, slug, job id and event type.
+Deduplicate `job_events` on `provider` (the job-board vendor), `slug`, `jobId` and `eventType`.
 
 ## Free sample
 
 - [daily_signals_sample.csv]({{ '/samples/daily-signals/' | relative_url }}): 200 companies from
-  2026-11-22, the first day the full set of {{ site.coverage.companies }} companies was read (so trends are still flat; the 30-day fields fill in through December).
+  22 November 2026, the first day the full set of {{ site.coverage.companies }} companies was read (so trends are still flat; the 30-day fields fill in through December).
 - [job_events_sample.csv]({{ '/samples/job-events/' | relative_url }}): the role events of the same day.
-- The [baseline study of 2026-11-20]({{ '/reports/2026-11-20/' | relative_url }}) is computed from a 14-day history on the
+- The [baseline study of 20 November 2026]({{ '/reports/2026-11-20/' | relative_url }}) is computed from a 14-day history on the
   YC subset; the [weekly reports]({{ '/reports/' | relative_url }}) are the best preview of what the history supports.
 
 ## Getting it into a warehouse

@@ -27,7 +27,8 @@ build on the data, read this first.
 
 - **Daily read.** The set of open roles on a company's board at the time we read it that day (called a *snapshot* in the column names of the data). A role is identified by
   the vendor's job id, so a retitled role is still the same role. A company on this site is one job board; a company
-  with several boards counts once per board.
+  with several boards counts once per board. A role taken down and posted again under a new job id counts as one closure
+  and one opening, and its age starts again.
 - **Opened and closed.** A role is *opened* the first day it appears and *closed* the first day it is gone. If a board
   returns an empty list after having had roles, we keep the previous day's list and record no closures, so a vendor
   outage cannot show up as a mass closure of roles.
@@ -73,12 +74,12 @@ build on the data, read this first.
 - **Remote share.** Two measures appear on this site and they do not count the same roles. In the weekly report and on
   the front page a role is remote when its location text or the board's remote flag says so, counted over all open
   roles. On the data pages a role is remote when its posting states a work mode and that mode is remote, counted over
-  the roles that state one; that is a higher share of a smaller base, and the two rules read different fields, so they
+  the roles that state one. That is a higher share of a smaller base. The two rules read different fields, so they
   count different roles. Each page says which measure it uses.
 
 ## How the collection checks itself
 
-No manual review: the collection measures itself at the end of every run and writes a quality record for the day. A
+The checks are automatic: the collection measures itself at the end of every run and writes a quality record for the day. A
 monitoring job turns the thresholds below into alerts, and a run that fails them is repaired or re-run before the
 next report.
 
@@ -86,7 +87,7 @@ next report.
 |---|---|---|
 | Boards answered | Boards that returned a job list, over all boards tracked | alert below 97% |
 | Day-to-day stability | Total open roles against the previous day, overall and per vendor | alert on a move of more than ±15% in a day |
-| Careers-page agreement | Every run, 25 boards (a fixed sample for the date) are re-counted on the vendor's human careers page, HTML not JSON; agreement means within ±5% | alert below 90% agreement |
+| Careers-page agreement | Every run, 25 boards (a fixed sample for the date) are re-counted on the careers page a visitor sees, not the data list; agreement means within ±5% | alert below 90% agreement |
 | Closures confirmed | Every run, 10 roles just marked closed are re-fetched at their job URL; confirmed means gone, redirected or no longer naming the role | alert below 90% confirmed |
 | Freshness | A day without a quality record | alert after 2 days |
 | Suspicious empties | Boards returning zero roles after having some (previous day's list kept) | reviewed when they cluster on one vendor |
@@ -140,8 +141,8 @@ startup hiring, not all of it.** Here is how to read them.
   roles. Pay is printed most where the law requires it, so the salary pages lean to those US states.
 - **History is short, and the history-based figures say so.** Daily collection started on
   {{ site.coverage.daily_since | date: "%-d %B %Y" }} for {{ site.coverage.companies_before }} companies and on
-  {{ site.coverage.companies_since | date: "%-d %B %Y" }} for the full set, earlier for a first group, so growth, days-to-fill
-  and the movers currently cover the companies with at least 14 days of daily reads (each edition gives the count) over
+  {{ site.coverage.companies_since | date: "%-d %B %Y" }} for the full set; a first group was read earlier. Growth, days-to-fill
+  and the movers therefore cover the companies with at least 14 days of daily reads (each edition gives the count) over
   the window it names, not yet 30 days or a quarter. Week-on-week comparisons begin with the second Monday edition and
   gain one point a week. A change over a 16-day window at a few hundred companies is a real change at those companies;
   it is not yet a trend.
@@ -219,12 +220,13 @@ and [skills in demand]({{ '/data/skills/' | relative_url }}) pages are recompute
   tracked company, excluded boards included. The benchmark (the report's findings, charts, headline numbers and tables, the
   lists and the data pages) leaves out the tracked companies tagged as large employers, staffing and recruiting agencies,
   franchise networks, hospitals, universities, public bodies and test boards: 284 on 23 November 2026, leaving 21,598 in
-  the benchmark. A count on this site is a benchmark count unless it says "tracked".
+  the benchmark. A count on this site is a benchmark count unless it says "tracked"; the edition of 23 November 2026 labels
+  its benchmark count of 21,598 "companies tracked", so read that as the benchmark count.
 - **Adding roles, closing roles, cuts.** Any net change in a company's open roles over the window named. A closed role was
   filled or withdrawn; we cannot tell which, and nothing on this site is a statement about staff numbers.
 - **Accelerating, contracting.** The report's thresholds, set out under Signal above: accelerating when open roles rose by a
   fifth or more over the window and at least 3 roles opened; contracting when they fell by a fifth or more; any smaller
-  change is steady. The daily files apply a day-to-day version of the same rule.
+  change is steady. The daily files apply a day-to-day rule with its own thresholds, set out under Signal above.
 - **Remote role.** In the report and on the front page, a role whose location or remote flag says remote, counted over all
   open roles. On the data pages, a role whose posting states remote, counted over the roles that state a work mode.
 - **Fully remote company.** A company with 10 or more open roles of which 99.5% or more are flagged remote. The fully remote

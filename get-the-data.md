@@ -24,15 +24,16 @@ what you would use it for, confirm the address from the e-mail we send, and ever
   with its open roles, roles opened and closed, growth, how long its roles stay open, its mix of functions and seniority,
   its AI/ML and remote shares, its pay fields, and a one-word signal for the change since the day before (accelerating,
   steady, flat or contracting; the thresholds are in the [methodology]({{ '/methodology/' | relative_url }})).
-  *job_events*: one line per role opened or closed, with its title, team, location and posting URL. The columns are those
-  of the [free samples]({{ '/for-data-teams/' | relative_url }}#free-sample) plus location and pay fields.
+  *job_events*: one line per role opened or closed, with its title, department, location, remote flag and posting URL.
+  Both files start with the columns of the [free samples]({{ '/for-data-teams/' | relative_url }}#free-sample); the pay
+  columns and the city, country and work-mode columns follow.
 - **The six days before**, linked in the same e-mail. Every link works for 7 days, so a missed morning costs nothing.
 
 Each e-mail ends with one question. Replies reach a person, and what you say shapes the paid version. After the
 beta the daily files become a paid subscription; we will write two weeks before the end date with the terms, and nothing
 is charged unless you choose to subscribe then.
 
-{% include beta-signup.html %}
+{% include beta-signup.html short=true %}
 
 {% endif %}
 {%- if site.stripe_payment_link != "" %}
@@ -56,7 +57,7 @@ cancel any time.
 Daily history starts on {{ site.coverage.daily_since | date: "%-d %B %Y" }} ({{ site.coverage.companies_before }} companies) and {{ site.coverage.companies_since | date: "%-d %B %Y" }} (the full {{ site.coverage.companies }}), and grows by one day every day. If you need it as files
 in your own storage, a regular feed into your warehouse, or a cut of particular companies, industries or days,
 say what it is for and roughly what you need. Journalists and researchers usually get a cut free, with attribution.
-The column list and loading notes are on [for data teams]({{ '/for-data-teams/' | relative_url }}).
+The column list and loading notes are on [For data teams]({{ '/for-data-teams/' | relative_url }}).
 
 <p><a class="btn" href="{{ '/contact/' | relative_url }}?topic=data">Ask for the history or a custom cut</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=api">I would want a feed or an API</a> <a class="btn alt" href="{{ '/contact/' | relative_url }}?topic=research">Discuss a research brief</a></p>
 
@@ -65,7 +66,7 @@ whether we build them; the daily files and history cuts are what you can have to
 
 ## Free samples, no sign-up needed
 
-- [Daily signals sample]({{ '/samples/daily-signals/' | relative_url }}): 200 companies from one day of collection, every column.
+- [Daily signals sample]({{ '/samples/daily-signals/' | relative_url }}): 200 companies from one day of collection, the first 24 columns of the daily file (the files add location and pay columns after them).
 - [Job events sample]({{ '/samples/job-events/' | relative_url }}): the roles opened and closed on the same day.
 - The [weekly reports]({{ '/reports/' | relative_url }}) themselves are the best preview of what the history supports.
 
@@ -98,4 +99,4 @@ whether we build them; the daily files and history cuts are what you can have to
 <p><a class="btn" href="{{ '/contact/' | relative_url }}">Ask for the data</a></p>
 {%- endif %}
 
-Loading the files into a warehouse, or need the column list first? See [for data teams]({{ '/for-data-teams/' | relative_url }}).
+Loading the files into a warehouse, or need the column list first? See [For data teams]({{ '/for-data-teams/' | relative_url }}).

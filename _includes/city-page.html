@@ -51,6 +51,7 @@
 <tr><td>{% if tkey == "usd-year" %}{%- assign fslug = f | slugify: 'latin' -%}{%- assign cslug = include.city | slugify: 'latin' -%}<a href="{{ '/data/salaries/' | append: fslug | append: '-' | append: cslug | append: '/' | relative_url }}">{{ f }}</a>{% else %}{{ f }}{% endif %}</td><td class="c">{{ cell.medianText }}</td><td class="c muted">—</td><td class="c muted">—</td><td class="c">{{ cell.nT }}</td></tr>
 {%- endif %}{% endfor %}{% endif %}
 </tbody></table>
+<p class="note">Function rows show the median only; the typical range and high end are given for all functions in {{ include.city }} together. A row needs 30 postings from 8 companies, none supplying more than half.</p>
 <p class="small"><a href="{{ '/data/salaries/' | relative_url }}">Salaries by function, level and city</a></p>
 </div></section>
 {%- endif %}

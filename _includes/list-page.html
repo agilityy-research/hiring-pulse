@@ -15,9 +15,9 @@
 {%- if include.key == "growing" -%}The {{ list.rows.size }} startups that added the most open roles in {{ win }} days, out of {{ L.historyCompaniesT }} with 14+ days of daily history; {{ list.totalT }} of them added roles at all.
 {%- elsif include.key == "cutting" -%}The {{ list.rows.size }} startups that closed the most open roles in {{ win }} days, net, out of {{ L.historyCompaniesT }} with 14+ days of daily history; {{ list.totalT }} of them cut roles at all.
 {%- elsif include.key == "aiHeavy" -%}The {{ list.rows.size }} boards where AI/ML titles are the largest share of open roles, among {{ L.bigCompaniesT }} startups and scale-ups with {{ L.minOpenRoles }} or more open roles; {{ list.totalT }} of them are at {{ L.aiHeavyPct | round }}% or more.
-{%- else -%}Startups where almost every open role ({{ L.fullyRemotePct }}% or more) is flagged remote, with {{ L.minOpenRoles }} to {{ L.remoteMaxOpen }} open roles: {{ list.totalT }} this week, the {{ list.rows.size }} largest here.
+{%- else -%}Startups where almost every open role ({{ L.fullyRemotePct }}% or more) is flagged remote, with {{ L.minOpenRoles }} to {{ L.remoteMaxOpen }} open roles: {{ list.totalT }} this week, the {{ list.rows.size }} largest here. This list draws on every board with {{ L.minOpenRoles }} to {{ L.remoteMaxOpen }} open roles, not only the companies with history, so more boards that are not startups can appear before they are tagged.
 {%- endif -%}</p>
-<p class="sub">Read every day from each company's own job board; a role counts as closed the day its posting comes down. Large employers, staffing agencies and franchises are left out. <a href="{{ '/methodology/' | relative_url }}">How we count</a>.</p>
+<p class="sub">Read every day from each company's own job board; a role counts as closed the day its posting comes down. Large employers, staffing and recruiting agencies, franchise networks, hospitals, universities and public bodies, and vendors' test boards are left out once our company record tags them, as in the weekly report; a board that does not belong can stay on this list until then. Found one? <a href="{{ '/contact/' | relative_url }}?topic=correction">Tell us</a>. <a href="{{ '/methodology/' | relative_url }}">How we count</a>.</p>
 </div></section>
 
 <section class="band"><div class="wrap">

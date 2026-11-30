@@ -24,7 +24,7 @@ has the details. No advertising, no sponsored findings.
 - **Published method.** The [methodology]({{ '/methodology/' | relative_url }}) describes every definition and the daily
   quality checks; every edition stays online in the [archive]({{ '/reports/' | relative_url }}); if one is changed after publication, a dated note on it says what changed and why.
 - **Stated limits.** The companies tracked are those on six job-board systems, a defined slice of startup hiring, and
-  every figure names its base; [can you rely on it]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
+  every figure names its base; the methodology's ["Can you rely on it?"]({{ '/methodology/' | relative_url }}#can-you-rely-on-it) says what a
   figure supports and what it does not.
 - **Fixed definitions.** The function, seniority and AI/ML classification does not change between editions without a note.
 - **A person answers.** Every message from the contact page and every reply to a beta e-mail is read by a person, not a

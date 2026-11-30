@@ -31,7 +31,7 @@
 {%- assign e_lv2 = usd.levelsByFunction | where: "function", "Engineering" | first -%}
 {%- assign entry_pay = e_lv2.rows | where: "name", "Entry" | first -%}
 <div class="card fact"><b class="n">1 in {{ one_in }}</b>
-<p><b>Only {{ lv_entry.sharePct }}% of startup openings have an entry-level title.</b> Their titles carry a word such as intern, junior, graduate, associate, apprentice or trainee, or a German, French or Dutch equivalent (Werkstudent, Praktikum, stage).{% if entry_pay %} A US entry-level engineering role that publishes a salary offers a median {{ entry_pay.medianText }} a year.{% endif %}</p>
+<p><b>Only {{ lv_entry.sharePct }}% of startup openings in the daily read of {{ m.dateText }} have an entry-level title.</b> Their titles carry a word such as intern, junior, graduate, associate, apprentice or trainee, or a German, French or Dutch equivalent (Werkstudent, Praktikum, stage).{% if entry_pay %} A US entry-level engineering role that publishes a salary offers a median {{ entry_pay.medianText }} a year.{% endif %}</p>
 <a class="more" href="{{ '/data/salaries/#levels' | relative_url }}">Salary by level</a></div>
 {%- endif -%}
 
@@ -79,7 +79,7 @@
 {%- endfor -%}
 {%- if hmax and rmax and rmin and rmax.label != rmin.label -%}
 <div class="card fact"><b class="n">{{ hmax.modes.hybrid }}%</b>
-<p><b>{{ hmax.label }} is the hybrid capital of startup hiring.</b> {{ hmax.modes.hybrid }}% of its roles that state a work mode are hybrid. Among the 15 largest cities, {% if rmax.label == hmax.label %}{{ hmax.label }} is also the most remote{% else %}{{ rmax.label }} is the most remote{% endif %} ({{ rmax.modes.remote }}% fully remote) and {{ rmin.label }} the least remote ({{ rmin.modes.remote }}%).</p>
+<p><b>{{ hmax.label }} is the hybrid capital of startup hiring.</b> {{ hmax.modes.hybrid }}% of its roles that state a work mode are hybrid. Among the 15 largest cities, {% if rmax.label == hmax.label %}{{ hmax.label }} is also the most remote{% else %}{{ rmax.label }} is the most remote{% endif %} ({{ rmax.modes.remote }}% of its roles that state a work mode) and {{ rmin.label }} the least remote ({{ rmin.modes.remote }}%).</p>
 <a class="more" href="{{ '/data/cities/' | relative_url }}">Every city's work mode</a></div>
 {%- endif -%}
 
@@ -123,7 +123,7 @@
 <section class="band" id="facts"><div class="wrap">
 <p class="eyebrow">Daily read · {{ m.dateText }}</p>
 <h2>Numbers worth sharing</h2>
-<p class="sub muted">From the daily read of {{ m.dateText }}: {{ m.coverage.rolesT }} open roles at {{ m.coverage.companiesT }} startups and scale-ups{% if include.report_date %}, so the totals differ from the Monday edition above: a board that did not answer in the last three days is left out until it does, and the title rules can be revised between an edition and a later read (the methodology dates each revision){% endif %}. Each sentence names what it counts. Free to quote with a link to this site.</p>
+<p class="sub muted">These come from the daily read of {{ m.dateText }}: {{ m.coverage.rolesT }} open roles at {{ m.coverage.companiesT }} startups and scale-ups.{% if include.report_date %} The totals differ from the Monday edition above for two reasons. A board that did not answer in the last three days is left out until it does. And the title rules can be revised between an edition and a later read; the methodology dates each revision.{% endif %} Each sentence names what it counts. Free to quote with a link to this site.</p>
 <div class="curious">
 {{ cards }}
 </div>
