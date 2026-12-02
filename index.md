@@ -89,7 +89,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 <section class="band navy hero"><div class="wrap">
 <p class="eyebrow">Weekly benchmark · edition of {{ latest_date | date: "%-d %B %Y" }}</p>
 <h1>Which startups are hiring, which are cutting, and what they pay</h1>
-<p class="hero">Measured every day from the job boards of {{ v_companies | default: site.coverage.companies }} startups and scale-ups. Not job sites, not surveys: the companies' own postings. Cutting means closing open postings, filled or withdrawn; nothing here counts staff.</p>
+<p class="hero">Measured every day from the job boards of {{ v_companies | default: site.coverage.companies }} startups and scale-ups. Not job sites, not surveys: the companies' own postings.</p>
 <div id="vswrap">
 <div class="search hero-search" id="company-search" hidden>
 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -142,7 +142,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 {%- assign ratio = c_n | divided_by: a_n -%}
 {%- assign ratio_txt = "set" -%}
 {%- endif -%}{%- endif -%}
-<p class="take">{% if ratio_txt != "" %}{{ v_contract }} of the {% if v_history != "" %}{{ v_history }} {% endif %}startups with 14+ days of history are contracting and {{ v_accel }} accelerating. Contracting: open roles down by a fifth or more over the window. Accelerating: up by a fifth or more with at least 3 roles opened, so the two shares are not symmetric; a small board reaches contracting more easily.{% else %}{{ heads[2] | default: "Which companies added and cut the most roles" }}{% endif %}</p>
+<p class="take">{% if ratio_txt != "" %}{{ v_contract }} of the {% if v_history != "" %}{{ v_history }} {% endif %}startups with 14+ days of history are contracting and {{ v_accel }} accelerating. Contracting: open roles down by a fifth or more over the window. Accelerating: up by a fifth or more with at least 3 roles opened, so the two shares are not symmetric; a small board reaches contracting more easily. Cutting means closing open postings, filled or withdrawn; nothing here counts staff.{% else %}{{ heads[2] | default: "Which companies added and cut the most roles" }}{% endif %}</p>
 <p class="sub2">One dot per company with 14+ days of daily history: open roles across, on a log scale; change in open roles{% if win_days != "" %} over {{ win_days }} days{% endif %} up and down. Click a dot for the company, or filter.</p>
 <p class="chips" id="scatter-filters" hidden><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="grow" aria-pressed="false">Growing 20%+</button><button type="button" data-f="ai" aria-pressed="false">AI-heavy, 25%+ AI/ML titles, 10+ roles</button><button type="button" data-f="remote" aria-pressed="false">Fully remote, 10+ roles</button></p>
 {%- assign mv_rel = "/reports/charts/" | append: latest_date | append: "-movers.svg" -%}
