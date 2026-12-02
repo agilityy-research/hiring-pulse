@@ -88,7 +88,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 
 <section class="band navy hero"><div class="wrap">
 <p class="eyebrow">Weekly benchmark · edition of {{ latest_date | date: "%-d %B %Y" }}</p>
-<h1>Which startups are hiring, which are cutting, and what they pay</h1>
+<h1>Which startups are hiring, which are closing roles, and what they pay</h1>
 <p class="hero">Measured every day from the job boards of {{ v_companies | default: site.coverage.companies }} startups and scale-ups. Not job sites, not surveys: the companies' own postings.</p>
 <div id="vswrap">
 <div class="search hero-search" id="company-search" hidden>
