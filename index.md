@@ -104,7 +104,7 @@ function), and the movers' names (example pills for the lookup). All from the la
 <ul class="search-results" id="company-results-2" aria-live="polite"></ul>
 </div>
 </div>
-<p class="pills" id="company-pills" hidden><span>Open roles, AI and remote share; the {% if win_days != "" %}{{ win_days }}-day {% endif %}change once a company has 14 days of daily history. Try</span>{% for nm in pills %}<button type="button" data-q="{{ nm | escape }}">{{ nm }}</button>{% endfor %}{% if pills.size > 1 %}<button type="button" class="vs-btn" data-vs="{{ pills[0] | escape }}|{{ pills[1] | escape }}">Compare {{ pills[0] }} with {{ pills[1] }}</button>{% endif %}</p>
+<p class="pills" id="company-pills" hidden><span class="lead">Open roles, AI and remote share; the {% if win_days != "" %}{{ win_days }}-day {% endif %}change once a company has 14 days of daily history.</span><span>Try</span>{% for nm in pills %}<button type="button" data-q="{{ nm | escape }}">{{ nm }}</button>{% endfor %}{% if pills.size > 1 %}<button type="button" class="vs-btn" data-vs="{{ pills[0] | escape }}|{{ pills[1] | escape }}">Compare {{ pills[0] }} with {{ pills[1] }}</button>{% endif %}</p>
 <noscript><p class="sub">The company lookup needs JavaScript. <a href="{{ '/reports/latest/' | relative_url }}">This week's report</a> names the biggest movers.</p></noscript>
 {%- if v_open != "" %}
 <div class="stats" aria-label="Headline numbers">
