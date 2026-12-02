@@ -427,6 +427,10 @@ svg.sc .t{fill:var(--fg)}svg.sc .m{fill:var(--muted)}svg.sc .s{font-size:12px}sv
 #vswrap.on .search{max-width:none;margin-bottom:.4rem}
 @media (max-width:700px){#vswrap.on{grid-template-columns:1fr}}
 .pills .vs-btn{border-style:dashed}
+.hero .mode{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.3rem 0 0;padding:0}
+.hero .mode button{font:inherit;font-size:.9rem;font-weight:600;padding:.4rem .95rem;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;cursor:pointer}
+.hero .mode button[aria-pressed="true"]{background:#fff;color:#12304f;border-color:#fff}
+.hero .mode + #vswrap .hero-search{margin-top:.6rem}
 .ccard .chips{margin:0 0 .6rem}
 .ccard .chips button{font-size:.82rem;padding:.3rem .75rem}
 svg.sc .d.dim{opacity:.07}

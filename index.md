@@ -88,19 +88,20 @@ function), and the movers' names (example pills for the lookup). All from the la
 
 <section class="band navy hero"><div class="wrap">
 <p class="eyebrow">Weekly benchmark · edition of {{ latest_date | date: "%-d %B %Y" }}</p>
-<h1>Which startups are hiring, which are closing roles, and what they pay</h1>
+<h1>Which startups are hiring, and what they pay</h1>
 <p class="hero">Measured every day from the job boards of {{ v_companies | default: site.coverage.companies }} startups and scale-ups. Not job sites, not surveys: the companies' own postings.</p>
+<p class="mode" id="lookup-mode" hidden><button type="button" data-mode="one" aria-pressed="true">Look up a company</button><button type="button" data-mode="two" aria-pressed="false">Compare two companies</button></p>
 <div id="vswrap">
 <div class="search hero-search" id="company-search" hidden>
 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <label class="visually-hidden" for="company-q">Look up a company</label>
-<input id="company-q" type="search" autocomplete="off" spellcheck="false" placeholder="Look up any of the {{ v_companies | default: site.coverage.companies }} companies">
+<input id="company-q" type="search" autocomplete="off" spellcheck="false" placeholder="Look up any of the {{ v_companies | default: site.coverage.companies }} companies" data-placeholder="Look up any of the {{ v_companies | default: site.coverage.companies }} companies">
 <ul class="search-results" id="company-results" aria-live="polite"></ul>
 </div>
 <div class="search hero-search vs2" id="company-search-2" hidden>
 <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <label class="visually-hidden" for="company-q2">Compare with a second company</label>
-<input id="company-q2" type="search" autocomplete="off" spellcheck="false" placeholder="…compared with">
+<input id="company-q2" type="search" autocomplete="off" spellcheck="false" placeholder="Second company">
 <ul class="search-results" id="company-results-2" aria-live="polite"></ul>
 </div>
 </div>
@@ -378,6 +379,7 @@ function), and the movers' names (example pills for the lookup). All from the la
       out2 = document.getElementById("company-results-2"), wrap = document.getElementById("vswrap"), vs = false;
   if (!box || !q || !out) return;
   box.hidden = false; if (pills) pills.hidden = false;
+  var mode = document.getElementById("lookup-mode"); if (mode) mode.hidden = false;
   var data = null, loading = null, url = "{{ '/reports/data/companies.json' | relative_url }}", betaOn = {% if site.beta_signup_action != "" %}true{% else %}false{% endif %};
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest("a.track"); if (!a) return;
@@ -427,18 +429,22 @@ function), and the movers' names (example pills for the lookup). All from the la
   function setVs(on) {
     vs = on; if (!box2 || !wrap) return;
     box2.hidden = !on; wrap.classList.toggle("on", on);
-    var b = pills && pills.querySelector(".vs-btn"); if (b) b.textContent = on ? "Single lookup" : b.getAttribute("data-label");
+    if (mode) mode.querySelectorAll("button").forEach(function (m) { m.setAttribute("aria-pressed", String((m.getAttribute("data-mode") === "two") === on)); });
+    q.placeholder = on ? "First company" : (q.getAttribute("data-placeholder") || q.placeholder);
     load().then(function () { render(q.value.trim()); if (on) render(q2.value.trim(), out2); else out2.innerHTML = ""; });
   }
+  if (mode) mode.addEventListener("click", function (ev) {
+    var m = ev.target.closest("button"); if (!m) return;
+    setVs(m.getAttribute("data-mode") === "two"); (vs && q.value.trim() && q2 ? q2 : q).focus();
+  });
   q.addEventListener("focus", function () { load(); });
   q.addEventListener("input", function () { var v = q.value.trim(); load().then(function () { if (q.value.trim() === v) render(v); }); });
   if (q2) q2.addEventListener("input", function () { var v = q2.value.trim(); load().then(function () { if (q2.value.trim() === v) render(v, out2); }); });
   if (pills) pills.addEventListener("click", function (ev) {
     var b = ev.target.closest("button"); if (!b) return;
     if (b.classList.contains("vs-btn")) {
-      if (!b.getAttribute("data-label")) b.setAttribute("data-label", b.textContent);
-      if (!vs) { var pair = (b.getAttribute("data-vs") || "|").split("|"); q.value = pair[0]; if (q2) q2.value = pair[1]; }
-      setVs(!vs); return;
+      var pair = (b.getAttribute("data-vs") || "|").split("|"); q.value = pair[0]; if (q2) q2.value = pair[1];
+      setVs(true); return;
     }
     if (!b.getAttribute("data-q")) return;
     var target = vs && q.value.trim() && !q2.value.trim() ? q2 : q;
