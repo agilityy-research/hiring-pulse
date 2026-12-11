@@ -39,7 +39,8 @@ beta_role_field: "fields[role]"
 beta_use_field: "fields[use_case]"
 beta_end: "2027-01-31"
 # Contact form. The site never prints an e-mail address. The endpoint accepts a plain HTML POST with Formspree-style
-# field names (email, _subject, _next, _gotcha) and delivers to the mailbox; today it is our own Cloudflare Worker
+# field names (email, _subject, _next, _gotcha, and _t: a page-load stamp the form's script fetches from the endpoint)
+# and delivers to the mailbox; today it is our own Cloudflare Worker
 # (contact-form, shared by every Agilityy site; source in the private repo, cloudflare/contact-form). Empty: /contact/
 # shows the address assembled by script, which harvesters that read the HTML do not see.
 contact_form_action: "https://contact-form.agilityy.workers.dev/"
