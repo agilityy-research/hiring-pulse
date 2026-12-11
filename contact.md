@@ -27,11 +27,13 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
 </select></label>
 <label class="wide"><span id="contact-use-label">What would you use it for?</span><textarea name="intended_use" id="contact-use" rows="3" maxlength="2000" required placeholder="One or two lines is plenty."></textarea></label>
 <label class="wide" id="contact-req-wrap"><span>What would you need? <small class="muted">(rough is fine)</small></span><textarea name="requirements" id="contact-req" rows="3" maxlength="2000" placeholder="Which companies, industries or tables; how often; how far back the history should go; how it should arrive."></textarea></label>
-<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+<input type="hidden" name="_t" id="contact-t" value="">
 <input type="hidden" name="_subject" id="contact-subject" value="Hiring Pulse: contact">
 <input type="hidden" name="_next" id="contact-next" value="{{ '/contact/sent/' | absolute_url }}">
 <button type="submit" class="btn">Send</button>
 <p class="muted small" id="contact-note" role="alert" hidden></p>
+<noscript><p class="muted small">This form needs JavaScript turned on to send.</p></noscript>
 </form>
 <p class="muted small">Your answers go to the form service and from there to us; nothing else is collected. <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.</p>
 </div>
@@ -58,11 +60,20 @@ attribution.{% if site.beta_signup_action != "" %} Beta subscribers can also rep
   if (q && SUBJECTS[q]) sel.value = q;
   sel.addEventListener("change", apply); apply();
   if (!window.fetch) return;
+  // The form endpoint stamps the time the page opened; a message sent within seconds of that, or without it, is not delivered.
+  var stamp = document.getElementById("contact-t"), stampAt = 0;
+  function getStamp() {
+    return fetch(f.action + "?stamp").then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.t) { stamp.value = j.t; stampAt = Date.now(); } }).catch(function () {});
+  }
+  getStamp();
   var plain = false, note = document.getElementById("contact-note");
   f.addEventListener("submit", function (ev) {
     if (plain) return;
     ev.preventDefault(); var b = f.querySelector("button"); b.disabled = true; b.textContent = "Sending…"; note.hidden = true;
-    fetch(f.action, {method: "POST", body: new FormData(f), headers: {"Accept": "application/json"}}).then(function (r) {
+    (stamp.value ? Promise.resolve() : getStamp()).then(function () {
+      return new Promise(function (ok) { setTimeout(ok, stamp.value ? Math.max(0, stampAt + 3500 - Date.now()) : 0); });
+    }).then(function () { return fetch(f.action, {method: "POST", body: new FormData(f), headers: {"Accept": "application/json"}}); }).then(function (r) {
       return r.json().catch(function () { return null; }).then(function (j) {
         if (r.ok && !(j && j.ok === false)) { location.href = sent; return; }
         // The endpoint answered with a reason (a limit, a missing field): show it here and keep the form as it is.
